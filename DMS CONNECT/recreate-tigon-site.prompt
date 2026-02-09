@@ -1,5 +1,7 @@
 Build a golf cart dealership website called "TIGON USA" that pulls live inventory from the Tigon DMS API.
 
+**API Base URL:** `https://api.tigondms.com/wp-website`
+
 Read the file "DMS CONNECT/TIGON-DMS-API.md" in this project for the complete API documentation, data schemas, image handling, slug URL system, caching strategy, and all endpoint details.
 
 ## Tech Stack
