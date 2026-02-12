@@ -286,10 +286,27 @@ export async function registerRoutes(
 
   app.get("/sitemap.xml", async (req, res) => {
     try {
+      const s3Base = "https://s3.amazonaws.com/prod.docs.s3/carts/";
       const slugMap = await getSlugMap();
       const baseUrl = req.protocol + "://" + req.get("host");
       const today = new Date().toISOString().split("T")[0];
-      const slugs = Object.keys(slugMap.slugToId);
+
+      const cartsData = await (async () => {
+        const cached = getCached("sitemapCarts");
+        if (cached) return cached;
+        const data = await fetchDMS("/get-carts", { pageNumber: 0, pageSize: 500 });
+        setCache("sitemapCarts", data);
+        return data;
+      })();
+      const carts: any[] = cartsData?.carts || [];
+
+      const cartById = new Map<string, any>();
+      for (const cart of carts) {
+        cartById.set(cart._id, cart);
+      }
+
+      const escapeXml = (str: string) =>
+        str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
 
       let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
       xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n`;
@@ -299,8 +316,31 @@ export async function registerRoutes(
       xml += `  <url>\n    <loc>${baseUrl}/inventory</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>\n`;
       xml += `  <url>\n    <loc>${baseUrl}/financing</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
 
-      for (const slug of slugs) {
-        xml += `  <url>\n    <loc>${baseUrl}/golfcart/${slug}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>\n`;
+      for (const [slug, cartId] of Object.entries(slugMap.slugToId)) {
+        const cart = cartById.get(cartId as string);
+        const make = cart?.cartType?.make || "";
+        const model = cart?.cartType?.model || "";
+        const color = cart?.cartAttributes?.cartColor || "";
+        const titleParts = [make, model, color].filter(Boolean);
+        const title = titleParts.length > 0 ? titleParts.join(" ") : "Golf Cart";
+        const images: string[] = cart?.imageUrls || [];
+
+        xml += `  <url>\n`;
+        xml += `    <loc>${baseUrl}/golfcart/${slug}</loc>\n`;
+        xml += `    <lastmod>${today}</lastmod>\n`;
+        xml += `    <changefreq>weekly</changefreq>\n`;
+        xml += `    <priority>0.9</priority>\n`;
+
+        for (const img of images) {
+          const imageUrl = s3Base + img;
+          xml += `    <image:image>\n`;
+          xml += `      <image:loc>${escapeXml(imageUrl)}</image:loc>\n`;
+          xml += `      <image:title>${escapeXml(title)}</image:title>\n`;
+          xml += `      <image:caption>${escapeXml(`${title} - TIGON USA Golf Cart`)}</image:caption>\n`;
+          xml += `    </image:image>\n`;
+        }
+
+        xml += `  </url>\n`;
       }
 
       xml += `</urlset>`;
