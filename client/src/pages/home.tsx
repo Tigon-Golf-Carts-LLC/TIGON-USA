@@ -46,8 +46,8 @@ export default function Home() {
               Premium Golf Cart Dealership
             </Badge>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] mb-6 text-white" data-testid="text-hero-title">
-              Find Your Perfect
-              <span className="text-red-400 block mt-1">Golf Cart</span>
+              TIGON USA Active Dealership
+              <span className="text-red-400 block mt-1">Golf Cart Inventory Resource</span>
             </h1>
             <p className="text-lg sm:text-xl text-white/80 max-w-2xl mb-8 leading-relaxed" data-testid="text-hero-description">
               Browse our extensive inventory of new and used golf carts from top brands.
