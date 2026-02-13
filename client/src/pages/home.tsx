@@ -17,7 +17,7 @@ interface SlugMap {
 
 export default function Home() {
   const { data: featured, isLoading: featuredLoading } = useQuery<CartsResponse>({
-    queryKey: ["/api/carts?pageNumber=0&pageSize=8"],
+    queryKey: ["/api/carts?pageNumber=0&pageSize=16&isNew=true"],
   });
 
   const { data: stores } = useQuery<Store[]>({
@@ -136,7 +136,7 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
             {featuredLoading
               ? Array.from({ length: 8 }).map((_, i) => <CartCardSkeleton key={i} />)
-              : featured?.carts.map((cart) => <CartCard key={cart._id} cart={cart} slug={slugMap?.idToSlug[cart._id]} />)}
+              : featured?.carts.slice(0, 8).map((cart) => <CartCard key={cart._id} cart={cart} slug={slugMap?.idToSlug[cart._id]} />)}
           </div>
         </div>
       </section>

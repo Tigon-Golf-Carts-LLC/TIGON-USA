@@ -59,6 +59,20 @@ async function fetchDMS(endpoint: string, body?: any): Promise<any> {
   return response.json();
 }
 
+function sortCartsImageFirst(carts: any[]): any[] {
+  return [...carts].sort((a, b) => {
+    const aIsNew = a.isUsed !== true;
+    const bIsNew = b.isUsed !== true;
+    const aHasImages = Array.isArray(a.imageUrls) && a.imageUrls.length > 0;
+    const bHasImages = Array.isArray(b.imageUrls) && b.imageUrls.length > 0;
+
+    const aScore = (aIsNew ? 2 : 0) + (aHasImages ? 1 : 0);
+    const bScore = (bIsNew ? 2 : 0) + (bHasImages ? 1 : 0);
+
+    return bScore - aScore;
+  });
+}
+
 export async function registerRoutes(
   httpServer: Server,
   app: Express
@@ -81,38 +95,41 @@ export async function registerRoutes(
 
   app.get("/api/carts", async (req, res) => {
     try {
-      const body: any = {};
-
       const pageNumber = parseInt(req.query.pageNumber as string) || 0;
       const pageSize = parseInt(req.query.pageSize as string) || 20;
-      body.pageNumber = pageNumber;
-      body.pageSize = Math.min(pageSize, 100);
 
-      if (req.query.searchText) body.searchText = req.query.searchText;
-      if (req.query.priceSortASC !== undefined) body.priceSortASC = req.query.priceSortASC === "true";
-      if (req.query.isNew === "true") body.isNew = true;
-      if (req.query.isUsed === "true") body.isUsed = true;
-      if (req.query.isElectric === "true") body.isElectric = true;
-      if (req.query.isGas === "true") body.isGas = true;
-      if (req.query.isStreetLegal === "true") body.isStreetLegal = true;
-      if (req.query.isLifted === "true") body.isLifted = true;
+      const filterBody: any = {};
+      if (req.query.searchText) filterBody.searchText = req.query.searchText;
+      if (req.query.priceSortASC !== undefined) filterBody.priceSortASC = req.query.priceSortASC === "true";
+      if (req.query.isNew === "true") filterBody.isNew = true;
+      if (req.query.isUsed === "true") filterBody.isUsed = true;
+      if (req.query.isElectric === "true") filterBody.isElectric = true;
+      if (req.query.isGas === "true") filterBody.isGas = true;
+      if (req.query.isStreetLegal === "true") filterBody.isStreetLegal = true;
+      if (req.query.isLifted === "true") filterBody.isLifted = true;
+      if (req.query.makes) filterBody.makes = (req.query.makes as string).split(",").map((m) => m.toLowerCase().replace(/[^a-z0-9]/g, "_"));
+      if (req.query.models) filterBody.models = (req.query.models as string).split(",").map((m) => m.toLowerCase());
+      if (req.query.colors) filterBody.colors = (req.query.colors as string).split(",").map((c) => c.toLowerCase());
+      if (req.query.seats) filterBody.seats = (req.query.seats as string).split(",").map((s) => s.toLowerCase());
+      if (req.query.driveTrain) filterBody.driveTrain = (req.query.driveTrain as string).split(",").map((d) => d.toLowerCase());
+      if (req.query.storeIds) filterBody.storeIds = (req.query.storeIds as string).split(",");
 
-      if (req.query.makes) body.makes = (req.query.makes as string).split(",").map((m) => m.toLowerCase().replace(/[^a-z0-9]/g, "_"));
-      if (req.query.models) body.models = (req.query.models as string).split(",").map((m) => m.toLowerCase());
-      if (req.query.colors) body.colors = (req.query.colors as string).split(",").map((c) => c.toLowerCase());
-      if (req.query.seats) body.seats = (req.query.seats as string).split(",").map((s) => s.toLowerCase());
-      if (req.query.driveTrain) body.driveTrain = (req.query.driveTrain as string).split(",").map((d) => d.toLowerCase());
-      if (req.query.storeIds) body.storeIds = (req.query.storeIds as string).split(",");
+      const bulkKey = `cartsBulk:${JSON.stringify(filterBody)}`;
+      let allSorted: any[] | null = getCached(bulkKey);
 
-      const cacheKey = `carts:${JSON.stringify(body)}`;
-      const cached = getCached(cacheKey);
-      if (cached) {
-        return res.json(cached);
+      if (!allSorted) {
+        const bulkBody = { ...filterBody, pageNumber: 0, pageSize: 500 };
+        const bulkData = await fetchDMS("/get-carts", bulkBody);
+        const allCarts: any[] = bulkData?.carts || [];
+        const hasPriceSort = filterBody.priceSortASC !== undefined;
+        allSorted = hasPriceSort ? allCarts : sortCartsImageFirst(allCarts);
+        setCache(bulkKey, allSorted);
       }
 
-      const data = await fetchDMS("/get-carts", body);
-      setCache(cacheKey, data);
-      res.json(data);
+      const start = pageNumber * pageSize;
+      const sliced = allSorted.slice(start, start + pageSize);
+
+      res.json({ carts: sliced, totalCarts: allSorted.length });
     } catch (error: any) {
       console.error("Error fetching carts:", error.message);
       res.status(500).json({ error: "Failed to fetch carts" });
