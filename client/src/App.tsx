@@ -18,6 +18,8 @@ import SwiftEvPage from "@/pages/brands/swift-ev";
 import SwiftEvModelPage from "@/pages/brands/swift-ev-model";
 import TekoEvPage from "@/pages/brands/teko-ev";
 import TekoEvModelPage from "@/pages/brands/teko-ev-model";
+import TaraEvPage from "@/pages/brands/tara-ev";
+import TaraEvModelPage from "@/pages/brands/tara-ev-model";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -35,6 +37,8 @@ function Router() {
       <Route path="/swift-ev/:model" component={SwiftEvModelPage} />
       <Route path="/teko-ev" component={TekoEvPage} />
       <Route path="/teko-ev/:model" component={TekoEvModelPage} />
+      <Route path="/tara-ev" component={TaraEvPage} />
+      <Route path="/tara-ev/:model" component={TaraEvModelPage} />
       <Route component={NotFound} />
     </Switch>
   );

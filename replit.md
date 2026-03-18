@@ -15,7 +15,7 @@ A vehicle dealership website for TIGON USA that pulls inventory from the Tigon D
 - All CTAs are "Call Now" (tel:1-844-844-6638) AND "Apply Now" (0% financing: https://tigongolfcarts.com/apply-for-financing/)
 - Dark/light theme toggle
 - Responsive design
-- Static brand pages for DENAGO (6 models), EVOLUTION (31 models), SWIFT EV (4 models), and TEKO EV (5 models) — never fetched from DMS
+- Static brand pages for DENAGO (6 models), EVOLUTION (31 models), SWIFT EV (4 models), TEKO EV (5 models), and TARA EV (5 models) — never fetched from DMS
 - Daily inventory refresh at 11 PM EST (scheduled), change detection via _id/vinNo/serialNo
 
 ## External API (Tigon DMS)
