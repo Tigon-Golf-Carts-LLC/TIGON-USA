@@ -1,0 +1,176 @@
+{
+  "brand": "Swift EV",
+  "vehicle_line": "MACH 6 Series",
+  "vehicles": [
+    {
+      "model": "MACH 6 (GEN 1)",
+      "vehicle_type": [
+        "Golf Cart",
+        "Low Speed Vehicle (LSV)",
+        "Neighborhood Electric Vehicle (NEV)"
+      ],
+      "street_legal": true,
+      "manufactured_in": "USA",
+      "dimensions": {
+        "length": "151 in (139 in folded)",
+        "width": "50 in",
+        "height": "81.5 in"
+      },
+      "seating": {
+        "capacity": 6,
+        "seat_width": "22 in"
+      },
+      "powertrain": {
+        "battery_type": "Lead Acid",
+        "voltage": "48V",
+        "motor": "5kW",
+        "inverter": "1500W",
+        "top_speed": "25 MPH",
+        "range": "22 miles (average per charge)"
+      },
+      "wheels_and_tires": {
+        "rim_size": "14 in",
+        "tire_size": "23 in"
+      },
+      "chassis": {
+        "material": "All-Aluminum",
+        "features": [
+          "Lightweight high-strength design",
+          "Corrosion resistant",
+          "Improved energy efficiency",
+          "Recyclable material",
+          "Enhanced impact absorption for safety"
+        ]
+      },
+      "suspension": {
+        "type": "Adjustable Front-End Suspension",
+        "features": [
+          "Terrain adaptability",
+          "Improved comfort",
+          "Enhanced handling",
+          "Increased traction and stability",
+          "Customizable ride firmness"
+        ]
+      },
+      "features": [
+        "100% Street Legal",
+        "Adjustable suspension system",
+        "Extra battery space",
+        "Folding footplate",
+        "Supports high-power accessories",
+        "Smooth power delivery",
+        "Stable performance under load",
+        "Spacious seating and storage integration"
+      ],
+      "warranty": {
+        "battery": "8 Years",
+        "vehicle": "8 Years"
+      },
+      "performance_benefits": [
+        "Consistent power delivery on hills and rough terrain",
+        "Efficient energy usage for extended range",
+        "Supports accessories like lighting and sound systems",
+        "Reduced risk of electrical surges",
+        "Improved durability of electrical components"
+      ]
+    },
+    {
+      "model": "MACH 6 (GEN 2)",
+      "vehicle_type": [
+        "Golf Cart",
+        "Low Speed Vehicle (LSV)",
+        "Neighborhood Electric Vehicle (NEV)"
+      ],
+      "street_legal": true,
+      "manufactured_in": "USA",
+      "dimensions": {
+        "length": "151 in",
+        "width": "49.5 in",
+        "height": "81 in"
+      },
+      "seating": {
+        "capacity": 6,
+        "seat_width": "22 in"
+      },
+      "powertrain": {
+        "battery_type": "Lead Acid",
+        "voltage": "48V",
+        "motor": "5kW",
+        "inverter": "1500W",
+        "top_speed": "25 MPH",
+        "range": "22 miles (average per charge)"
+      },
+      "wheels_and_tires": {
+        "rim_size": "14 in",
+        "tire_size": "23 in"
+      },
+      "chassis": {
+        "material": "All-Aluminum",
+        "features": [
+          "Lightweight high-strength design",
+          "Corrosion resistant",
+          "Improved energy efficiency",
+          "Recyclable material",
+          "Enhanced impact absorption for safety"
+        ]
+      },
+      "suspension": {
+        "type": "Adjustable Front-End Suspension",
+        "features": [
+          "Terrain adaptability",
+          "Improved comfort",
+          "Enhanced handling",
+          "Increased traction and stability",
+          "Customizable ride firmness"
+        ]
+      },
+      "features": [
+        "100% Street Legal",
+        "Adjustable suspension system",
+        "Extra battery space",
+        "Folding footplate",
+        "Supports high-power accessories",
+        "Smooth power delivery",
+        "Stable performance under load",
+        "Spacious seating and storage integration"
+      ],
+      "warranty": {
+        "battery": "8 Years",
+        "vehicle": "8 Years"
+      },
+      "performance_benefits": [
+        "Consistent power delivery on hills and rough terrain",
+        "Efficient energy usage for extended range",
+        "Supports accessories like lighting and sound systems",
+        "Reduced risk of electrical surges",
+        "Improved durability of electrical components"
+      ]
+    },
+    {
+      "model": "MACH 6E",
+      "vehicle_type": [
+        "Golf Cart",
+        "Low Speed Vehicle (LSV)",
+        "Neighborhood Electric Vehicle (NEV)"
+      ],
+      "street_legal": true,
+      "manufactured_in": "USA",
+      "powertrain": {
+        "battery_type": "Eco Lithium",
+        "voltage": "48V",
+        "motor": "5kW",
+        "inverter": "1500W",
+        "top_speed": "25 MPH",
+        "range": "22+ miles (estimated)"
+      },
+      "warranty": {
+        "battery": "8 Years"
+      },
+      "notes": [
+        "Lithium upgrade version of MACH 6",
+        "Improved efficiency and battery lifespan",
+        "Faster charging compared to lead acid"
+      ]
+    }
+  ]
+}
