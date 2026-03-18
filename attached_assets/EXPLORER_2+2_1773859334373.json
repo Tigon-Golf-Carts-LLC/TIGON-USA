@@ -1,0 +1,147 @@
+{
+  "brand": "TARA EV",
+  "vehicle_line": "Explorer 2+2",
+  "vehicles": [
+    {
+      "model": "Explorer 2+2 L48105",
+      "vehicle_type": [
+        "Golf Cart",
+        "Personal Transportation Vehicle (PTV)",
+        "Neighborhood Electric Vehicle (NEV)",
+        "Off-Road Utility Cart"
+      ],
+      "price": "$9,995",
+      "design_focus": [
+        "Rugged Capability",
+        "Off-Road Performance",
+        "Passenger Comfort",
+        "Outdoor Utility"
+      ],
+      "seating": {
+        "capacity": 4,
+        "configuration": "2 Forward + 2 Rear (Flip-Flop Seat)",
+        "seat_type": "All-Climate Luxury Seats",
+        "material": "Soft-touch imitation leather",
+        "rear_features": [
+          "Rear handrail",
+          "Footrest",
+          "Under-seat storage",
+          "Rear armrest with storage"
+        ]
+      },
+      "powertrain": {
+        "battery_type": "48V 160Ah Lithium-Ion",
+        "motor": "6.3kW Electric Motor with EM Brake",
+        "controller": "400A AC Controller",
+        "charger": "25A On-board Charger",
+        "top_speed": "19 MPH",
+        "range": "40+ miles",
+        "charging_time": "Approx. 4 hours"
+      },
+      "dimensions": {
+        "overall_length": "120.5 in",
+        "overall_width": "55.5 in",
+        "overall_height": "83 in",
+        "wheelbase": "64.8 in",
+        "minimum_ground_clearance": "7.9 in",
+        "front_wheel_tread": "35 in",
+        "rear_wheel_tread": "39.2 in",
+        "minimum_turning_radius": "≤9.5 ft"
+      },
+      "weight": {
+        "curb_weight": "1014 lbs",
+        "maximum_gross_weight": "1676 lbs"
+      },
+      "performance": {
+        "braking_distance": "≤13.1 ft",
+        "maximum_gradability": "25%"
+      },
+      "steering_and_suspension": {
+        "steering": "Self-Compensating Reduction Rack and Pinion",
+        "front_suspension": "Double Wishbone Independent Suspension",
+        "rear_suspension": "Leaf Spring Suspension",
+        "service_brake": "Four-Wheel Hydraulic Disc Brake"
+      },
+      "wheels_and_tires": {
+        "rim_size": "14 in Aluminum",
+        "tire_size": "23x10-14 Off-Road Silent Tire",
+        "tread": "Aggressive off-road tread pattern"
+      },
+      "chassis_and_body": {
+        "chassis": "Aluminum Chassis",
+        "frame": "Aluminum Frame",
+        "body": "Easy-to-remove body",
+        "protection": [
+          "Heavy-duty brush guard",
+          "Running boards",
+          "Rear step"
+        ]
+      },
+      "technology": {
+        "touchscreen": "9-inch Touchscreen with Apple CarPlay & Android Auto",
+        "connectivity": [
+          "Apple CarPlay",
+          "Android Auto",
+          "Bluetooth"
+        ],
+        "dashboard": "Multi-functional dashboard",
+        "sound_system": "Built-in Cuboid Sound Bar",
+        "speaker_lighting": "Illuminated speakers with music-synced lighting"
+      },
+      "features": [
+        "LED headlights",
+        "LED taillights",
+        "High beams",
+        "Low beams",
+        "Daytime running lights",
+        "Turn signals",
+        "Brake lights",
+        "Built-in dash refrigerator",
+        "Overhead storage compartment",
+        "Storage compartment with golf ball & tee holder",
+        "Cup holders",
+        "USB charging port",
+        "Control switches",
+        "Accelerator and brake pedal",
+        "Rear flip-flop seat with cargo functionality"
+      ],
+      "golf_features": {
+        "golf_bag_holder": "Optional",
+        "rear_handrail": true,
+        "golf_ball_and_tee_holder": true
+      },
+      "environmental": {
+        "emissions": "Zero emissions",
+        "noise_level": "Quiet operation with silent off-road tires",
+        "maintenance": "Low maintenance lithium system"
+      },
+      "use_cases": [
+        "Off-road exploration",
+        "Parks",
+        "Resorts",
+        "Large properties",
+        "Community transportation",
+        "Recreational use"
+      ],
+      "available_colors": [
+        "Flamenco Red",
+        "Pearl White",
+        "Mediterranean Blue",
+        "Arctic Gray",
+        "Black Sapphire",
+        "Sky Blue"
+      ],
+      "contact": {
+        "website": "taraelectricvehicles.com",
+        "phone": "909-590-4922",
+        "email": "info@taraelectricvehicles.com"
+      },
+      "notes": [
+        "Lifted design for enhanced off-road capability",
+        "Higher ground clearance than Roadster models",
+        "Silent off-road tires improve ride quality and reduce noise",
+        "Ideal for rugged environments and outdoor use"
+      ]
+    }
+  ]
+}
