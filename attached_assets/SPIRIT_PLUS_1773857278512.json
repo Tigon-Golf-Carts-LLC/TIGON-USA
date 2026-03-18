@@ -1,0 +1,151 @@
+{
+  "brand": "TARA EV",
+  "vehicle_line": "Spirit Plus",
+  "vehicles": [
+    {
+      "model": "Spirit Plus L48105",
+      "vehicle_type": [
+        "Golf Cart",
+        "Fleet Golf Cart",
+        "Personal Transportation Vehicle (PTV)"
+      ],
+      "design_focus": [
+        "Modern Golf Performance",
+        "Comfort and Convenience",
+        "Durability",
+        "Community Navigation"
+      ],
+      "seating": {
+        "capacity": 2,
+        "configuration": "2 Forward Facing",
+        "seat_type": "Premium All-Weather Seats",
+        "water_resistance": "IPX4"
+      },
+      "powertrain": {
+        "battery_type": "48V 105Ah Lithium-Ion",
+        "motor": "6.3kW Motor with EM Brake",
+        "controller": "400A AC Controller",
+        "charger": "17A",
+        "top_speed": "13 MPH",
+        "range": "40+ miles",
+        "charging_time": "3-5 hours"
+      },
+      "dimensions": {
+        "overall_length": "99.6 in",
+        "overall_width": "48 in",
+        "overall_height": "78 in",
+        "wheelbase": "64.7 in",
+        "minimum_ground_clearance": "5.3 in",
+        "front_wheel_tread": "35 in",
+        "rear_wheel_tread": "39.2 in",
+        "minimum_turning_radius": "≤9.2 ft"
+      },
+      "weight": {
+        "curb_weight": "860 lbs",
+        "maximum_gross_weight": "1190 lbs"
+      },
+      "performance": {
+        "braking_distance": "≤9.8 ft",
+        "maximum_gradability": "25%"
+      },
+      "steering_and_suspension": {
+        "steering": "Self-Compensating Reduction Rack and Pinion",
+        "front_suspension": "Double Wishbone Independent Suspension",
+        "rear_suspension": "Leaf Spring Suspension",
+        "service_brake": "Four-Wheel Hydraulic Disc Brake"
+      },
+      "wheels_and_tires": {
+        "rim_size": "12 in Aluminum",
+        "tire_size": "205/50R12"
+      },
+      "chassis_and_body": {
+        "chassis": "Aluminum Chassis",
+        "frame": "Aluminum Frame",
+        "canopy_supports": "Aluminum Canopy Supports",
+        "body": "Easy-to-remove body"
+      },
+      "features": [
+        "Multi-functional dashboard",
+        "9-inch Bluetooth touchscreen",
+        "LED headlights",
+        "LED taillights",
+        "High beams",
+        "Low beams",
+        "Daytime running lights",
+        "Turn signals",
+        "Brake lights",
+        "Built-in cuboid sound bar",
+        "Illuminated speakers",
+        "Overhead storage compartment",
+        "Storage compartment with golf ball and tee holder",
+        "Golf bag holder and storage basket",
+        "Retractable golf bag cover",
+        "Golf ball washer (optional)",
+        "Sand bottle",
+        "Caddy master cooler",
+        "Refrigerator",
+        "Adjustable steering column",
+        "Control switches",
+        "Roof drainage",
+        "USB-friendly storage and utility layout"
+      ],
+      "golf_features": {
+        "golf_bag_holder": true,
+        "storage_basket": true,
+        "retractable_golf_bag_cover": true,
+        "golf_ball_washer": "Optional",
+        "golf_ball_and_tee_holder": true,
+        "sand_bottle": true,
+        "caddy_master_cooler": true,
+        "designed_for_golfing": true
+      },
+      "technology": {
+        "touchscreen": "9-inch Bluetooth Touchscreen",
+        "wireless_connectivity": true,
+        "sound_system": "Built-in Cuboid Sound Bar",
+        "speaker_lighting": "Illuminated speakers with adjustable light modes",
+        "battery_management": {
+          "integrated_management_system": true,
+          "on_off_switch": true,
+          "state_of_charge_gauge": true
+        }
+      },
+      "environmental": {
+        "emissions": "Zero emissions",
+        "maintenance": "Maintenance-free lithium powertrain",
+        "battery_benefits": [
+          "Reduced weight",
+          "Faster charging",
+          "Extended lifespan",
+          "Maintenance-free operation",
+          "Lower electricity costs"
+        ]
+      },
+      "use_cases": [
+        "Golf courses",
+        "Golf clubs",
+        "Turf-friendly communities",
+        "Gated communities",
+        "Personal transportation"
+      ],
+      "available_colors": [
+        "Arctic Gray",
+        "Beige",
+        "Pearl White (Pre-Order Only)",
+        "Green (Pre-Order Only)",
+        "Portimao Blue (Pre-Order Only)"
+      ],
+      "contact": {
+        "website": "taraelectricvehicles.com",
+        "phone": "909-590-4922",
+        "email": "info@taraelectricvehicles.com"
+      },
+      "notes": [
+        "Optional GPS system mentioned in model overview",
+        "Luxury-focused golf cart with community-ready usability",
+        "Aluminum chassis and lithium battery improve nimble handling",
+        "Built for golfers seeking comfort, performance, and practical storage"
+      ]
+    }
+  ]
+}
