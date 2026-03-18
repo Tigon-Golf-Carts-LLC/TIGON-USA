@@ -1,24 +1,42 @@
 import { Link, useLocation } from "wouter";
-import { Phone, Menu, X, Sun, Moon } from "lucide-react";
+import { Phone, Menu, X, Sun, Moon, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useTheme } from "@/components/theme-provider";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
+
+const brandLinks = [
+  { href: "/denago", label: "DENAGO" },
+  { href: "/evolution", label: "EVOLUTION" },
+];
+
+const navLinks = [
+  { href: "/", label: "Home" },
+  { href: "/inventory", label: "Inventory" },
+  { href: "/inventory?isNew=true", label: "New Carts" },
+  { href: "/inventory?isUsed=true", label: "Used Carts" },
+  { href: "/financing", label: "Financing" },
+];
 
 export function Header() {
   const [location] = useLocation();
   const { theme, toggleTheme } = useTheme();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [brandsOpen, setBrandsOpen] = useState(false);
+  const [mobileBrandsOpen, setMobileBrandsOpen] = useState(false);
+  const dropdownRef = useRef<HTMLDivElement>(null);
 
-  const navLinks = [
-    { href: "/", label: "Home" },
-    { href: "/inventory", label: "Inventory" },
-    { href: "/inventory?isNew=true", label: "New Carts" },
-    { href: "/inventory?isUsed=true", label: "Used Carts" },
-    { href: "/denago", label: "DENAGO" },
-    { href: "/evolution", label: "EVOLUTION" },
-    { href: "/financing", label: "Financing" },
-  ];
+  const isBrandActive = brandLinks.some((b) => location.startsWith(b.href));
+
+  useEffect(() => {
+    function handleClickOutside(e: MouseEvent) {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
+        setBrandsOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
 
   return (
     <header className="sticky top-0 z-[100] border-b bg-background/95 backdrop-blur-md">
@@ -45,6 +63,35 @@ export function Header() {
                 </Button>
               </Link>
             ))}
+
+            <div className="relative" ref={dropdownRef}>
+              <Button
+                variant={isBrandActive ? "secondary" : "ghost"}
+                size="sm"
+                onClick={() => setBrandsOpen((o) => !o)}
+                data-testid="nav-brands"
+                className="flex items-center gap-1"
+              >
+                Brands
+                <ChevronDown className={`h-3.5 w-3.5 transition-transform duration-200 ${brandsOpen ? "rotate-180" : ""}`} />
+              </Button>
+
+              {brandsOpen && (
+                <div className="absolute left-0 top-full mt-1 w-40 rounded-md border bg-background shadow-lg py-1 z-[200]">
+                  {brandLinks.map((link) => (
+                    <Link key={link.href} href={link.href}>
+                      <button
+                        className={`w-full text-left px-3 py-2 text-sm font-medium hover:bg-muted transition-colors ${location.startsWith(link.href) ? "text-primary" : "text-foreground"}`}
+                        onClick={() => setBrandsOpen(false)}
+                        data-testid={`nav-brand-${link.label.toLowerCase()}`}
+                      >
+                        {link.label}
+                      </button>
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
           </nav>
 
           <div className="flex items-center gap-2">
@@ -97,6 +144,33 @@ export function Header() {
                 </Button>
               </Link>
             ))}
+
+            <Button
+              variant={isBrandActive ? "secondary" : "ghost"}
+              className="w-full justify-start"
+              onClick={() => setMobileBrandsOpen((o) => !o)}
+              data-testid="nav-mobile-brands"
+            >
+              Brands
+              <ChevronDown className={`h-3.5 w-3.5 ml-auto transition-transform duration-200 ${mobileBrandsOpen ? "rotate-180" : ""}`} />
+            </Button>
+
+            {mobileBrandsOpen && (
+              <div className="pl-4 space-y-1">
+                {brandLinks.map((link) => (
+                  <Link key={link.href} href={link.href}>
+                    <Button
+                      variant={location.startsWith(link.href) ? "secondary" : "ghost"}
+                      className="w-full justify-start text-sm"
+                      onClick={() => { setMobileMenuOpen(false); setMobileBrandsOpen(false); }}
+                      data-testid={`nav-mobile-brand-${link.label.toLowerCase()}`}
+                    >
+                      {link.label}
+                    </Button>
+                  </Link>
+                ))}
+              </div>
+            )}
           </div>
         </div>
       )}
