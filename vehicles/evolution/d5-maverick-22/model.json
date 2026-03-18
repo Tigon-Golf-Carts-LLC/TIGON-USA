@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d5-maverick-22",
+  "name": "D5 MAVERICK 2+2",
+  "series": "D5 MAVERICK 2+2",
+  "groupName": "D5 MAVERICK",
+  "tagline": "Sporty 2+2 seating. Zero emissions.",
+  "description": "Sporty 2+2 seating layout with agile handling and electric efficiency.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "35–45 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "D5 Maverick",
+  "features": [
+    "2+2 Seating Configuration",
+    "Sport-Oriented Handling",
+    "Agile Performance",
+    "Electric AC Motor",
+    "Lithium Battery",
+    "LED Lighting",
+    "Digital Display",
+    "Durable Frame"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "35–45 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers (2+2)"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "800 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

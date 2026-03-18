@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "classic-2-pro",
+  "name": "CLASSIC 2 PRO",
+  "series": "CLASSIC 2 PRO",
+  "groupName": "CLASSIC",
+  "tagline": "Pro-level performance. Classic style.",
+  "description": "Classic 2 with enhanced performance, premium components, and lithium battery option.",
+  "price": "Call for Pricing",
+  "seats": "2",
+  "range": "35–45 miles",
+  "topSpeed": "19 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Classic / Golf",
+  "features": [
+    "Pro-Grade Components",
+    "Lithium Battery Option",
+    "Enhanced Performance",
+    "Premium Upholstery",
+    "Classic Styling",
+    "Digital Dash",
+    "Reliable Operation",
+    "Golf-Ready"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "19 mph"
+    },
+    {
+      "label": "Range",
+      "value": "35–45 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "2 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion Option"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "600 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "carrier-6-plus",
+  "name": "CARRIER 6 PLUS",
+  "series": "CARRIER 6 PLUS",
+  "groupName": "CARRIER",
+  "tagline": "Built to carry. Built to last.",
+  "description": "6-passenger utility vehicle for passenger transport and cargo work — communities, resorts, and businesses.",
+  "price": "Call for Pricing",
+  "seats": "6",
+  "range": "38 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Carrier / Utility",
+  "features": [
+    "6-Passenger Utility Vehicle",
+    "Enhanced Cargo Capacity",
+    "Work-Ready Features",
+    "Durable Construction",
+    "Heavy-Duty Frame",
+    "Versatile Configuration",
+    "Commercial Grade",
+    "Reliable Power"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "38 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "6 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "1,200 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

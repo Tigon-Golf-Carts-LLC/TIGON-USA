@@ -1,0 +1,67 @@
+{
+  "brand": "DENAGO",
+  "slug": "ev-nomad",
+  "name": "DENAGO NOMAD",
+  "series": "NOMAD",
+  "tagline": "Adventure-ready for any terrain.",
+  "description": "The DENAGO NOMAD is built for exploration with all-terrain tires, lifted suspension, and enhanced ground clearance.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "45 miles",
+  "topSpeed": "25 mph",
+  "driveType": "2x4",
+  "category": "Off-Road / Adventure",
+  "features": [
+    "All-Terrain Tires",
+    "Lifted Suspension",
+    "Adventure Package",
+    "Enhanced Ground Clearance",
+    "Rugged Construction",
+    "Off-Road Capabilities",
+    "Durable Frame",
+    "Weather Protection"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "45 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "2x4"
+    },
+    {
+      "label": "Tires",
+      "value": "All-Terrain"
+    },
+    {
+      "label": "Suspension",
+      "value": "Lifted"
+    },
+    {
+      "label": "Payload",
+      "value": "1,000 lbs"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/denago-ev/nomad/"
+}

@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "forester-4-plus",
+  "name": "FORESTER 4 PLUS",
+  "series": "FORESTER 4 PLUS",
+  "groupName": "FORESTER",
+  "tagline": "Off-road adventure. 4-seat confidence.",
+  "description": "Off-road-ready 4-passenger EV with lifted suspension, all-terrain tires, and rugged construction for trails and farms.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "40–50 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Forester / Off-Road",
+  "features": [
+    "Off-Road Ready Platform",
+    "Lifted Suspension",
+    "All-Terrain Tires",
+    "Rugged Construction",
+    "4-Passenger Seating",
+    "Enhanced Ground Clearance",
+    "Adventure Package",
+    "Durable Frame"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "40–50 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "High-Torque AC Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Clearance",
+      "value": "8+ inches"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

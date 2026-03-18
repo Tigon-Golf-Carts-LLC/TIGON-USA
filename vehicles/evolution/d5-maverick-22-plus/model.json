@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d5-maverick-22-plus",
+  "name": "D5 MAVERICK 2+2 PLUS",
+  "series": "D5 MAVERICK 2+2 PLUS",
+  "groupName": "D5 MAVERICK",
+  "tagline": "Enhanced 2+2 with premium upgrades.",
+  "description": "Maverick 2+2 with premium comfort, extended range, and enhanced amenities.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "35–45 miles",
+  "topSpeed": "19 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "D5 Maverick",
+  "features": [
+    "Premium 2+2 Configuration",
+    "Enhanced Comfort Package",
+    "Extended Range",
+    "Premium Upholstery",
+    "Sport Handling",
+    "Advanced Electronics",
+    "LED Package",
+    "All-Weather Protection"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "19 mph"
+    },
+    {
+      "label": "Range",
+      "value": "35–45 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers (2+2)"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "800 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

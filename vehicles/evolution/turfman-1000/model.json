@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "turfman-1000",
+  "name": "TURFMAN 1000",
+  "series": "TURFMAN 1000",
+  "groupName": "TURFMAN",
+  "tagline": "Heavy-duty commercial power.",
+  "description": "Flagship commercial utility vehicle for heavy-duty landscaping and turf management. 1,000 lb payload, 1,800 lb towing, extended range.",
+  "price": "Call for Pricing",
+  "seats": "2",
+  "range": "40–60 miles",
+  "topSpeed": "15 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Turfman / Commercial",
+  "features": [
+    "Commercial Grade Heavy-Duty",
+    "1,000 lb Payload Capacity",
+    "1,800 lb Towing Capacity",
+    "High-Efficiency Electric Motor",
+    "Deep Cycle Battery",
+    "Heavy-Duty Cargo Bed",
+    "Professional Landscaping Ready",
+    "Adaptable Configuration"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "15 mph"
+    },
+    {
+      "label": "Range",
+      "value": "40–60 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "2 Adults"
+    },
+    {
+      "label": "Motor",
+      "value": "Heavy-Duty Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Deep Cycle Lead Acid"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Payload",
+      "value": "1,000 lbs"
+    },
+    {
+      "label": "Towing",
+      "value": "1,800 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

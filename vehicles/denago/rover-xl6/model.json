@@ -1,0 +1,67 @@
+{
+  "brand": "DENAGO",
+  "slug": "ev-rover-xl6",
+  "name": "DENAGO ROVER XL6",
+  "series": "ROVER XL6",
+  "tagline": "The pinnacle of electric family luxury.",
+  "description": "The DENAGO ROVER XL6 represents the pinnacle of family electric vehicle luxury — extended 6-seat configuration with premium materials and superior build quality.",
+  "price": "Call for Pricing",
+  "seats": "6",
+  "range": "50 miles",
+  "topSpeed": "25 mph",
+  "driveType": "2x4",
+  "category": "Family / Luxury",
+  "features": [
+    "Extended 6-Seat Configuration",
+    "Premium Materials",
+    "Enhanced Comfort",
+    "Smart Technology",
+    "Advanced Suspension",
+    "Luxury Appointments",
+    "Superior Build Quality",
+    "Modern Design"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "50 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "6 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Premium Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "2x4"
+    },
+    {
+      "label": "Interior",
+      "value": "Premium Package"
+    },
+    {
+      "label": "Build",
+      "value": "Superior Quality"
+    },
+    {
+      "label": "Payload",
+      "value": "1,200 lbs"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/denago-ev/rover-xl6/"
+}

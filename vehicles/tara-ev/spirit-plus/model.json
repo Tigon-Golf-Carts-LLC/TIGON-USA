@@ -1,0 +1,94 @@
+{
+  "brand": "TARA EV",
+  "slug": "spirit-plus",
+  "name": "SPIRIT PLUS",
+  "series": "SPIRIT PLUS",
+  "tagline": "Drive your game with performance, comfort, and style.",
+  "description": "Luxury-focused golf cart. 6.3 kW AC motor, 48V 105Ah lithium, aluminum chassis, 13 mph, 40+ miles, 3–5 hr charge. 9\" Bluetooth touchscreen, built-in soundbar with illuminated speakers, refrigerator, IPX4 all-weather seats, 4-wheel hydraulic disc brakes, 12 in. aluminum rims.",
+  "price": "Call for Pricing",
+  "seats": "2",
+  "range": "40+ miles",
+  "topSpeed": "13 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Spirit",
+  "features": [
+    "6.3 kW AC Motor with EM Brake",
+    "48V 105Ah Lithium-Ion Battery",
+    "40+ Mile Range",
+    "3–5 Hour Charge Time",
+    "Aluminum Chassis & Frame",
+    "9\" Bluetooth Touchscreen",
+    "Built-In Cuboid Sound Bar with Illuminated Speakers",
+    "Premium IPX4 All-Weather Seats",
+    "Full LED Lighting (Headlights, DRL, Turn, Brake)",
+    "Built-In Refrigerator",
+    "Golf Bag Holder + Retractable Bag Cover",
+    "Caddy Master Cooler + Sand Bottle",
+    "Scorecard Holder + Golf Ball & Tee Storage",
+    "Four-Wheel Hydraulic Disc Brakes",
+    "12 in. Aluminum Rims"
+  ],
+  "specs": [
+    {
+      "label": "Motor",
+      "value": "6.3 kW AC w/ EM Brake"
+    },
+    {
+      "label": "Battery",
+      "value": "48V 105Ah Lithium-Ion"
+    },
+    {
+      "label": "Controller",
+      "value": "400A AC Controller"
+    },
+    {
+      "label": "Top Speed",
+      "value": "13 mph"
+    },
+    {
+      "label": "Range",
+      "value": "40+ miles"
+    },
+    {
+      "label": "Charging",
+      "value": "3–5 hours (17A charger)"
+    },
+    {
+      "label": "Seating",
+      "value": "2 Passengers"
+    },
+    {
+      "label": "Gradability",
+      "value": "25% incline"
+    },
+    {
+      "label": "Curb Weight",
+      "value": "860 lbs"
+    },
+    {
+      "label": "Max Load",
+      "value": "1,190 lbs"
+    },
+    {
+      "label": "Rim Size",
+      "value": "12 in. Aluminum"
+    },
+    {
+      "label": "Tire Size",
+      "value": "205/50R12"
+    },
+    {
+      "label": "Brakes",
+      "value": "4-Wheel Hydraulic Disc"
+    },
+    {
+      "label": "Front Suspension",
+      "value": "Double Wishbone Independent"
+    },
+    {
+      "label": "Rear Suspension",
+      "value": "Leaf Spring"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/"
+}

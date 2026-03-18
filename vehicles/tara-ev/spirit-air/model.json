@@ -1,0 +1,94 @@
+{
+  "brand": "TARA EV",
+  "slug": "spirit-air",
+  "name": "SPIRIT AIR",
+  "series": "SPIRIT AIR",
+  "tagline": "Redefining golf course mobility.",
+  "description": "Built for golf course and fleet environments. 6.3 kW AC motor, 48V lithium, 400A controller, 13 mph, 40-mile range, 3–5 hr charge, 816 lb curb weight, 1,146 lb max load, 10 in. aluminum rims, 205/50-10 tires, double wishbone front suspension, ≤9.2 ft turning radius.",
+  "price": "Call for Pricing",
+  "seats": "2",
+  "range": "Up to 40 miles",
+  "topSpeed": "13 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Spirit",
+  "features": [
+    "6.3 kW AC Motor with EM Brake",
+    "48V Lithium-Ion Battery",
+    "Up to 40-Mile Range",
+    "3–5 Hour Charge Time",
+    "25% Grade Climbing (Full Load)",
+    "Golf Bag Holder with Storage Basket",
+    "Retractable Golf Bag Cover",
+    "Caddy Master Cooler",
+    "Scorecard Holder Clip",
+    "USB Charging Port",
+    "Open Glove Box with Golf Ball & Tee Holder",
+    "Adjustable Steering Column",
+    "10 in. Aluminum Rims",
+    "Double Wishbone Front Suspension",
+    "Zero Emissions / Low Maintenance"
+  ],
+  "specs": [
+    {
+      "label": "Motor",
+      "value": "6.3 kW AC w/ EM Brake"
+    },
+    {
+      "label": "Battery",
+      "value": "48V Lithium-Ion"
+    },
+    {
+      "label": "Controller",
+      "value": "400A AC Controller"
+    },
+    {
+      "label": "Top Speed",
+      "value": "13 mph"
+    },
+    {
+      "label": "Range",
+      "value": "Up to 40 miles"
+    },
+    {
+      "label": "Charging",
+      "value": "3–5 hours (17A charger)"
+    },
+    {
+      "label": "Seating",
+      "value": "2 Passengers"
+    },
+    {
+      "label": "Gradability",
+      "value": "25% incline (full load)"
+    },
+    {
+      "label": "Curb Weight",
+      "value": "816 lbs"
+    },
+    {
+      "label": "Max Load",
+      "value": "1,146 lbs"
+    },
+    {
+      "label": "Rim Size",
+      "value": "10 in. Aluminum"
+    },
+    {
+      "label": "Tire Size",
+      "value": "205/50-10"
+    },
+    {
+      "label": "Front Suspension",
+      "value": "Double Wishbone Independent"
+    },
+    {
+      "label": "Rear Suspension",
+      "value": "Leaf Spring"
+    },
+    {
+      "label": "Turning Radius",
+      "value": "≤9.2 ft"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/"
+}

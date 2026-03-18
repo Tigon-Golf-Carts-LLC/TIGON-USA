@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "turfman-200",
+  "name": "TURFMAN 200",
+  "series": "TURFMAN 200",
+  "groupName": "TURFMAN",
+  "tagline": "Lightweight turf management.",
+  "description": "Lightweight electric utility vehicle for turf management, landscaping, and light commercial use. Low ground pressure and quiet electric operation.",
+  "price": "Call for Pricing",
+  "seats": "2",
+  "range": "30–40 miles",
+  "topSpeed": "15 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Turfman / Commercial",
+  "features": [
+    "Lightweight Construction",
+    "Turf-Safe Low Pressure Tires",
+    "Quiet Electric Operation",
+    "Commercial-Grade Build",
+    "Heavy-Duty Cargo Bed",
+    "Easy Maintenance",
+    "Compact & Maneuverable",
+    "Landscaping Ready"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "15 mph"
+    },
+    {
+      "label": "Range",
+      "value": "30–40 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "2 Adults"
+    },
+    {
+      "label": "Motor",
+      "value": "Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Deep Cycle Lead Acid"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Payload",
+      "value": "600 lbs"
+    },
+    {
+      "label": "Towing",
+      "value": "1,200 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

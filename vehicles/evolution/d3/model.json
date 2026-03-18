@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d3",
+  "name": "D3",
+  "series": "D3",
+  "groupName": "D3",
+  "tagline": "Compact power. Big capability.",
+  "description": "Compact 4-passenger electric vehicle built for performance and versatility.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "35–45 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "D3",
+  "features": [
+    "Compact D3 Platform",
+    "AC Electric Motor",
+    "4-Passenger Seating",
+    "Lithium Battery",
+    "LED Lighting",
+    "Digital Display",
+    "Durable Frame",
+    "Low Maintenance"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "35–45 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "800 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

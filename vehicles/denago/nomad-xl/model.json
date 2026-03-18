@@ -1,0 +1,67 @@
+{
+  "brand": "DENAGO",
+  "slug": "ev-nomad-xl",
+  "name": "DENAGO NOMAD XL",
+  "series": "NOMAD XL",
+  "tagline": "Extended range. Elevated adventure.",
+  "description": "The DENAGO NOMAD XL takes the Nomad platform further with an extended range battery, premium off-road package, and enhanced cargo capacity.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "55 miles",
+  "topSpeed": "25 mph",
+  "driveType": "2x4",
+  "category": "Off-Road / Adventure",
+  "features": [
+    "Extended Range Battery",
+    "Premium Off-Road Package",
+    "Enhanced Cargo Space",
+    "All-Weather Protection",
+    "Superior Suspension",
+    "Heavy-Duty Construction",
+    "Advanced Battery Management",
+    "Premium Interior"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "55 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Extended Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "2x4"
+    },
+    {
+      "label": "Cargo",
+      "value": "Enhanced Capacity"
+    },
+    {
+      "label": "Suspension",
+      "value": "Heavy-Duty Lifted"
+    },
+    {
+      "label": "Payload",
+      "value": "1,100 lbs"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/denago-ev/nomad-xl/"
+}

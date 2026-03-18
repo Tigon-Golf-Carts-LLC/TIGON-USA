@@ -1,0 +1,59 @@
+{
+  "brand": "SWIFT EV",
+  "slug": "mach-4",
+  "name": "MACH 4",
+  "series": "MACH 4",
+  "tagline": "100% street legal. Made in the USA.",
+  "description": "The Swift EV Mach 4 is a fully street-legal 4-passenger electric golf cart built and manufactured in the USA. All-aluminum chassis, 5kW motor, 48V power, adjustable front suspension, and 23-inch all-terrain tires.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "22 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Street Legal / LSV",
+  "features": [
+    "100% Street Legal (LSV / NEV)",
+    "Manufactured in the USA",
+    "All-Aluminum Chassis",
+    "5kW Electric Motor",
+    "48V Power System",
+    "Adjustable Front-End Suspension",
+    "23-Inch All-Terrain Tires",
+    "8-Year Battery & Vehicle Warranty"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "22 miles avg."
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "5kW Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "48V Lead Acid"
+    },
+    {
+      "label": "Rim Size",
+      "value": "14 in"
+    },
+    {
+      "label": "Tire Size",
+      "value": "23 in"
+    },
+    {
+      "label": "Warranty",
+      "value": "8 Years"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/swift-ev/mach-4/"
+}

@@ -1,0 +1,59 @@
+{
+  "brand": "SWIFT EV",
+  "slug": "mach-4e",
+  "name": "MACH 4E",
+  "series": "MACH 4E",
+  "tagline": "Mach 4 power. Eco Lithium efficiency.",
+  "description": "The Swift EV Mach 4E is the lithium-upgraded version of the Mach 4 — same street-legal, USA-made, all-aluminum platform with Eco Lithium battery for improved efficiency and faster charging.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "22+ miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Street Legal / LSV",
+  "features": [
+    "100% Street Legal (LSV / NEV)",
+    "Manufactured in the USA",
+    "Eco Lithium Battery System",
+    "Faster Charging vs. Lead Acid",
+    "Extended Battery Lifespan",
+    "All-Aluminum Chassis",
+    "5kW Electric Motor",
+    "8-Year Battery Warranty"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "22+ miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "5kW Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "48V Eco Lithium"
+    },
+    {
+      "label": "Rim Size",
+      "value": "14 in"
+    },
+    {
+      "label": "Tire Size",
+      "value": "23 in"
+    },
+    {
+      "label": "Warranty",
+      "value": "8 Years (Battery)"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/swift-ev/mach-4/"
+}

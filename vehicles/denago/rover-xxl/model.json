@@ -1,0 +1,67 @@
+{
+  "brand": "DENAGO",
+  "slug": "ev-rover-xxl",
+  "name": "DENAGO ROVER XXL",
+  "series": "ROVER XXL",
+  "tagline": "Maximum capacity. Ultimate luxury.",
+  "description": "The DENAGO ROVER XXL accommodates up to 8 passengers with an ultra-premium interior, advanced technology, and industry-leading range.",
+  "price": "Call for Pricing",
+  "seats": "8",
+  "range": "60 miles",
+  "topSpeed": "25 mph",
+  "driveType": "2x4",
+  "category": "Family / Commercial",
+  "features": [
+    "8-Passenger Maximum Capacity",
+    "Ultra-Premium Interior",
+    "Advanced Technology Suite",
+    "Superior Performance",
+    "Extended Range Battery",
+    "Premium Entertainment",
+    "Luxury Seating",
+    "State-of-the-Art Features"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "60 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "8 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "High-Performance AC Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Extended Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "10–12 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "2x4"
+    },
+    {
+      "label": "Interior",
+      "value": "Ultra-Premium"
+    },
+    {
+      "label": "Payload",
+      "value": "1,600 lbs"
+    },
+    {
+      "label": "Technology",
+      "value": "Advanced Suite"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/denago-ev/rover-xxl/"
+}

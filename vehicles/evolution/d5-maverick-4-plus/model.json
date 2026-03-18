@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d5-maverick-4-plus",
+  "name": "D5 MAVERICK 4 PLUS",
+  "series": "D5 MAVERICK 4 PLUS",
+  "groupName": "D5 MAVERICK",
+  "tagline": "Sport performance. Premium package.",
+  "description": "Sport-oriented 4-passenger with premium features and enhanced performance.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "42 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "D5 Maverick",
+  "features": [
+    "Sport-Oriented Design",
+    "Enhanced Performance",
+    "Agile Handling",
+    "Premium Features Package",
+    "Durable Construction",
+    "Advanced Technology",
+    "Comfortable Seating",
+    "Reliable Power"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "42 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "800 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "turfman-800",
+  "name": "TURFMAN 800",
+  "series": "TURFMAN 800",
+  "groupName": "TURFMAN",
+  "tagline": "Mid-range commercial turf workhorse.",
+  "description": "Mid-range commercial utility vehicle for demanding turf management. Enhanced payload and extended range for full-day commercial use.",
+  "price": "Call for Pricing",
+  "seats": "2",
+  "range": "40–55 miles",
+  "topSpeed": "15 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Turfman / Commercial",
+  "features": [
+    "Enhanced Payload Capacity",
+    "Extended Commercial Range",
+    "Commercial-Grade Motor",
+    "Durable Cargo Bed",
+    "Turf-Safe Tires",
+    "Heavy-Duty Construction",
+    "All-Day Operation Ready",
+    "Professional Grade"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "15 mph"
+    },
+    {
+      "label": "Range",
+      "value": "40–55 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "2 Adults"
+    },
+    {
+      "label": "Motor",
+      "value": "Heavy-Duty Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Enhanced Capacity"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Payload",
+      "value": "800 lbs"
+    },
+    {
+      "label": "Towing",
+      "value": "1,500 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d5-ranger-22-plus",
+  "name": "D5 RANGER 2+2 PLUS",
+  "series": "D5 RANGER 2+2 PLUS",
+  "groupName": "D5 RANGER",
+  "tagline": "Premium 2+2 comfort and range.",
+  "description": "Ranger 2+2 with premium upgrade package — extra comfort, extended range, premium upholstery.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "30–45 miles",
+  "topSpeed": "19 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "D5 Ranger",
+  "features": [
+    "Premium 2+2 Package",
+    "Enhanced Comfort Features",
+    "Extended Range Option",
+    "Premium Upholstery",
+    "Advanced Technology",
+    "LED Lighting Package",
+    "All-Weather Protection",
+    "Quality Craftsmanship"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "19 mph"
+    },
+    {
+      "label": "Range",
+      "value": "30–45 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers (2+2)"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "800 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

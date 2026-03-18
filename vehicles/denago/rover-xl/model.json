@@ -1,0 +1,67 @@
+{
+  "brand": "DENAGO",
+  "slug": "ev-rover-xl",
+  "name": "DENAGO ROVER XL",
+  "series": "ROVER XL",
+  "tagline": "Luxury family transportation.",
+  "description": "The DENAGO ROVER XL seats 6 passengers in premium comfort with luxury interior, advanced safety, and smart technology.",
+  "price": "Call for Pricing",
+  "seats": "6",
+  "range": "50 miles",
+  "topSpeed": "25 mph",
+  "driveType": "2x4",
+  "category": "Family / Luxury",
+  "features": [
+    "6-Passenger Seating",
+    "Luxury Interior",
+    "Advanced Safety Features",
+    "Premium Sound System",
+    "Climate Control Ready",
+    "Premium Materials",
+    "Enhanced Comfort",
+    "Smart Technology"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "50 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "6 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "2x4"
+    },
+    {
+      "label": "Interior",
+      "value": "Luxury Package"
+    },
+    {
+      "label": "Safety",
+      "value": "Advanced Suite"
+    },
+    {
+      "label": "Payload",
+      "value": "1,200 lbs"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/denago-ev/rover-xl/"
+}

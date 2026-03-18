@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d5-ranger-6",
+  "name": "D5 RANGER 6",
+  "series": "D5 RANGER 6",
+  "groupName": "D5 RANGER",
+  "tagline": "Six passengers. Ranger reliability.",
+  "description": "6-passenger electric vehicle on the reliable Ranger platform. Spacious and efficient for community transport and large groups.",
+  "price": "Call for Pricing",
+  "seats": "6",
+  "range": "35–45 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "D5 Ranger",
+  "features": [
+    "6-Passenger Capacity",
+    "Ranger Reliability",
+    "Spacious Interior",
+    "Electric AC Motor",
+    "LED Lighting",
+    "Quality Construction",
+    "Easy Operation",
+    "Versatile Use"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "35–45 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "6 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "1,000 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

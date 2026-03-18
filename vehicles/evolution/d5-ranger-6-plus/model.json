@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d5-ranger-6-plus",
+  "name": "D5 RANGER 6 PLUS",
+  "series": "D5 RANGER 6 PLUS",
+  "groupName": "D5 RANGER",
+  "tagline": "Premium 6-seat family transportation.",
+  "description": "6-passenger Ranger with premium comfort, enhanced performance, and reliable electric power.",
+  "price": "Call for Pricing",
+  "seats": "6",
+  "range": "40 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "D5 Ranger",
+  "features": [
+    "Extended 6-Passenger Seating",
+    "Premium Comfort Features",
+    "Enhanced Performance",
+    "Superior Build Quality",
+    "Advanced Electrical System",
+    "Comfortable Interior",
+    "Reliable Operation",
+    "Quality Craftsmanship"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "40 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "6 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "1,100 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

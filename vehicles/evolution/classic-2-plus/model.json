@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "classic-2-plus",
+  "name": "CLASSIC 2 PLUS",
+  "series": "CLASSIC 2 PLUS",
+  "groupName": "CLASSIC",
+  "tagline": "Simple, reliable, timeless.",
+  "description": "Entry-level 2-passenger electric golf cart. Classic styling, proven electric technology, easy operation for golf course, neighborhood, or community use.",
+  "price": "Call for Pricing",
+  "seats": "2",
+  "range": "30–40 miles",
+  "topSpeed": "19 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Classic / Golf",
+  "features": [
+    "Classic 2-Passenger Design",
+    "Reliable Electric Power",
+    "Easy Operation",
+    "Lightweight Construction",
+    "Standard Charging System",
+    "Golf-Ready Configuration",
+    "Low Maintenance",
+    "Value Pricing"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "19 mph"
+    },
+    {
+      "label": "Range",
+      "value": "30–40 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "2 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lead Acid"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "600 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

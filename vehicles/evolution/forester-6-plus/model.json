@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "forester-6-plus",
+  "name": "FORESTER 6 PLUS",
+  "series": "FORESTER 6 PLUS",
+  "groupName": "FORESTER",
+  "tagline": "Adventure for the whole crew.",
+  "description": "Off-road-ready 6-passenger EV — rugged capability meets family-sized seating for outdoor group adventures.",
+  "price": "Call for Pricing",
+  "seats": "6",
+  "range": "40–50 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Forester / Off-Road",
+  "features": [
+    "6-Passenger Off-Road Design",
+    "Lifted Suspension",
+    "All-Terrain Tires",
+    "Heavy-Duty Frame",
+    "Group Adventure Ready",
+    "Enhanced Ground Clearance",
+    "Adventure Package",
+    "Rugged Construction"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "40–50 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "6 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "High-Torque AC Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Clearance",
+      "value": "8+ inches"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

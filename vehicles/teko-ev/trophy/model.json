@@ -1,0 +1,83 @@
+{
+  "brand": "TEKO EV",
+  "slug": "trophy",
+  "name": "TROPHY",
+  "series": "TROPHY",
+  "tagline": "Comfort, efficiency, and power in one sleek package.",
+  "description": "4-seat forward-facing, 5 kW AC motor, 51.2V LiFePO4, 19 mph, 40 miles, 880+ lb haul. Ambient under-seat LEDs, rooftop cabin lights, music-synced speaker lights with 5 selectable modes. 10.1\" LCD CarPlay touchscreen, HD camera.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "Up to 40 miles",
+  "topSpeed": "19 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Trophy",
+  "features": [
+    "4-Seat Forward-Facing Layout",
+    "5 kW AC Electric Motor",
+    "51.2V LiFePO4 Lithium Battery",
+    "Up to 40-Mile Range",
+    "3.5-Hour Fast Charge",
+    "880+ lb Hauling Capacity",
+    "Ambient Under-Seat & Rooftop LED Lighting",
+    "Music-Synced LED Speaker Lights (5 Modes)",
+    "Signature LED Front Lighting",
+    "Premium Sound System",
+    "10.1\" LCD Touchscreen with Apple CarPlay & Android Auto",
+    "HD Rear-View Camera",
+    "One-Touch Start & Rotary Gear Selector",
+    "Multifunction Steering Controls",
+    "Lifetime Chassis Warranty",
+    "8-Year Battery Warranty"
+  ],
+  "specs": [
+    {
+      "label": "Motor",
+      "value": "5 kW AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "51.2V LiFePO4 Lithium"
+    },
+    {
+      "label": "Top Speed",
+      "value": "19 mph"
+    },
+    {
+      "label": "Range",
+      "value": "Up to 40 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers (Forward Facing)"
+    },
+    {
+      "label": "Hauling Capacity",
+      "value": "880+ lbs"
+    },
+    {
+      "label": "Charging",
+      "value": "3.5 hours (fast charge)"
+    },
+    {
+      "label": "Charger Input",
+      "value": "100–240V AC"
+    },
+    {
+      "label": "Lighting Modes",
+      "value": "5 Selectable Modes"
+    },
+    {
+      "label": "Chassis Warranty",
+      "value": "Lifetime"
+    },
+    {
+      "label": "Battery Warranty",
+      "value": "8 Years (Personal Use)"
+    },
+    {
+      "label": "Components Warranty",
+      "value": "2 Years"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/"
+}

@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "classic-4-plus",
+  "name": "CLASSIC 4 PLUS",
+  "series": "CLASSIC 4 PLUS",
+  "groupName": "CLASSIC",
+  "tagline": "Classic comfort for the whole family.",
+  "description": "4-passenger golf cart with classic design and reliable electric performance.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "35 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Classic / Golf",
+  "features": [
+    "Classic Golf Cart Design",
+    "Reliable Performance",
+    "Traditional Styling",
+    "Proven Technology",
+    "Comfortable Seating",
+    "Quality Construction",
+    "Easy Operation",
+    "Value-Oriented"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "35 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lead Acid / Lithium"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "800 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

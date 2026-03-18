@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d5-maverick-42-plus",
+  "name": "D5 MAVERICK 4+2 PLUS",
+  "series": "D5 MAVERICK 4+2 PLUS",
+  "groupName": "D5 MAVERICK",
+  "tagline": "6-seat sport with premium upgrades.",
+  "description": "Maverick 6-passenger (4+2) with premium upgrade package.",
+  "price": "Call for Pricing",
+  "seats": "6",
+  "range": "35–45 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "D5 Maverick",
+  "features": [
+    "4+2 Extended Seating",
+    "6-Passenger Capacity",
+    "Sport Design",
+    "Premium Package",
+    "Enhanced Comfort",
+    "LED Lighting",
+    "Advanced Battery",
+    "Durable Build"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "35–45 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "6 Passengers (4+2)"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "1,000 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

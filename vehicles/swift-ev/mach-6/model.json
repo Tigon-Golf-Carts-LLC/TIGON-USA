@@ -1,0 +1,59 @@
+{
+  "brand": "SWIFT EV",
+  "slug": "mach-6",
+  "name": "MACH 6",
+  "series": "MACH 6",
+  "tagline": "100% street legal. 6-passenger ready.",
+  "description": "The Swift EV Mach 6 is a fully street-legal 6-passenger electric golf cart built in the USA. Extended wheelbase, 1500W inverter, and spacious rear seating.",
+  "price": "Call for Pricing",
+  "seats": "6",
+  "range": "22 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Street Legal / LSV",
+  "features": [
+    "100% Street Legal (LSV / NEV)",
+    "Manufactured in the USA",
+    "All-Aluminum Chassis",
+    "5kW Electric Motor",
+    "1500W Inverter",
+    "Adjustable Front-End Suspension",
+    "23-Inch All-Terrain Tires",
+    "8-Year Battery & Vehicle Warranty"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "22 miles avg."
+    },
+    {
+      "label": "Seating",
+      "value": "6 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "5kW Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "48V Lead Acid"
+    },
+    {
+      "label": "Inverter",
+      "value": "1500W"
+    },
+    {
+      "label": "Rim Size",
+      "value": "14 in"
+    },
+    {
+      "label": "Warranty",
+      "value": "8 Years"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/swift-ev/mach-6/"
+}

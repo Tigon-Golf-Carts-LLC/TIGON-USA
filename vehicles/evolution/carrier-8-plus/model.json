@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "carrier-8-plus",
+  "name": "CARRIER 8 PLUS",
+  "series": "CARRIER 8 PLUS",
+  "groupName": "CARRIER",
+  "tagline": "Maximum passenger capacity. Commercial-grade.",
+  "description": "8-passenger commercial transport built for resorts, campuses, golf courses, and large operations.",
+  "price": "Call for Pricing",
+  "seats": "8",
+  "range": "35 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Carrier / Utility",
+  "features": [
+    "8-Passenger Maximum Capacity",
+    "Commercial-Grade Build",
+    "Heavy-Duty Frame",
+    "Resort & Campus Ready",
+    "Versatile Transport",
+    "Durable Construction",
+    "Reliable Electric Power",
+    "Fleet-Friendly"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "35 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "8 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "High-Torque AC Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "10–12 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "1,600 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

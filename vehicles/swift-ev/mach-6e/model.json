@@ -1,0 +1,59 @@
+{
+  "brand": "SWIFT EV",
+  "slug": "mach-6e",
+  "name": "MACH 6E",
+  "series": "MACH 6E",
+  "tagline": "Mach 6 power. Eco Lithium efficiency.",
+  "description": "The Swift EV Mach 6E is the lithium-upgraded Mach 6 — street-legal, USA-made, 6-passenger platform with Eco Lithium battery. The flagship of the Swift EV Mach lineup.",
+  "price": "Call for Pricing",
+  "seats": "6",
+  "range": "22+ miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Street Legal / LSV",
+  "features": [
+    "100% Street Legal (LSV / NEV)",
+    "Manufactured in the USA",
+    "Eco Lithium Battery System",
+    "Faster Charging vs. Lead Acid",
+    "Extended Battery Lifespan",
+    "All-Aluminum Chassis",
+    "5kW Motor + 1500W Inverter",
+    "8-Year Battery Warranty"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "22+ miles"
+    },
+    {
+      "label": "Seating",
+      "value": "6 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "5kW Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "48V Eco Lithium"
+    },
+    {
+      "label": "Inverter",
+      "value": "1500W"
+    },
+    {
+      "label": "Rim Size",
+      "value": "14 in"
+    },
+    {
+      "label": "Warranty",
+      "value": "8 Years (Battery)"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/swift-ev/mach-6/"
+}

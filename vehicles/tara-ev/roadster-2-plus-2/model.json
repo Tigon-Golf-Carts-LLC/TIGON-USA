@@ -1,0 +1,94 @@
+{
+  "brand": "TARA EV",
+  "slug": "roadster-2-plus-2",
+  "name": "ROADSTER 2+2",
+  "series": "ROADSTER 2+2",
+  "tagline": "Style and functionality for every journey.",
+  "description": "Versatile 4-passenger (2 fwd + 2 rear flip-flop, converts to cargo). 6.3 kW AC motor, 48V 160Ah lithium, 19 mph, 40+ miles, 4 hr charge. 9\" touchscreen CarPlay/Android Auto, soundbar, refrigerator, USB port, rear armrest with built-in storage. 14 in. aluminum rims, 215/45R14.",
+  "price": "$9,695",
+  "seats": "4",
+  "range": "40+ miles",
+  "topSpeed": "19 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Roadster",
+  "features": [
+    "2+2 Seating — Flip-Flop Rear Seat Converts to Cargo",
+    "6.3 kW AC Motor with EM Brake",
+    "48V 160Ah Lithium-Ion Battery (Upgraded)",
+    "19 mph Top Speed",
+    "40+ Mile Range",
+    "25A On-Board Charger (~4 hours)",
+    "9\" Touchscreen with Apple CarPlay & Android Auto",
+    "Built-In Cuboid Sound Bar with Music-Synced Lights",
+    "Premium Soft-Touch Luxury Seats",
+    "Rear Armrest with Built-In Storage + Footrest",
+    "Built-In Dash Refrigerator",
+    "Full LED Lighting (Headlights, DRL, Turn, Brake)",
+    "USB Charging Port",
+    "Four-Wheel Hydraulic Disc Brakes",
+    "14 in. Aluminum Rims"
+  ],
+  "specs": [
+    {
+      "label": "Motor",
+      "value": "6.3 kW AC w/ EM Brake"
+    },
+    {
+      "label": "Battery",
+      "value": "48V 160Ah Lithium-Ion"
+    },
+    {
+      "label": "Controller",
+      "value": "400A AC Controller"
+    },
+    {
+      "label": "Top Speed",
+      "value": "19 mph"
+    },
+    {
+      "label": "Range",
+      "value": "40+ miles"
+    },
+    {
+      "label": "Charging",
+      "value": "~4 hours (25A on-board)"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers (2 Fwd + 2 Rear)"
+    },
+    {
+      "label": "Gradability",
+      "value": "25% incline"
+    },
+    {
+      "label": "Curb Weight",
+      "value": "904 lbs"
+    },
+    {
+      "label": "Max Load",
+      "value": "1,565 lbs"
+    },
+    {
+      "label": "Rim Size",
+      "value": "14 in. Aluminum"
+    },
+    {
+      "label": "Tire Size",
+      "value": "215/45R14"
+    },
+    {
+      "label": "Brakes",
+      "value": "4-Wheel Hydraulic Disc"
+    },
+    {
+      "label": "Front Suspension",
+      "value": "Double Wishbone Independent"
+    },
+    {
+      "label": "Rear Suspension",
+      "value": "Leaf Spring"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/"
+}

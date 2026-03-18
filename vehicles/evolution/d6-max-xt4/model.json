@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d6-max-xt4",
+  "name": "D-MAX XT4",
+  "series": "D-MAX XT4",
+  "groupName": "D-MAX",
+  "tagline": "High-performance. Advanced technology.",
+  "description": "High-performance 4-passenger with advanced technology, premium features, and all-wheel drive.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "50 miles",
+  "topSpeed": "25 mph",
+  "driveType": "All-Wheel Drive",
+  "category": "D-Max / Performance",
+  "features": [
+    "High Performance",
+    "Advanced Technology",
+    "Premium Interior Package",
+    "Superior Power System",
+    "Enhanced Suspension",
+    "Sport-Tuned Handling",
+    "All-Wheel Drive",
+    "Premium Lithium Battery"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "50 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "High-Performance AC Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "High-Performance Lithium"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "All-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "1,000 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

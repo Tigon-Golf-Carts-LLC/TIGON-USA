@@ -1,0 +1,67 @@
+{
+  "brand": "DENAGO",
+  "slug": "ev-city",
+  "name": "DENAGO CITY",
+  "series": "CITY",
+  "tagline": "Urban mobility redefined.",
+  "description": "The DENAGO CITY is a street-legal Neighborhood Electric Vehicle built for city transportation, campuses, and neighborhood use.",
+  "price": "Call for Pricing",
+  "seats": "2",
+  "range": "40–50 miles",
+  "topSpeed": "25 mph",
+  "driveType": "2x4",
+  "category": "Street Legal / NEV",
+  "features": [
+    "Street Legal NEV Certified",
+    "LED Lighting Package",
+    "Premium Interior Design",
+    "Urban Mobility Optimized",
+    "Efficient Battery System",
+    "Sleek Modern Styling",
+    "Digital Display",
+    "DOT-Approved Safety Equipment"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "40–50 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "2 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours (110V)"
+    },
+    {
+      "label": "Length",
+      "value": "142 inches"
+    },
+    {
+      "label": "Width",
+      "value": "58 inches"
+    },
+    {
+      "label": "Height",
+      "value": "74 inches"
+    },
+    {
+      "label": "Payload",
+      "value": "900 lbs"
+    }
+  ],
+  "tigoUrl": "https://tigongolfcarts.com/denago-ev/city/"
+}

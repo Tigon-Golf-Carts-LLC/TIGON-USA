@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d6-max-xt6",
+  "name": "D-MAX XT6",
+  "series": "D-MAX XT6",
+  "groupName": "D-MAX",
+  "tagline": "The ultimate 6-seat performance machine.",
+  "description": "D-Max 6-passenger flagship with full XT premium package — top-of-the-line performance, technology, and luxury.",
+  "price": "Call for Pricing",
+  "seats": "6",
+  "range": "45–60 miles",
+  "topSpeed": "25+ mph",
+  "driveType": "All-Wheel Drive",
+  "category": "D-Max / Performance",
+  "features": [
+    "Flagship 6-Seat Configuration",
+    "Full XT Premium Package",
+    "Maximum Power & Range",
+    "All-Wheel Drive",
+    "Premium Luxury Interior",
+    "Advanced Technology Suite",
+    "Sport-Tuned Suspension",
+    "High-Performance Lithium"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25+ mph"
+    },
+    {
+      "label": "Range",
+      "value": "45–60 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "6 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "High-Performance AC Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "High-Performance Lithium"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "All-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "1,200 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

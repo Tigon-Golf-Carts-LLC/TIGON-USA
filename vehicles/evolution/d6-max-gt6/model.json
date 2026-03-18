@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d6-max-gt6",
+  "name": "D-MAX GT6",
+  "series": "D-MAX GT6",
+  "groupName": "D-MAX",
+  "tagline": "Maximum performance. Maximum luxury.",
+  "description": "The pinnacle of electric golf cart performance — 6 passengers, maximum power, luxury appointments, all-wheel drive.",
+  "price": "Call for Pricing",
+  "seats": "6",
+  "range": "45–60 miles",
+  "topSpeed": "25+ mph",
+  "driveType": "All-Wheel Drive",
+  "category": "D-Max / Performance",
+  "features": [
+    "High Performance 6-Seat",
+    "Maximum Power Output",
+    "Luxury Interior Appointments",
+    "All-Wheel Drive",
+    "Advanced Technology Suite",
+    "Premium Sound System",
+    "Sport-Tuned Handling",
+    "High-Performance Lithium"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25+ mph"
+    },
+    {
+      "label": "Range",
+      "value": "45–60 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "6 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "High-Performance AC Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "High-Performance Lithium"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "All-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "1,200 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

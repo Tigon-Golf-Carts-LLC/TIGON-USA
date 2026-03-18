@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "classic-4-pro",
+  "name": "CLASSIC 4 PRO",
+  "series": "CLASSIC 4 PRO",
+  "groupName": "CLASSIC",
+  "tagline": "Pro-spec 4-passenger performance.",
+  "description": "Pro-grade 4-passenger Classic with upgraded battery, premium finish, and LED lighting.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "40 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "Classic / Golf",
+  "features": [
+    "Pro-Grade Components",
+    "Enhanced Battery System",
+    "Premium Interior Finish",
+    "4-Passenger Comfort",
+    "Digital Dashboard",
+    "LED Lighting",
+    "Improved Suspension",
+    "Classic Design"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "40 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "8–10 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "800 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

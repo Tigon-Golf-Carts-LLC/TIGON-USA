@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d5-ranger-4",
+  "name": "D5 RANGER 4",
+  "series": "D5 RANGER 4",
+  "groupName": "D5 RANGER",
+  "tagline": "Dependable. Comfortable. Electric.",
+  "description": "Dependable 4-passenger electric golf cart for everyday use with solid construction and comfortable seating.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "35–45 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "D5 Ranger",
+  "features": [
+    "Dependable 4-Passenger Design",
+    "Solid Construction",
+    "Comfortable Seating",
+    "Electric AC Motor",
+    "LED Lighting",
+    "Digital Display",
+    "Easy Operation",
+    "Low Maintenance"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "35–45 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "800 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

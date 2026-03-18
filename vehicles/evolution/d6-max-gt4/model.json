@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d6-max-gt4",
+  "name": "D-MAX GT4",
+  "series": "D-MAX GT4",
+  "groupName": "D-MAX",
+  "tagline": "Maximum performance. 4-seat precision.",
+  "description": "High-performance 4-passenger cart with advanced technology, premium features, and all-wheel drive.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "45–55 miles",
+  "topSpeed": "25 mph",
+  "driveType": "All-Wheel Drive",
+  "category": "D-Max / Performance",
+  "features": [
+    "High Performance Platform",
+    "Advanced Technology",
+    "Premium Interior",
+    "All-Wheel Drive",
+    "Sport-Tuned Suspension",
+    "Superior Power System",
+    "LED Lighting Package",
+    "Digital Command Center"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "45–55 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "High-Performance AC Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "High-Performance Lithium"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "All-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "1,000 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}

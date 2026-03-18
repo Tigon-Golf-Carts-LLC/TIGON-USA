@@ -1,0 +1,60 @@
+{
+  "brand": "EVOLUTION",
+  "slug": "d5-ranger-4-plus",
+  "name": "D5 RANGER 4 PLUS",
+  "series": "D5 RANGER 4 PLUS",
+  "groupName": "D5 RANGER",
+  "tagline": "Premium 4-seat comfort and performance.",
+  "description": "Premium Ranger 4 with enhanced suspension, LED lighting, digital display, and quality materials.",
+  "price": "Call for Pricing",
+  "seats": "4",
+  "range": "45 miles",
+  "topSpeed": "25 mph",
+  "driveType": "Rear-Wheel Drive",
+  "category": "D5 Ranger",
+  "features": [
+    "Premium Comfort Package",
+    "Enhanced Performance",
+    "Durable Construction",
+    "Advanced Suspension",
+    "LED Lighting",
+    "Digital Display",
+    "Weather Protection",
+    "Quality Materials"
+  ],
+  "specs": [
+    {
+      "label": "Top Speed",
+      "value": "25 mph"
+    },
+    {
+      "label": "Range",
+      "value": "45 miles"
+    },
+    {
+      "label": "Seating",
+      "value": "4 Passengers"
+    },
+    {
+      "label": "Motor",
+      "value": "AC Electric Motor"
+    },
+    {
+      "label": "Battery",
+      "value": "Lithium Ion"
+    },
+    {
+      "label": "Charging",
+      "value": "6–8 hours"
+    },
+    {
+      "label": "Drive",
+      "value": "Rear-Wheel Drive"
+    },
+    {
+      "label": "Payload",
+      "value": "900 lbs"
+    }
+  ],
+  "tigoUrl": "https://www.evolutionelectricvehicles.com/"
+}
