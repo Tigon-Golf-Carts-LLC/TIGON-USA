@@ -17,7 +17,6 @@ export interface VehicleModel {
   category: string;
 }
 
-const COMING_SOON = "https://tigongolfcarts.com/wp-content/uploads/2024/11/TIGON-GOLF-CARTS-IMAGES-COMING-SOON.jpg";
 const TIGO_URL = "https://www.evolutionelectricvehicles.com/";
 
 export const evolutionModels: VehicleModel[] = [
@@ -179,7 +178,7 @@ export const evolutionModels: VehicleModel[] = [
     range: "35–45 miles",
     topSpeed: "25 mph",
     driveType: "Rear-Wheel Drive",
-    image: COMING_SOON,
+    image: "/assets/evolution/evolution-d3-standard.jpg",
     category: "D3",
     features: [
       "Compact D3 Platform",
@@ -215,7 +214,7 @@ export const evolutionModels: VehicleModel[] = [
     range: "35–45 miles",
     topSpeed: "25 mph",
     driveType: "Rear-Wheel Drive",
-    image: COMING_SOON,
+    image: "/assets/evolution/evolution-d3-lifted.jpg",
     category: "D3 / Off-Road",
     features: [
       "Lifted Suspension",
