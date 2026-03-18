@@ -1,0 +1,113 @@
+{
+  "brand": "TARA EV",
+  "vehicle_line": "Spirit Air",
+  "vehicles": [
+    {
+      "model": "Spirit Air L48105",
+      "vehicle_type": [
+        "Golf Cart",
+        "Fleet Golf Cart",
+        "Personal Transportation Vehicle (PTV)"
+      ],
+      "design_focus": [
+        "Golf Course Mobility",
+        "Lightweight Efficiency",
+        "Fleet Reliability",
+        "Eco-Friendly Operation"
+      ],
+      "seating": {
+        "capacity": 2,
+        "configuration": "2 Forward Facing"
+      },
+      "powertrain": {
+        "motor": "6.3kW AC Motor with EM Brake",
+        "battery_type": "48V Lithium-Ion",
+        "controller": "400A AC Controller",
+        "top_speed": "13 MPH",
+        "range": "Up to 40 miles",
+        "charging_time": "3–5 hours",
+        "charger": "17A",
+        "efficiency": "Maintenance-free and energy efficient"
+      },
+      "dimensions": {
+        "length": "99.6 in",
+        "width": "48 in",
+        "height": "76 in",
+        "wheelbase": "64.7 in",
+        "front_tread": "35 in",
+        "rear_tread": "39.2 in",
+        "turning_radius": "≤9.2 ft",
+        "braking_distance": "≤9.8 ft"
+      },
+      "weight": {
+        "curb_weight": "816 lbs",
+        "max_total_mass": "1146 lbs"
+      },
+      "performance": {
+        "gradability": "25% incline (full load)"
+      },
+      "wheels_and_tires": {
+        "rim_size": "10 in Aluminum",
+        "tire_size": "205/50-10"
+      },
+      "suspension": {
+        "front": "Double Wishbone Independent Suspension",
+        "rear": "Leaf Spring Suspension"
+      },
+      "features": [
+        "Golf bag holder with storage basket",
+        "Retractable golf bag cover",
+        "Golf ball washer (optional)",
+        "Sand bottle",
+        "Caddy master cooler",
+        "Open glove box with golf ball & tee holder",
+        "Storage compartments",
+        "Cup holders",
+        "USB charging port",
+        "Adjustable steering column",
+        "Comfort grip steering wheel",
+        "Scorecard holder clip",
+        "Multi-functional dashboard",
+        "Control switches",
+        "Optional built-in refrigerator"
+      ],
+      "golf_features": {
+        "golf_bag_holder": true,
+        "scorecard_clip": true,
+        "golf_ball_holder": true,
+        "tee_holder": true,
+        "ball_washer": "Optional",
+        "sand_bottle": true,
+        "cooler": "Caddy Master Cooler",
+        "bag_cover": "Retractable"
+      },
+      "use_cases": [
+        "Golf courses",
+        "Golf clubs",
+        "Fleet operations",
+        "Gated communities",
+        "Resorts"
+      ],
+      "safety": {
+        "em_brake": true,
+        "stable_braking_distance": "≤9.8 ft",
+        "low_speed_control": true
+      },
+      "build": {
+        "body": "Easy-to-remove body panels",
+        "paint": "PPG paint (select colors)",
+        "color_option_example": "Arctic Gray"
+      },
+      "environmental": {
+        "emissions": "Zero emissions",
+        "maintenance": "Low maintenance electric system"
+      },
+      "notes": [
+        "Designed specifically for golf course and fleet environments",
+        "Lightweight structure improves efficiency and handling",
+        "Upscale appearance with aluminum wheels",
+        "Optional features available depending on dealer configuration"
+      ]
+    }
+  ]
+}
