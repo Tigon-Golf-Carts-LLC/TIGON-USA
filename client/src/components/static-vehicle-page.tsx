@@ -209,7 +209,7 @@ export default function StaticVehiclePage({ model, brand, brandSlug, brandColor,
                 <a href={model.tigoUrl} target="_blank" rel="noopener noreferrer" data-testid="link-manufacturer">
                   <Button variant="outline" size="sm" className="gap-2">
                     <ExternalLink className="h-3.5 w-3.5" />
-                    View Manufacturer Details
+                    View Dealership Details
                   </Button>
                 </a>
               </div>
