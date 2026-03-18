@@ -9,13 +9,14 @@ const BRAND_COLOR = "#c8102e";
 const ACCENT_COLOR = "#8b0f22";
 const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
 
-const SERIES_ORDER = ["CLASSIC", "D5 MAVERICK", "D5 RANGER", "CARRIER", "D6 MAX", "FORESTER", "TURFMAN"];
+const SERIES_ORDER = ["CLASSIC", "D3", "D5 MAVERICK", "D5 RANGER", "CARRIER", "D-MAX", "FORESTER", "TURFMAN"];
 
 function groupBySeries(models: typeof evolutionModels) {
   const groups: Record<string, typeof evolutionModels> = {};
   for (const model of models) {
-    if (!groups[model.series]) groups[model.series] = [];
-    groups[model.series].push(model);
+    const key = model.groupName;
+    if (!groups[key]) groups[key] = [];
+    groups[key].push(model);
   }
   return groups;
 }
