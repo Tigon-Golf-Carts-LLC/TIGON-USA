@@ -1,0 +1,131 @@
+{
+  "brand": "TEKO EV",
+  "vehicle_line": "Trophy",
+  "vehicles": [
+    {
+      "model": "Trophy 4-Seater",
+      "vehicle_type": [
+        "Golf Cart",
+        "Personal Transportation Vehicle (PTV)",
+        "Neighborhood Electric Vehicle (NEV)"
+      ],
+      "design_focus": [
+        "Everyday Convenience",
+        "Comfort",
+        "Efficiency",
+        "Modern Design"
+      ],
+      "seating": {
+        "capacity": 4,
+        "configuration": "4 Forward Facing"
+      },
+      "powertrain": {
+        "motor": "5kW AC Electric Motor",
+        "battery_type": "51.2V Lithium Iron Phosphate (LiFePO4)",
+        "top_speed": "19 MPH",
+        "range": "Up to 40 miles",
+        "charging_time": "3.5 hours fast charge",
+        "hauling_capacity": "880+ lbs",
+        "battery_safety": "High thermal stability, low risk of combustion",
+        "efficiency": "High efficiency with extended cycle life"
+      },
+      "features": [
+        "Front cargo storage compartment",
+        "Rear cargo storage compartment",
+        "Side console storage box",
+        "Ambient under-seat lighting",
+        "Rooftop ambient lighting",
+        "Music-synced LED speaker lighting",
+        "5 selectable lighting modes",
+        "Signature LED front lighting system",
+        "Premium sound system",
+        "10.1-inch LCD touchscreen display",
+        "Apple CarPlay integration",
+        "Android Auto integration",
+        "Rear-view camera",
+        "MP3/MP4 playback",
+        "High-resolution digital cockpit",
+        "One-touch start system",
+        "Multifunction steering controls",
+        "Rotary gear selector (R/N/D/S)",
+        "Automatic turn signal reset"
+      ],
+      "lighting_system": {
+        "ambient_lighting": [
+          "Under-seat LED lighting",
+          "Roof ambient lighting"
+        ],
+        "speaker_lighting": "Music-synced LED effects",
+        "modes": 5,
+        "signature_front_lights": "Distinctive LED strips with high visibility"
+      },
+      "use_cases": [
+        "Neighborhood transportation",
+        "Golf course use",
+        "Daily errands",
+        "Social gatherings",
+        "Leisure cruising"
+      ],
+      "interface_display": {
+        "trip_mileage": true,
+        "real_time_speed": true,
+        "turn_signals": true,
+        "seatbelt_status": true,
+        "parking_brake_status": true,
+        "vehicle_status": true,
+        "gear_position": true,
+        "headlight_status": {
+          "low_beam": true,
+          "high_beam": true
+        },
+        "battery_level": true,
+        "total_mileage": true,
+        "fault_code_display": true
+      },
+      "charger_specifications": {
+        "input_voltage": "100-240V AC",
+        "frequency": "45-60Hz",
+        "power_factor": "≥0.98",
+        "efficiency": "≥85%",
+        "communication": "CAN",
+        "protection": [
+          "Overvoltage shutdown",
+          "Undervoltage shutdown",
+          "Short circuit protection",
+          "Over-temperature protection",
+          "Lightning protection up to 5kA impulse"
+        ]
+      },
+      "warranty": {
+        "chassis": "Lifetime",
+        "battery": "8 Years Full Replacement (Personal Use)",
+        "components": "2 Years"
+      },
+      "notes": [
+        "Advanced lighting and sound integration",
+        "High-capacity hauling for everyday use",
+        "Premium digital cockpit experience",
+        "Blends performance, storage, and entertainment"
+      ]
+    }
+  ],
+  "global_warranty_terms": {
+    "coverage": "Original purchaser only",
+    "exclusions": [
+      "Normal wear and maintenance",
+      "Damage from abuse, accidents, or environment",
+      "Unauthorized repairs or modifications",
+      "Transportation costs",
+      "Wear items (tires, seats, brake components, etc.)",
+      "Cosmetic deterioration"
+    ],
+    "void_conditions": [
+      "Neglected maintenance",
+      "Non-OEM modifications",
+      "Unauthorized electrical additions",
+      "Battery tampering"
+    ],
+    "liability": "TEKO EV not responsible for indirect damages",
+    "claim_window": "Claims must be submitted within 3 months of issue"
+  }
+}
