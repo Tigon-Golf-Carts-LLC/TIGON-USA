@@ -117,7 +117,7 @@ export default function TekoEvPage() {
                       </div>
                       <div className="text-center rounded-md bg-muted/50 py-2 px-1">
                         <div className="text-xs text-muted-foreground">Range</div>
-                        <div className="text-sm font-bold leading-tight">{model.range.split("–")[0]}+</div>
+                        <div className="text-sm font-bold leading-tight">{model.range.includes("–") ? `${model.range.split("–")[0]}+ mi` : model.range}</div>
                       </div>
                       <div className="text-center rounded-md bg-muted/50 py-2 px-1">
                         <div className="text-xs text-muted-foreground">Speed</div>
