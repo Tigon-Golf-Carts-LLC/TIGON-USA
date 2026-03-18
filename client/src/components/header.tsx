@@ -15,6 +15,8 @@ export function Header() {
     { href: "/inventory", label: "Inventory" },
     { href: "/inventory?isNew=true", label: "New Carts" },
     { href: "/inventory?isUsed=true", label: "Used Carts" },
+    { href: "/denago", label: "DENAGO" },
+    { href: "/evolution", label: "EVOLUTION" },
     { href: "/financing", label: "Financing" },
   ];
 

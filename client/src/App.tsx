@@ -10,6 +10,10 @@ import Home from "@/pages/home";
 import Inventory from "@/pages/inventory";
 import CartDetail from "@/pages/cart-detail";
 import Financing from "@/pages/financing";
+import DenagoPage from "@/pages/brands/denago";
+import DenagoModelPage from "@/pages/brands/denago-model";
+import EvolutionPage from "@/pages/brands/evolution";
+import EvolutionModelPage from "@/pages/brands/evolution-model";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -19,6 +23,10 @@ function Router() {
       <Route path="/inventory" component={Inventory} />
       <Route path="/golfcart/:slug" component={CartDetail} />
       <Route path="/financing" component={Financing} />
+      <Route path="/denago" component={DenagoPage} />
+      <Route path="/denago/:model" component={DenagoModelPage} />
+      <Route path="/evolution" component={EvolutionPage} />
+      <Route path="/evolution/:model" component={EvolutionModelPage} />
       <Route component={NotFound} />
     </Switch>
   );

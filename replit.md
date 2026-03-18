@@ -12,9 +12,11 @@ A vehicle dealership website for TIGON USA that pulls inventory from the Tigon D
 - Home page with hero, featured inventory, brands, and store locations
 - Full inventory page with filters (condition, power type, brand, model, color, seating, drivetrain, location)
 - Individual cart detail pages with image gallery, specs, battery/engine info
-- All CTAs are "Call Now" buttons linking to tel:1-844-844-6638
+- All CTAs are "Call Now" (tel:1-844-844-6638) AND "Apply Now" (0% financing: https://tigongolfcarts.com/apply-for-financing/)
 - Dark/light theme toggle
 - Responsive design
+- Static brand pages for DENAGO (6 models) and EVOLUTION (30 models) — never fetched from DMS
+- Daily inventory refresh at 11 PM EST (scheduled), change detection via _id/vinNo/serialNo
 
 ## External API (Tigon DMS)
 Base URL: `https://api.tigondms.com/wp-website`
@@ -25,11 +27,25 @@ Base URL: `https://api.tigondms.com/wp-website`
 - `POST /get-cart-colors` - colors by make
 
 ## Project Structure
-- `client/src/pages/` - Home, Inventory, CartDetail, NotFound
-- `client/src/components/` - Header, Footer, CartCard, InventoryFilters, ThemeProvider
-- `client/src/lib/constants.ts` - shared constants, helpers
-- `server/routes.ts` - API proxy routes with caching
+- `client/src/pages/` - Home, Inventory, CartDetail, Financing, NotFound
+- `client/src/pages/brands/` - denago.tsx, evolution.tsx (brand landing), denago-model.tsx, evolution-model.tsx (detail pages)
+- `client/src/components/` - Header, Footer, CartCard, InventoryFilters, ThemeProvider, StaticVehiclePage
+- `client/src/data/` - denago-models.ts (6 models), evolution-models.ts (30 models) — static data
+- `client/src/lib/constants.ts` - shared constants, helpers (PHONE_NUMBER, PHONE_TEL, etc.)
+- `server/routes.ts` - API proxy routes with caching, scheduled refresh at 11 PM EST
 - `shared/schema.ts` - TypeScript types/Zod schemas for DMS data
+- `client/public/assets/denago/` - 6 model images
+- `client/public/assets/evolution/` - 29 model images
+
+## Routes
+- `/` - Home
+- `/inventory` - Live DMS inventory with filters
+- `/golfcart/:slug` - Individual cart detail (DMS)
+- `/financing` - Financing page
+- `/denago` - DENAGO brand landing (6 models: EV City, Nomad, Nomad XL, Rover XL, Rover XL6, Rover XXL)
+- `/denago/:model` - DENAGO model detail page
+- `/evolution` - EVOLUTION brand landing (30 models grouped by series)
+- `/evolution/:model` - EVOLUTION model detail page
 
 ## S3 Image URLs
 Cart images: `https://s3.amazonaws.com/prod.docs.s3/carts/{filename}`
