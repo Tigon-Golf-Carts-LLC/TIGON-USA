@@ -15,7 +15,7 @@ A vehicle dealership website for TIGON USA that pulls inventory from the Tigon D
 - All CTAs are "Call Now" (tel:1-844-844-6638) AND "Apply Now" (0% financing: https://tigongolfcarts.com/apply-for-financing/)
 - Dark/light theme toggle
 - Responsive design
-- Static brand pages for DENAGO (6 models) and EVOLUTION (30 models) — never fetched from DMS
+- Static brand pages for DENAGO (6 models), EVOLUTION (31 models), and SWIFT EV (4 models) — never fetched from DMS
 - Daily inventory refresh at 11 PM EST (scheduled), change detection via _id/vinNo/serialNo
 
 ## External API (Tigon DMS)
@@ -28,9 +28,9 @@ Base URL: `https://api.tigondms.com/wp-website`
 
 ## Project Structure
 - `client/src/pages/` - Home, Inventory, CartDetail, Financing, NotFound
-- `client/src/pages/brands/` - denago.tsx, evolution.tsx (brand landing), denago-model.tsx, evolution-model.tsx (detail pages)
+- `client/src/pages/brands/` - denago.tsx, evolution.tsx, swift-ev.tsx (brand landings), denago-model.tsx, evolution-model.tsx, swift-ev-model.tsx (detail pages)
 - `client/src/components/` - Header, Footer, CartCard, InventoryFilters, ThemeProvider, StaticVehiclePage
-- `client/src/data/` - denago-models.ts (6 models), evolution-models.ts (30 models) — static data
+- `client/src/data/` - denago-models.ts (6 models), evolution-models.ts (31 models), swift-ev-models.ts (4 models) — static data
 - `client/src/lib/constants.ts` - shared constants, helpers (PHONE_NUMBER, PHONE_TEL, etc.)
 - `server/routes.ts` - API proxy routes with caching, scheduled refresh at 11 PM EST
 - `shared/schema.ts` - TypeScript types/Zod schemas for DMS data
@@ -42,10 +42,12 @@ Base URL: `https://api.tigondms.com/wp-website`
 - `/inventory` - Live DMS inventory with filters
 - `/golfcart/:slug` - Individual cart detail (DMS)
 - `/financing` - Financing page
-- `/denago` - DENAGO brand landing (6 models: EV City, Nomad, Nomad XL, Rover XL, Rover XL6, Rover XXL)
+- `/denago` - DENAGO brand landing (6 models: City, Nomad, Nomad XL, Rover XL, Rover XL6, Rover XXL)
 - `/denago/:model` - DENAGO model detail page
-- `/evolution` - EVOLUTION brand landing (30 models grouped by series)
+- `/evolution` - EVOLUTION brand landing (31 models grouped by series)
 - `/evolution/:model` - EVOLUTION model detail page
+- `/swift-ev` - SWIFT EV brand landing (4 models: Mach 4, Mach 4E, Mach 6, Mach 6E)
+- `/swift-ev/:model` - SWIFT EV model detail page
 
 ## S3 Image URLs
 Cart images: `https://s3.amazonaws.com/prod.docs.s3/carts/{filename}`

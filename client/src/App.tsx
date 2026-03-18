@@ -14,6 +14,8 @@ import DenagoPage from "@/pages/brands/denago";
 import DenagoModelPage from "@/pages/brands/denago-model";
 import EvolutionPage from "@/pages/brands/evolution";
 import EvolutionModelPage from "@/pages/brands/evolution-model";
+import SwiftEvPage from "@/pages/brands/swift-ev";
+import SwiftEvModelPage from "@/pages/brands/swift-ev-model";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -27,6 +29,8 @@ function Router() {
       <Route path="/denago/:model" component={DenagoModelPage} />
       <Route path="/evolution" component={EvolutionPage} />
       <Route path="/evolution/:model" component={EvolutionModelPage} />
+      <Route path="/swift-ev" component={SwiftEvPage} />
+      <Route path="/swift-ev/:model" component={SwiftEvModelPage} />
       <Route component={NotFound} />
     </Switch>
   );

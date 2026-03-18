@@ -8,6 +8,7 @@ import { useState, useRef, useEffect } from "react";
 const brandLinks = [
   { href: "/denago", label: "DENAGO" },
   { href: "/evolution", label: "EVOLUTION" },
+  { href: "/swift-ev", label: "SWIFT EV" },
 ];
 
 const navLinks = [
