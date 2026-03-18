@@ -1,0 +1,140 @@
+{
+  "brand": "TARA EV",
+  "vehicle_line": "Roadster 2",
+  "vehicles": [
+    {
+      "model": "Roadster 2 L48105",
+      "vehicle_type": [
+        "Golf Cart",
+        "Personal Transportation Vehicle (PTV)",
+        "Neighborhood Electric Vehicle (NEV)"
+      ],
+      "price": "$8,999",
+      "design_focus": [
+        "Urban Mobility",
+        "Community Cruising",
+        "Modern Design",
+        "Comfort and Technology"
+      ],
+      "seating": {
+        "capacity": 2,
+        "configuration": "2 Forward Facing",
+        "seat_type": "Premium Luxury Seats",
+        "material": "Soft-touch imitation leather"
+      },
+      "powertrain": {
+        "battery_type": "48V 105Ah Lithium-Ion",
+        "motor": "6.3kW Electric Motor with EM Brake",
+        "controller": "400A AC Controller",
+        "charger": "25A On-board Charger",
+        "top_speed": "19 MPH",
+        "range": "40+ miles",
+        "charging_time": "Approx. 4 hours"
+      },
+      "dimensions": {
+        "overall_length": "99.6 in",
+        "overall_width": "55.5 in",
+        "overall_height": "80 in",
+        "wheelbase": "64.7 in",
+        "minimum_ground_clearance": "6.4 in",
+        "front_wheel_tread": "35 in",
+        "rear_wheel_tread": "39.2 in",
+        "minimum_turning_radius": "≤9.2 ft"
+      },
+      "weight": {
+        "curb_weight": "882 lbs",
+        "maximum_gross_weight": "1212 lbs"
+      },
+      "performance": {
+        "braking_distance": "≤9.8 ft",
+        "maximum_gradability": "25%"
+      },
+      "steering_and_suspension": {
+        "steering": "Self-Compensating Reduction Rack and Pinion",
+        "front_suspension": "Double Wishbone Independent Suspension",
+        "rear_suspension": "Leaf Spring Suspension",
+        "service_brake": "Four-Wheel Hydraulic Disc Brake"
+      },
+      "wheels_and_tires": {
+        "rim_size": "14 in Aluminum",
+        "tire_size": "215/45R14"
+      },
+      "chassis_and_body": {
+        "chassis": "Aluminum Chassis",
+        "frame": "Aluminum Frame",
+        "body": "Easy-to-remove body"
+      },
+      "technology": {
+        "touchscreen": "CarPlay & Android Auto Compatible",
+        "connectivity": [
+          "Apple CarPlay",
+          "Android Auto",
+          "Bluetooth"
+        ],
+        "dashboard": "Multi-functional dashboard",
+        "sound_system": "Built-in Cuboid Sound Bar",
+        "speaker_lighting": "Illuminated speakers with music-synced lighting"
+      },
+      "features": [
+        "LED headlights",
+        "LED taillights",
+        "High beams",
+        "Low beams",
+        "Daytime running lights",
+        "Turn signals",
+        "Brake lights",
+        "Built-in dash refrigerator",
+        "Overhead storage compartment",
+        "Golf bag holder with storage basket",
+        "Retractable golf bag cover",
+        "Golf ball washer",
+        "Sand bottle",
+        "Caddy master cooler",
+        "Control switches",
+        "Cup holders",
+        "Storage compartments"
+      ],
+      "golf_features": {
+        "golf_bag_holder": true,
+        "storage_basket": true,
+        "retractable_golf_bag_cover": true,
+        "golf_ball_washer": true,
+        "sand_bottle": true,
+        "caddy_master_cooler": true,
+        "golf_ready_design": true
+      },
+      "environmental": {
+        "emissions": "Zero emissions",
+        "noise_level": "Quiet electric operation",
+        "maintenance": "Low maintenance lithium system"
+      },
+      "use_cases": [
+        "Residential neighborhoods",
+        "Private estates",
+        "Golf courses",
+        "Resorts",
+        "Parks",
+        "Community transportation"
+      ],
+      "available_colors": [
+        "Flamenco Red",
+        "Pearl White",
+        "Mediterranean Blue",
+        "Arctic Gray",
+        "Black Sapphire",
+        "Sky Blue"
+      ],
+      "contact": {
+        "website": "taraelectricvehicles.com",
+        "phone": "909-590-4922",
+        "email": "info@taraelectricvehicles.com"
+      },
+      "notes": [
+        "Designed for tight maneuverability in urban and community environments",
+        "Enhanced width provides improved stability",
+        "Modern infotainment and luxury features included",
+        "Optional accessories and configurations available through dealer"
+      ]
+    }
+  ]
+}
