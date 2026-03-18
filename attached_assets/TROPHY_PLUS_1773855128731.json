@@ -1,0 +1,147 @@
+{
+  "brand": "TEKO EV",
+  "vehicle_line": "Trophy Plus",
+  "vehicles": [
+    {
+      "model": "Trophy Plus 4+2",
+      "vehicle_type": [
+        "Golf Cart",
+        "Personal Transportation Vehicle (PTV)",
+        "Neighborhood Electric Vehicle (NEV)"
+      ],
+      "design_focus": [
+        "Bold Utility",
+        "Family Capability",
+        "High Capacity",
+        "Versatile Storage"
+      ],
+      "seating": {
+        "capacity": 6,
+        "configuration": "4 Forward + 2 Rear Facing"
+      },
+      "powertrain": {
+        "motor": "5kW AC Electric Motor",
+        "battery_type": "51.2V Lithium Iron Phosphate (LiFePO4)",
+        "top_speed": "19 MPH",
+        "range": "Up to 40 miles",
+        "charging_time": "3.5 hours fast charge",
+        "gradeability": "30% incline",
+        "hauling_capacity": "1300+ lbs",
+        "battery_safety": "High thermal stability, low risk of combustion",
+        "efficiency": "High efficiency with extended cycle life"
+      },
+      "chassis_and_tires": {
+        "ground_clearance": "High-clearance chassis",
+        "tire_size": "23 in All-Terrain",
+        "bumper": "Reinforced front bumper",
+        "roof": "Wide-format roof"
+      },
+      "features": [
+        "Full-width LED front lighting system",
+        "10.1-inch touchscreen display",
+        "Apple CarPlay integration",
+        "Android Auto integration",
+        "Rear-view camera",
+        "Premium sound system",
+        "Music-synced LED lighting",
+        "5 selectable lighting modes",
+        "Front trunk storage",
+        "Front glove compartment",
+        "Hidden under-seat storage",
+        "Rear cargo deck",
+        "Fold-down rear cargo platform",
+        "Wide running boards",
+        "Rear cup holders",
+        "Integrated cabin storage",
+        "220V power outlet (requires external inverter)",
+        "Adaptive suspension lowering up to 14 inches"
+      ],
+      "lighting_system": {
+        "front_lighting": "Full-width LED signature lighting",
+        "ambient_lighting": [
+          "Interior ambient lighting",
+          "Music-synced LED lighting"
+        ],
+        "modes": 5
+      },
+      "storage": {
+        "front_trunk": true,
+        "glove_box": true,
+        "under_seat_storage": true,
+        "rear_cargo_platform": true,
+        "fold_down_platform": true
+      },
+      "safety": {
+        "seatbelts_all_positions": true,
+        "reinforced_structure": true
+      },
+      "use_cases": [
+        "Family transportation",
+        "Neighborhood cruising",
+        "Outdoor recreation",
+        "Daily errands",
+        "Cargo and gear hauling"
+      ],
+      "interface_display": {
+        "trip_mileage": true,
+        "real_time_speed": true,
+        "turn_signals": true,
+        "seatbelt_status": true,
+        "parking_brake_status": true,
+        "vehicle_status": true,
+        "gear_position": true,
+        "headlight_status": {
+          "low_beam": true,
+          "high_beam": true
+        },
+        "battery_level": true,
+        "total_mileage": true,
+        "fault_code_display": true
+      },
+      "charger_specifications": {
+        "input_voltage": "100-240V AC",
+        "frequency": "45-60Hz",
+        "power_factor": "≥0.98",
+        "efficiency": "≥85%",
+        "communication": "CAN",
+        "protection": [
+          "Overvoltage shutdown",
+          "Undervoltage shutdown",
+          "Short circuit protection",
+          "Over-temperature protection",
+          "Lightning protection up to 5kA impulse"
+        ]
+      },
+      "warranty": {
+        "chassis": "Lifetime",
+        "battery": "8 Years Full Replacement (Personal Use)",
+        "components": "2 Years"
+      },
+      "notes": [
+        "Expanded seating and cargo versatility",
+        "High hauling capacity for family and utility use",
+        "Adaptive suspension for easier access",
+        "Designed for both comfort and rugged performance"
+      ]
+    }
+  ],
+  "global_warranty_terms": {
+    "coverage": "Original purchaser only",
+    "exclusions": [
+      "Normal wear and maintenance",
+      "Damage from abuse, accidents, or environment",
+      "Unauthorized repairs or modifications",
+      "Transportation costs",
+      "Wear items (tires, seats, brake components, etc.)",
+      "Cosmetic deterioration"
+    ],
+    "void_conditions": [
+      "Neglected maintenance",
+      "Non-OEM modifications",
+      "Unauthorized electrical additions",
+      "Battery tampering"
+    ],
+    "liability": "TEKO EV not responsible for indirect damages",
+    "claim_window": "Claims must be submitted within 3 months of issue"
+  }
+}
