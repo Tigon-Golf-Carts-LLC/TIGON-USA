@@ -16,7 +16,8 @@ export interface SwiftEvModel {
   category: string;
 }
 
-const TIGO_URL = "https://tigongolfcarts.com/";
+const TIGO_URL_MACH4 = "https://tigongolfcarts.com/swift-ev/mach-4/";
+const TIGO_URL_MACH6 = "https://tigongolfcarts.com/swift-ev/mach-6/";
 
 export const swiftEvModels: SwiftEvModel[] = [
   {
@@ -52,7 +53,7 @@ export const swiftEvModels: SwiftEvModel[] = [
       { label: "Tire Size", value: "23 in" },
       { label: "Warranty", value: "8 Years" },
     ],
-    tigoUrl: TIGO_URL,
+    tigoUrl: TIGO_URL_MACH4,
   },
   {
     slug: "mach-4e",
@@ -87,7 +88,7 @@ export const swiftEvModels: SwiftEvModel[] = [
       { label: "Tire Size", value: "23 in" },
       { label: "Warranty", value: "8 Years (Battery)" },
     ],
-    tigoUrl: TIGO_URL,
+    tigoUrl: TIGO_URL_MACH4,
   },
   {
     slug: "mach-6",
@@ -122,7 +123,7 @@ export const swiftEvModels: SwiftEvModel[] = [
       { label: "Rim Size", value: "14 in" },
       { label: "Warranty", value: "8 Years" },
     ],
-    tigoUrl: TIGO_URL,
+    tigoUrl: TIGO_URL_MACH6,
   },
   {
     slug: "mach-6e",
@@ -157,6 +158,6 @@ export const swiftEvModels: SwiftEvModel[] = [
       { label: "Rim Size", value: "14 in" },
       { label: "Warranty", value: "8 Years (Battery)" },
     ],
-    tigoUrl: TIGO_URL,
+    tigoUrl: TIGO_URL_MACH6,
   },
 ];
