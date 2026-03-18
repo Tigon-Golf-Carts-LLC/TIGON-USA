@@ -2,28 +2,32 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 
 const DMS_BASE_URL = "https://api.tigondms.com/wp-website";
+const S3_BASE = "https://s3.amazonaws.com/prod.docs.s3/carts/";
 
 const cache = new Map<string, { data: any; expiry: number }>();
 
+// Persistent inventory store — keyed by _id for change detection
+const inventoryStore = new Map<string, {
+  _id: string;
+  vinNo?: string;
+  serialNo?: string;
+  imageUrls: string[];
+  data: any;
+  lastSeen: number;
+  lastChanged: number;
+}>();
+
+let lastInventoryRefresh = 0;
+
 function getNextRefreshTime(): number {
   const now = new Date();
-  const estOffset = -5;
-  const utcHour = now.getUTCHours();
-  const utcMinute = now.getUTCMinutes();
-  const estHour = (utcHour + estOffset + 24) % 24;
-
+  // 11 PM EST = 04:00 UTC (EST is UTC-5)
+  const targetUTCHour = 4; // 23 - (-5) = 28 % 24 = 4
   const target = new Date(now);
-  const targetUTCHour = (23 - estOffset + 24) % 24;
   target.setUTCHours(targetUTCHour, 0, 0, 0);
-
-  if (estHour > 23 || (estHour === 23 && utcMinute >= 0)) {
-    target.setUTCDate(target.getUTCDate() + 1);
-  }
-
   if (target.getTime() <= now.getTime()) {
     target.setUTCDate(target.getUTCDate() + 1);
   }
-
   return target.getTime();
 }
 
@@ -42,6 +46,20 @@ function getCached(key: string): any | null {
 
 function setCache(key: string, data: any) {
   cache.set(key, { data, expiry: getNextRefreshTime() });
+}
+
+function clearAllInventoryCaches() {
+  for (const key of cache.keys()) {
+    if (
+      key.startsWith("cartsBulk:") ||
+      key.startsWith("cart:") ||
+      key === "brands" ||
+      key === "slugMap" ||
+      key === "sitemapCarts"
+    ) {
+      cache.delete(key);
+    }
+  }
 }
 
 async function fetchDMS(endpoint: string, body?: any): Promise<any> {
@@ -73,10 +91,130 @@ function sortCartsImageFirst(carts: any[]): any[] {
   });
 }
 
+// ── Inventory refresh & change detection ─────────────────────────────────────
+
+async function refreshInventory(): Promise<{ added: number; updated: number; removed: number; total: number }> {
+  console.log("[inventory] Starting scheduled refresh from DMS...");
+  const startTime = Date.now();
+
+  let allCarts: any[] = [];
+  try {
+    const data = await fetchDMS("/get-carts", { pageNumber: 0, pageSize: 500 });
+    allCarts = data?.carts || [];
+  } catch (err: any) {
+    console.error("[inventory] Failed to fetch carts from DMS:", err.message);
+    throw err;
+  }
+
+  let added = 0;
+  let updated = 0;
+  const seenIds = new Set<string>();
+
+  for (const cart of allCarts) {
+    const id: string = cart._id;
+    if (!id) continue;
+    seenIds.add(id);
+
+    const prevEntry = inventoryStore.get(id);
+    const newImages: string[] = Array.isArray(cart.imageUrls) ? cart.imageUrls : [];
+    const now = Date.now();
+
+    if (!prevEntry) {
+      // New cart
+      inventoryStore.set(id, {
+        _id: id,
+        vinNo: cart.vinNo,
+        serialNo: cart.serialNo,
+        imageUrls: newImages,
+        data: cart,
+        lastSeen: now,
+        lastChanged: now,
+      });
+      added++;
+    } else {
+      // Detect changes: compare vinNo, serialNo, images, and key fields
+      const imagesChanged =
+        JSON.stringify(newImages.slice().sort()) !==
+        JSON.stringify(prevEntry.imageUrls.slice().sort());
+
+      const identityChanged =
+        cart.vinNo !== prevEntry.vinNo || cart.serialNo !== prevEntry.serialNo;
+
+      const priceChanged =
+        cart.msrp !== prevEntry.data?.msrp ||
+        cart.salePrice !== prevEntry.data?.salePrice;
+
+      if (imagesChanged || identityChanged || priceChanged) {
+        if (imagesChanged) {
+          console.log(
+            `[inventory] Images updated for cart ${id}: ${prevEntry.imageUrls.length} → ${newImages.length} images`
+          );
+        }
+        inventoryStore.set(id, {
+          _id: id,
+          vinNo: cart.vinNo,
+          serialNo: cart.serialNo,
+          imageUrls: newImages,
+          data: cart,
+          lastSeen: now,
+          lastChanged: now,
+        });
+        // Invalidate individual cart cache so detail page gets fresh data
+        cache.delete(`cart:${id}`);
+        updated++;
+      } else {
+        // No changes — just touch lastSeen
+        prevEntry.lastSeen = now;
+        prevEntry.data = cart; // always keep latest full payload
+      }
+    }
+  }
+
+  // Detect removed carts
+  let removed = 0;
+  for (const [id] of inventoryStore) {
+    if (!seenIds.has(id)) {
+      inventoryStore.delete(id);
+      cache.delete(`cart:${id}`);
+      removed++;
+    }
+  }
+
+  // Clear bulk/brands/slug caches so next request rebuilds from fresh DMS data
+  clearAllInventoryCaches();
+  lastInventoryRefresh = Date.now();
+
+  const elapsed = ((Date.now() - startTime) / 1000).toFixed(1);
+  console.log(
+    `[inventory] Refresh complete in ${elapsed}s — added: ${added}, updated: ${updated}, removed: ${removed}, total: ${allCarts.length}`
+  );
+
+  return { added, updated, removed, total: allCarts.length };
+}
+
+function scheduleNextRefresh() {
+  const ms = getMsUntilRefresh();
+  const nextTime = new Date(Date.now() + ms);
+  console.log(`[inventory] Next scheduled refresh at ${nextTime.toISOString()} (in ${Math.round(ms / 60000)} min)`);
+  setTimeout(async () => {
+    try {
+      await refreshInventory();
+    } catch (err: any) {
+      console.error("[inventory] Scheduled refresh failed:", err.message);
+    }
+    scheduleNextRefresh();
+  }, ms);
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+
 export async function registerRoutes(
   httpServer: Server,
   app: Express
 ): Promise<Server> {
+
+  // Kick off the nightly refresh scheduler
+  scheduleNextRefresh();
 
   app.get("/api/stores", async (_req, res) => {
     try {
@@ -121,8 +259,18 @@ export async function registerRoutes(
         const bulkBody = { ...filterBody, pageNumber: 0, pageSize: 500 };
         const bulkData = await fetchDMS("/get-carts", bulkBody);
         const allCarts: any[] = bulkData?.carts || [];
+
+        // Merge with inventoryStore to ensure latest images are applied
+        const enriched = allCarts.map((cart) => {
+          const stored = inventoryStore.get(cart._id);
+          if (stored && stored.imageUrls.length > 0 && (cart.imageUrls || []).length === 0) {
+            return { ...cart, imageUrls: stored.imageUrls };
+          }
+          return cart;
+        });
+
         const hasPriceSort = filterBody.priceSortASC !== undefined;
-        allSorted = hasPriceSort ? allCarts : sortCartsImageFirst(allCarts);
+        allSorted = hasPriceSort ? enriched : sortCartsImageFirst(enriched);
         setCache(bulkKey, allSorted);
       }
 
@@ -146,6 +294,19 @@ export async function registerRoutes(
       }
 
       const data = await fetchDMS("/get-cart-by-id", { cartId });
+
+      // Merge stored images if DMS returned none (image propagation safety)
+      if (data && inventoryStore.has(cartId)) {
+        const stored = inventoryStore.get(cartId)!;
+        const liveImages: string[] = data.imageUrls || [];
+        if (liveImages.length === 0 && stored.imageUrls.length > 0) {
+          data.imageUrls = stored.imageUrls;
+        } else if (liveImages.length > 0) {
+          // Update store with latest images from the direct cart fetch
+          stored.imageUrls = liveImages;
+        }
+      }
+
       setCache(cacheKey, data);
       res.json(data);
     } catch (error: any) {
@@ -194,7 +355,7 @@ export async function registerRoutes(
       res.json(data);
     } catch (error: any) {
       console.error("Error fetching cart colors:", error.message);
-      res.status(500).json({ error: "Failed to fetch cart colors" });
+      res.status(500).json({ error: "Failed to fetch cart models" });
     }
   });
 
@@ -236,6 +397,34 @@ export async function registerRoutes(
     } catch (error: any) {
       console.error("Error building slug map:", error.message);
       res.status(500).json({ error: "Failed to build slug map" });
+    }
+  });
+
+  // Admin endpoint: view inventory sync status
+  app.get("/api/admin/inventory-status", async (_req, res) => {
+    const now = Date.now();
+    const nextRefresh = getNextRefreshTime();
+    const stored = Array.from(inventoryStore.values());
+    const withImages = stored.filter((c) => c.imageUrls.length > 0).length;
+    res.json({
+      totalTracked: inventoryStore.size,
+      withImages,
+      withoutImages: inventoryStore.size - withImages,
+      lastRefreshedAt: lastInventoryRefresh
+        ? new Date(lastInventoryRefresh).toISOString()
+        : null,
+      nextRefreshAt: new Date(nextRefresh).toISOString(),
+      msUntilNextRefresh: nextRefresh - now,
+    });
+  });
+
+  // Admin endpoint: trigger an immediate manual refresh
+  app.post("/api/admin/refresh-inventory", async (_req, res) => {
+    try {
+      const result = await refreshInventory();
+      res.json({ success: true, ...result });
+    } catch (err: any) {
+      res.status(500).json({ success: false, error: err.message });
     }
   });
 
@@ -303,7 +492,6 @@ export async function registerRoutes(
 
   app.get("/sitemap.xml", async (req, res) => {
     try {
-      const s3Base = "https://s3.amazonaws.com/prod.docs.s3/carts/";
       const slugMap = await getSlugMap();
       const baseUrl = req.protocol + "://" + req.get("host");
       const today = new Date().toISOString().split("T")[0];
@@ -340,7 +528,13 @@ export async function registerRoutes(
         const color = cart?.cartAttributes?.cartColor || "";
         const titleParts = [make, model, color].filter(Boolean);
         const title = titleParts.length > 0 ? titleParts.join(" ") : "Golf Cart";
-        const images: string[] = cart?.imageUrls || [];
+
+        // Use stored images if available (they may be more up-to-date)
+        const storedEntry = inventoryStore.get(cartId as string);
+        const images: string[] =
+          storedEntry && storedEntry.imageUrls.length > 0
+            ? storedEntry.imageUrls
+            : cart?.imageUrls || [];
 
         xml += `  <url>\n`;
         xml += `    <loc>${baseUrl}/golfcart/${slug}</loc>\n`;
@@ -349,7 +543,7 @@ export async function registerRoutes(
         xml += `    <priority>0.9</priority>\n`;
 
         for (const img of images) {
-          const imageUrl = s3Base + img;
+          const imageUrl = S3_BASE + img;
           xml += `    <image:image>\n`;
           xml += `      <image:loc>${escapeXml(imageUrl)}</image:loc>\n`;
           xml += `      <image:title>${escapeXml(title)}</image:title>\n`;
