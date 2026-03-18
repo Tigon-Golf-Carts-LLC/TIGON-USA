@@ -15,7 +15,7 @@ A vehicle dealership website for TIGON USA that pulls inventory from the Tigon D
 - All CTAs are "Call Now" (tel:1-844-844-6638) AND "Apply Now" (0% financing: https://tigongolfcarts.com/apply-for-financing/)
 - Dark/light theme toggle
 - Responsive design
-- Static brand pages for DENAGO (6 models), EVOLUTION (31 models), and SWIFT EV (4 models) — never fetched from DMS
+- Static brand pages for DENAGO (6 models), EVOLUTION (31 models), SWIFT EV (4 models), and TEKO EV (5 models) — never fetched from DMS
 - Daily inventory refresh at 11 PM EST (scheduled), change detection via _id/vinNo/serialNo
 
 ## External API (Tigon DMS)
@@ -48,6 +48,8 @@ Base URL: `https://api.tigondms.com/wp-website`
 - `/evolution/:model` - EVOLUTION model detail page
 - `/swift-ev` - SWIFT EV brand landing (4 models: Mach 4, Mach 4E, Mach 6, Mach 6E)
 - `/swift-ev/:model` - SWIFT EV model detail page
+- `/teko-ev` - TEKO EV brand landing (5 models: Turbolite, Turbo, Trophy, Trophy Plus, Triumph)
+- `/teko-ev/:model` - TEKO EV model detail page
 
 ## S3 Image URLs
 Cart images: `https://s3.amazonaws.com/prod.docs.s3/carts/{filename}`

@@ -9,6 +9,7 @@ const brandLinks = [
   { href: "/denago", label: "DENAGO" },
   { href: "/evolution", label: "EVOLUTION" },
   { href: "/swift-ev", label: "SWIFT EV" },
+  { href: "/teko-ev", label: "TEKO EV" },
 ];
 
 const navLinks = [

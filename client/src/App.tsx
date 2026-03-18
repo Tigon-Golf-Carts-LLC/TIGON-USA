@@ -16,6 +16,8 @@ import EvolutionPage from "@/pages/brands/evolution";
 import EvolutionModelPage from "@/pages/brands/evolution-model";
 import SwiftEvPage from "@/pages/brands/swift-ev";
 import SwiftEvModelPage from "@/pages/brands/swift-ev-model";
+import TekoEvPage from "@/pages/brands/teko-ev";
+import TekoEvModelPage from "@/pages/brands/teko-ev-model";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -31,6 +33,8 @@ function Router() {
       <Route path="/evolution/:model" component={EvolutionModelPage} />
       <Route path="/swift-ev" component={SwiftEvPage} />
       <Route path="/swift-ev/:model" component={SwiftEvModelPage} />
+      <Route path="/teko-ev" component={TekoEvPage} />
+      <Route path="/teko-ev/:model" component={TekoEvModelPage} />
       <Route component={NotFound} />
     </Switch>
   );

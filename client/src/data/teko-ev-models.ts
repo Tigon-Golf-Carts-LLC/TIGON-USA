@@ -1,0 +1,198 @@
+export interface TekoEvModel {
+  slug: string;
+  name: string;
+  series: string;
+  tagline: string;
+  description: string;
+  price: string;
+  seats: string;
+  range: string;
+  topSpeed: string;
+  driveType: string;
+  image: string;
+  features: string[];
+  specs: { label: string; value: string }[];
+  tigoUrl: string;
+  category: string;
+}
+
+const COMING_SOON = "https://tigongolfcarts.com/wp-content/uploads/2024/11/TIGON-GOLF-CARTS-IMAGES-COMING-SOON.jpg";
+const TIGO_URL = "https://tigongolfcarts.com/";
+
+export const tekoEvModels: TekoEvModel[] = [
+  {
+    slug: "turbolite",
+    name: "TURBOLITE",
+    series: "TURBOLITE",
+    tagline: "Light by design. Fast by nature.",
+    description: "The TEKO EV Turbolite is a nimble, lightweight electric golf cart built for drivers who want efficient daily transportation without the bulk. Compact, quick, and easy to maneuver — the Turbolite is the perfect entry point into the TEKO EV lineup.",
+    price: "Call for Pricing",
+    seats: "2",
+    range: "30–40 miles",
+    topSpeed: "25 mph",
+    driveType: "Rear-Wheel Drive",
+    image: COMING_SOON,
+    category: "Turbo / Compact",
+    features: [
+      "Lightweight Compact Design",
+      "AC Electric Motor",
+      "Lithium Ion Battery",
+      "LED Lighting",
+      "Digital Display",
+      "Easy Maneuverability",
+      "Low Maintenance",
+      "Efficient Energy Use",
+    ],
+    specs: [
+      { label: "Top Speed", value: "25 mph" },
+      { label: "Range", value: "30–40 miles" },
+      { label: "Seating", value: "2 Passengers" },
+      { label: "Motor", value: "AC Electric Motor" },
+      { label: "Battery", value: "Lithium Ion" },
+      { label: "Charging", value: "6–8 hours" },
+      { label: "Drive", value: "Rear-Wheel Drive" },
+      { label: "Payload", value: "600 lbs" },
+    ],
+    tigoUrl: TIGO_URL,
+  },
+  {
+    slug: "turbo",
+    name: "TURBO",
+    series: "TURBO",
+    tagline: "Performance built in. Zero emissions.",
+    description: "The TEKO EV Turbo delivers serious electric performance in a versatile 4-passenger package. High-efficiency motor, responsive handling, and a bold design make the Turbo the go-to choice for drivers who refuse to compromise on performance or style.",
+    price: "Call for Pricing",
+    seats: "4",
+    range: "40–50 miles",
+    topSpeed: "25 mph",
+    driveType: "Rear-Wheel Drive",
+    image: COMING_SOON,
+    category: "Turbo / Performance",
+    features: [
+      "High-Performance AC Motor",
+      "4-Passenger Seating",
+      "Lithium Ion Battery",
+      "Sport-Tuned Suspension",
+      "LED Lighting Package",
+      "Digital Instrument Cluster",
+      "Bold Exterior Design",
+      "Responsive Handling",
+    ],
+    specs: [
+      { label: "Top Speed", value: "25 mph" },
+      { label: "Range", value: "40–50 miles" },
+      { label: "Seating", value: "4 Passengers" },
+      { label: "Motor", value: "High-Performance AC Motor" },
+      { label: "Battery", value: "Lithium Ion" },
+      { label: "Charging", value: "6–8 hours" },
+      { label: "Drive", value: "Rear-Wheel Drive" },
+      { label: "Payload", value: "900 lbs" },
+    ],
+    tigoUrl: TIGO_URL,
+  },
+  {
+    slug: "trophy",
+    name: "TROPHY",
+    series: "TROPHY",
+    tagline: "Built to win. Designed to impress.",
+    description: "The TEKO EV Trophy is a premium 4-passenger electric golf cart that blends championship-level performance with refined comfort. Elevated suspension, premium upholstery, and advanced technology make the Trophy a vehicle worthy of its name.",
+    price: "Call for Pricing",
+    seats: "4",
+    range: "45–55 miles",
+    topSpeed: "25 mph",
+    driveType: "Rear-Wheel Drive",
+    image: COMING_SOON,
+    category: "Trophy / Premium",
+    features: [
+      "Premium 4-Passenger Design",
+      "Elevated Suspension System",
+      "Premium Upholstery",
+      "Advanced Technology Package",
+      "Full LED Lighting",
+      "Digital Command Center",
+      "Enhanced Comfort Features",
+      "Quality Craftsmanship",
+    ],
+    specs: [
+      { label: "Top Speed", value: "25 mph" },
+      { label: "Range", value: "45–55 miles" },
+      { label: "Seating", value: "4 Passengers" },
+      { label: "Motor", value: "AC Electric Motor" },
+      { label: "Battery", value: "Lithium Ion" },
+      { label: "Charging", value: "6–8 hours" },
+      { label: "Drive", value: "Rear-Wheel Drive" },
+      { label: "Payload", value: "900 lbs" },
+    ],
+    tigoUrl: TIGO_URL,
+  },
+  {
+    slug: "trophy-plus",
+    name: "TROPHY PLUS",
+    series: "TROPHY PLUS",
+    tagline: "Everything Trophy. Then some.",
+    description: "The TEKO EV Trophy Plus takes the award-winning Trophy platform and adds an enhanced feature set, extended range battery, and premium upgrade package. More comfort, more capability, more of everything that makes the Trophy exceptional.",
+    price: "Call for Pricing",
+    seats: "4",
+    range: "50–60 miles",
+    topSpeed: "25 mph",
+    driveType: "Rear-Wheel Drive",
+    image: COMING_SOON,
+    category: "Trophy / Premium",
+    features: [
+      "Enhanced Trophy Platform",
+      "Extended Range Battery",
+      "Full Premium Package",
+      "Advanced Suspension",
+      "Luxury Upholstery",
+      "Premium Audio System",
+      "All-Weather Protection",
+      "Superior Build Quality",
+    ],
+    specs: [
+      { label: "Top Speed", value: "25 mph" },
+      { label: "Range", value: "50–60 miles" },
+      { label: "Seating", value: "4 Passengers" },
+      { label: "Motor", value: "AC Electric Motor" },
+      { label: "Battery", value: "Enhanced Lithium Ion" },
+      { label: "Charging", value: "6–8 hours" },
+      { label: "Drive", value: "Rear-Wheel Drive" },
+      { label: "Payload", value: "900 lbs" },
+    ],
+    tigoUrl: TIGO_URL,
+  },
+  {
+    slug: "triumph",
+    name: "TRIUMPH",
+    series: "TRIUMPH",
+    tagline: "The pinnacle of TEKO EV performance.",
+    description: "The TEKO EV Triumph is the ultimate expression of electric golf cart engineering. As the flagship of the entire TEKO EV lineup, the Triumph combines maximum power, top-tier luxury appointments, and the most advanced technology suite available — for drivers who demand the very best.",
+    price: "Call for Pricing",
+    seats: "6",
+    range: "50–65 miles",
+    topSpeed: "25 mph",
+    driveType: "Rear-Wheel Drive",
+    image: COMING_SOON,
+    category: "Triumph / Flagship",
+    features: [
+      "Flagship 6-Passenger Design",
+      "Maximum Power Output",
+      "Luxury Interior Appointments",
+      "Advanced Technology Suite",
+      "Premium Sound System",
+      "Sport-Tuned Suspension",
+      "Full LED Package",
+      "High-Performance Lithium Battery",
+    ],
+    specs: [
+      { label: "Top Speed", value: "25 mph" },
+      { label: "Range", value: "50–65 miles" },
+      { label: "Seating", value: "6 Passengers" },
+      { label: "Motor", value: "High-Performance AC Motor" },
+      { label: "Battery", value: "High-Performance Lithium" },
+      { label: "Charging", value: "8–10 hours" },
+      { label: "Drive", value: "Rear-Wheel Drive" },
+      { label: "Payload", value: "1,200 lbs" },
+    ],
+    tigoUrl: TIGO_URL,
+  },
+];
