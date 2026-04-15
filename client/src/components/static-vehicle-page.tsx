@@ -101,15 +101,15 @@ export default function StaticVehiclePage({ model, brand, brandSlug, brandColor,
               </div>
 
               {/* CTAs */}
-              <div className="flex flex-wrap gap-3">
-                <a href={PHONE_TEL} data-testid="button-call-now">
-                  <Button size="lg" style={{ backgroundColor: brandColor }} className="text-white hover:opacity-90">
+              <div className="flex flex-col sm:flex-row gap-3">
+                <a href={PHONE_TEL} data-testid="button-call-now" className="flex-1">
+                  <Button size="lg" style={{ backgroundColor: brandColor }} className="w-full text-white hover:opacity-90">
                     <Phone className="h-4 w-4 mr-2" />
                     Call Now — {PHONE_NUMBER}
                   </Button>
                 </a>
-                <a href={APPLY_URL} target="_blank" rel="noopener noreferrer" data-testid="button-apply-now">
-                  <Button size="lg" variant="outline" className="border-2" style={{ borderColor: brandColor, color: brandColor }}>
+                <a href={APPLY_URL} target="_blank" rel="noopener noreferrer" data-testid="button-apply-now" className="flex-1">
+                  <Button size="lg" variant="outline" className="w-full border-2" style={{ borderColor: brandColor, color: brandColor }}>
                     Apply Now — 0% Financing
                   </Button>
                 </a>
