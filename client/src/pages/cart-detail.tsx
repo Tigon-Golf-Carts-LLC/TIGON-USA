@@ -285,7 +285,7 @@ export default function CartDetail() {
                   <div className="h-11 w-11 rounded-full border flex items-center justify-center group-hover:border-green-500 group-hover:text-green-500 transition-colors">
                     <MessageSquare className="h-5 w-5" />
                   </div>
-                  <span className="text-[10px] text-muted-foreground">Send Text</span>
+                  <span className="text-[10px] text-muted-foreground">Text</span>
                 </a>
               </div>
 
