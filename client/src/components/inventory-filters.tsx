@@ -60,7 +60,7 @@ const DRIVETRAIN_OPTIONS = ["2X4", "4X4"];
 function FilterSection({
   title,
   children,
-  defaultOpen = true,
+  defaultOpen = false,
 }: {
   title: string;
   children: React.ReactNode;

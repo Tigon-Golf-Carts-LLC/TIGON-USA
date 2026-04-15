@@ -161,11 +161,11 @@ export default function Inventory() {
                   )}
                 </Button>
               </SheetTrigger>
-              <SheetContent side="left" className="w-80 p-0">
-                <SheetHeader className="px-4 pt-4 pb-2">
+              <SheetContent side="left" className="w-80 p-0 flex flex-col">
+                <SheetHeader className="px-4 pt-4 pb-2 shrink-0">
                   <SheetTitle>Filter Inventory</SheetTitle>
                 </SheetHeader>
-                <ScrollArea className="h-[calc(100vh-4rem)] px-4 pb-4">
+                <ScrollArea className="flex-1 px-4 pb-4">
                   <FilterContent
                     filters={filters}
                     onFiltersChange={handleFiltersChange}
