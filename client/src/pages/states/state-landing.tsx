@@ -2,17 +2,15 @@ import { useEffect } from "react";
 import { useParams, Link } from "wouter";
 import { useQuery } from "@tanstack/react-query";
 import {
-  Phone, ChevronRight, MapPin, Zap, Shield, CheckCircle,
-  Star, Building2, Wrench, Leaf, Users, Award
+  Phone, ChevronRight, Zap, Shield, MapPin, Truck, Award, Headphones, CheckCircle,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
+import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Separator } from "@/components/ui/separator";
 import { CartCard, CartCardSkeleton } from "@/components/cart-card";
 import { getStateBySlug } from "@/data/states";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
-import type { CartsResponse } from "@shared/schema";
+import type { CartsResponse, Store } from "@shared/schema";
 import heroBg from "@assets/TIGON_USA_1770662360553.png";
 import NotFound from "@/pages/not-found";
 
@@ -28,7 +26,7 @@ export default function StateLandingPage() {
   const stateData = getStateBySlug(stateSlug || "");
 
   const { data: carts, isLoading } = useQuery<CartsResponse>({
-    queryKey: [`/api/carts?pageNumber=0&pageSize=6&isNew=true`],
+    queryKey: [`/api/carts?pageNumber=0&pageSize=8&isNew=true`],
     enabled: !!stateData,
   });
 
@@ -37,32 +35,33 @@ export default function StateLandingPage() {
     enabled: !!stateData,
   });
 
+  const { data: stores } = useQuery<Store[]>({
+    queryKey: ["/api/stores"],
+    enabled: !!stateData,
+  });
+
+  const { data: brands } = useQuery<Array<{ key: string; label: string }>>({
+    queryKey: ["/api/brands"],
+    enabled: !!stateData,
+  });
+
   useEffect(() => {
     if (!stateData) return;
     document.title = stateData.metaTitle;
-    let metaDesc = document.querySelector('meta[name="description"]');
-    if (!metaDesc) {
-      metaDesc = document.createElement("meta");
-      (metaDesc as HTMLMetaElement).name = "description";
-      document.head.appendChild(metaDesc);
-    }
-    (metaDesc as HTMLMetaElement).content = stateData.metaDescription;
 
-    let ogTitle = document.querySelector('meta[property="og:title"]');
-    if (!ogTitle) {
-      ogTitle = document.createElement("meta");
-      (ogTitle as HTMLMetaElement).setAttribute("property", "og:title");
-      document.head.appendChild(ogTitle);
-    }
-    (ogTitle as HTMLMetaElement).content = stateData.metaTitle;
+    const setMeta = (sel: string, attr: string, val: string, content: string) => {
+      let el = document.querySelector(sel);
+      if (!el) {
+        el = document.createElement("meta");
+        (el as HTMLMetaElement).setAttribute(attr, val);
+        document.head.appendChild(el);
+      }
+      (el as HTMLMetaElement).content = content;
+    };
 
-    let ogDesc = document.querySelector('meta[property="og:description"]');
-    if (!ogDesc) {
-      ogDesc = document.createElement("meta");
-      (ogDesc as HTMLMetaElement).setAttribute("property", "og:description");
-      document.head.appendChild(ogDesc);
-    }
-    (ogDesc as HTMLMetaElement).content = stateData.metaDescription;
+    setMeta('meta[name="description"]', "name", "description", stateData.metaDescription);
+    setMeta('meta[property="og:title"]', "property", "og:title", stateData.metaTitle);
+    setMeta('meta[property="og:description"]', "property", "og:description", stateData.metaDescription);
 
     let canonical = document.querySelector('link[rel="canonical"]');
     if (!canonical) {
@@ -78,10 +77,10 @@ export default function StateLandingPage() {
   const mapSrc = `https://maps.google.com/maps?q=${encodeURIComponent(stateData.mapQuery)}&output=embed&z=9`;
 
   return (
-    <div className="bg-background text-foreground">
+    <div>
 
-      {/* ── HERO ── */}
-      <section className="relative overflow-hidden min-h-[540px] flex items-center" aria-label={`Golf Carts in ${stateData.name} hero`}>
+      {/* ── HERO — matches home page exactly ── */}
+      <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <img
             src={heroBg}
@@ -89,47 +88,53 @@ export default function StateLandingPage() {
             className="w-full h-full object-cover"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/30" />
-
-        <div className="relative mx-auto max-w-7xl px-4 py-16 sm:py-24 w-full">
+        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30" />
+        <div className="mx-auto max-w-7xl px-4 py-16 sm:py-24 relative">
           <div className="max-w-3xl">
-            <Badge variant="secondary" className="mb-5">
+            <Badge variant="secondary" className="mb-6" data-testid={`badge-state-tag-${stateData.slug}`}>
               <MapPin className="h-3 w-3 mr-1" />
               Serving {stateData.name} — {stateData.abbreviation}
             </Badge>
 
             {/* H1 */}
             <h1
-              className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] mb-5 text-white"
+              className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] mb-6"
               data-testid={`text-state-h1-${stateData.slug}`}
             >
-              {stateData.h1}
+              <span className="text-white">TIGON USA</span>
+              <span className="text-red-400 block mt-1">{stateData.h1}</span>
             </h1>
 
             {/* H2 */}
-            <h2 className="text-xl sm:text-2xl font-semibold text-green-400 mb-6">
-              New &amp; Used Golf Carts — Street Legal, Electric, Gas &amp; Utility Models
+            <h2 className="text-lg sm:text-xl text-white/80 max-w-2xl mb-8 leading-relaxed font-normal">
+              {stateData.intro.split(".")[0]}. Browse new &amp; used golf carts with 0% financing available.
             </h2>
 
-            <p className="text-base sm:text-lg text-white/80 max-w-2xl mb-8 leading-relaxed">
-              {stateData.intro.split(".")[0]}. Browse our full inventory with 0% financing available.
-            </p>
-
-            <div className="flex flex-wrap gap-3">
-              <a href={PHONE_TEL}>
-                <Button size="lg" className="bg-red-600 hover:bg-red-700 text-white" data-testid={`button-hero-call-${stateData.slug}`}>
-                  <Phone className="h-4 w-4 mr-2" />
-                  Call {PHONE_NUMBER}
-                </Button>
-              </a>
+            <div className="flex flex-wrap items-center gap-3">
               <Link href="/inventory">
-                <Button size="lg" variant="outline" className="border-white/40 text-white hover:bg-white/10" data-testid={`button-hero-inventory-${stateData.slug}`}>
+                <Button size="lg" data-testid={`button-state-inventory-${stateData.slug}`}>
                   Browse Inventory
                   <ChevronRight className="h-4 w-4 ml-1" />
                 </Button>
               </Link>
+              <a href={PHONE_TEL}>
+                <Button
+                  variant="outline"
+                  size="lg"
+                  className="backdrop-blur-sm bg-white/10 border-white/30 text-white"
+                  data-testid={`button-state-call-${stateData.slug}`}
+                >
+                  <Phone className="h-4 w-4 mr-2" />
+                  {PHONE_NUMBER}
+                </Button>
+              </a>
               <a href={APPLY_URL} target="_blank" rel="noopener noreferrer">
-                <Button size="lg" variant="secondary" data-testid={`button-hero-apply-${stateData.slug}`}>
+                <Button
+                  variant="outline"
+                  size="lg"
+                  className="backdrop-blur-sm bg-white/10 border-white/30 text-white"
+                  data-testid={`button-state-apply-${stateData.slug}`}
+                >
                   Apply for 0% Financing
                 </Button>
               </a>
@@ -138,255 +143,229 @@ export default function StateLandingPage() {
         </div>
       </section>
 
-      {/* ── TRUST BAR ── */}
-      <section className="bg-green-600 dark:bg-green-700 py-5" aria-label="Key benefits">
+      {/* ── FEATURES BAR — matches home page ── */}
+      <section className="py-12 border-b">
         <div className="mx-auto max-w-7xl px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-white text-center">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {[
-              { icon: <Zap className="h-5 w-5 mx-auto mb-1" />, label: "500+ Carts In Stock" },
-              { icon: <Award className="h-5 w-5 mx-auto mb-1" />, label: "0% Financing Available" },
-              { icon: <Shield className="h-5 w-5 mx-auto mb-1" />, label: "Top Brand Selection" },
-              { icon: <Wrench className="h-5 w-5 mx-auto mb-1" />, label: "Expert Sales Support" },
-            ].map((item, i) => (
-              <div key={i} className="flex flex-col items-center">
-                {item.icon}
-                <span className="text-sm font-semibold">{item.label}</span>
+              { icon: Truck, label: "Nationwide Delivery", desc: "We ship across the US" },
+              { icon: Shield, label: "Warranty Included", desc: "Coverage on all carts" },
+              { icon: Award, label: "Top Brands", desc: "Denago, Evolution & more" },
+              { icon: Headphones, label: "Expert Support", desc: "Call us anytime" },
+            ].map((item) => (
+              <div key={item.label} className="text-center space-y-2">
+                <div className="inline-flex items-center justify-center w-10 h-10 rounded-md bg-primary/10">
+                  <item.icon className="h-5 w-5 text-primary" />
+                </div>
+                {/* H3 */}
+                <h3 className="text-sm font-semibold">{item.label}</h3>
+                <p className="text-xs text-muted-foreground">{item.desc}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ── ABOUT: H3 ── */}
-      <section className="py-14 mx-auto max-w-7xl px-4" aria-labelledby="about-heading">
-        <div className="grid md:grid-cols-2 gap-10 items-start">
-          <div>
-            {/* H3 */}
-            <h3
-              id="about-heading"
-              className="text-2xl sm:text-3xl font-bold mb-4"
-              data-testid={`text-state-h3-${stateData.slug}`}
-            >
-              Why Golf Carts Are Popular in {stateData.name}
-            </h3>
-            <p className="text-muted-foreground leading-relaxed mb-6">
-              {stateData.intro}
-            </p>
-            <ul className="space-y-3">
-              {stateData.highlights.map((highlight, i) => (
-                <li key={i} className="flex items-start gap-3">
-                  <CheckCircle className="h-5 w-5 text-green-500 shrink-0 mt-0.5" />
-                  <span className="text-sm">{highlight}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="grid grid-cols-2 gap-4">
-            {[
-              { icon: <Zap className="h-6 w-6 text-green-500" />, title: "Electric Models", desc: "Zero-emission carts for eco-conscious communities" },
-              { icon: <Leaf className="h-6 w-6 text-green-500" />, title: "Street Legal", desc: "DOT-compliant models for public road use" },
-              { icon: <Users className="h-6 w-6 text-green-500" />, title: "2–8 Passenger", desc: "Family and group-sized carts available" },
-              { icon: <Building2 className="h-6 w-6 text-green-500" />, title: "HOA Approved", desc: "Models built for community and residential use" },
-            ].map((card, i) => (
-              <Card key={i} className="p-4">
-                <CardContent className="p-0">
-                  {card.icon}
-                  <p className="font-semibold text-sm mt-2 mb-1">{card.title}</p>
-                  <p className="text-xs text-muted-foreground">{card.desc}</p>
-                </CardContent>
-              </Card>
-            ))}
+      {/* ── WHY [STATE] — H4 ── */}
+      <section className="py-12 border-b">
+        <div className="mx-auto max-w-7xl px-4">
+          <div className="grid md:grid-cols-2 gap-10 items-start">
+            <div>
+              {/* H4 */}
+              <h4
+                className="text-2xl font-bold mb-4"
+                data-testid={`text-state-h4-${stateData.slug}`}
+              >
+                Why Golf Carts Are Popular in {stateData.name}
+              </h4>
+              <p className="text-muted-foreground leading-relaxed mb-6">
+                {stateData.intro}
+              </p>
+              <ul className="space-y-2">
+                {stateData.highlights.map((h, i) => (
+                  <li key={i} className="flex items-start gap-2 text-sm">
+                    <CheckCircle className="h-4 w-4 text-primary shrink-0 mt-0.5" />
+                    {h}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              {/* H5 — Map */}
+              <h5
+                className="text-lg font-semibold mb-3"
+                data-testid={`text-state-h5-${stateData.slug}`}
+              >
+                Golf Cart Communities in {stateData.name}
+              </h5>
+              <div className="rounded-xl overflow-hidden border aspect-video w-full">
+                <iframe
+                  title={`Map of golf cart communities in ${stateData.name}`}
+                  src={mapSrc}
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  data-testid={`iframe-map-${stateData.slug}`}
+                />
+              </div>
+              <div className="flex flex-wrap gap-2 mt-4">
+                {stateData.cities.map((city, i) => (
+                  <span
+                    key={i}
+                    className="inline-flex items-center gap-1 text-xs bg-muted px-2.5 py-1 rounded-full"
+                    data-testid={`badge-city-${stateData.slug}-${i}`}
+                  >
+                    <MapPin className="h-3 w-3 text-primary" />
+                    {city}
+                  </span>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      <Separator />
-
-      {/* ── INVENTORY PREVIEW: H4 ── */}
-      <section className="py-14 mx-auto max-w-7xl px-4" aria-labelledby="inventory-heading">
-        {/* H4 */}
-        <h4
-          id="inventory-heading"
-          className="text-2xl sm:text-3xl font-bold mb-2"
-          data-testid={`text-state-h4-${stateData.slug}`}
-        >
-          Browse Golf Carts Available Near {stateData.name}
-        </h4>
-        <p className="text-muted-foreground mb-8">
-          Live inventory updated daily. Filter by brand, condition, power type, and more.
-        </p>
-
-        {isLoading ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {Array.from({ length: 6 }).map((_, i) => <CartCardSkeleton key={i} />)}
-          </div>
-        ) : carts?.carts && carts.carts.length > 0 ? (
-          <>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" data-testid={`grid-state-inventory-${stateData.slug}`}>
-              {carts.carts.slice(0, 6).map((cart) => (
-                <CartCard key={cart._id} cart={cart} slug={slugMap?.idToSlug[cart._id]} />
+      {/* ── BRANDS — matches home page ── */}
+      {brands && brands.length > 0 && (
+        <section className="py-12 border-b">
+          <div className="mx-auto max-w-7xl px-4">
+            <div className="flex items-center justify-between mb-8">
+              <div>
+                <h2 className="text-2xl font-bold">Shop By Golf Cart Brand</h2>
+                <p className="text-sm text-muted-foreground mt-1">Browse golf carts from top manufacturers</p>
+              </div>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {brands.map((brand) => (
+                <Link key={brand.key} href={`/inventory?make=${encodeURIComponent(brand.label)}`}>
+                  <Button variant="outline" className="h-auto py-2.5 px-5" data-testid={`button-brand-${brand.key}-${stateData.slug}`}>
+                    {brand.label}
+                  </Button>
+                </Link>
               ))}
             </div>
-            <div className="mt-8 text-center">
-              <Link href="/inventory">
-                <Button size="lg" data-testid={`button-view-all-${stateData.slug}`}>
-                  View Full {stateData.name} Inventory
-                  <ChevronRight className="h-4 w-4 ml-1" />
-                </Button>
-              </Link>
+          </div>
+        </section>
+      )}
+
+      {/* ── INVENTORY — matches home page ── */}
+      <section className="py-12" data-testid={`section-inventory-${stateData.slug}`}>
+        <div className="mx-auto max-w-7xl px-4">
+          <div className="flex items-center justify-between mb-8">
+            <div>
+              <h2 className="text-2xl font-bold">Latest Inventory Near {stateData.name}</h2>
+              <p className="text-sm text-muted-foreground mt-1">
+                {carts?.totalCarts
+                  ? `${carts.totalCarts.toLocaleString()} golf carts available`
+                  : "Browse our selection"}
+              </p>
             </div>
-          </>
-        ) : (
-          <div className="text-center py-12 text-muted-foreground">
-            <p className="mb-4">Loading inventory...</p>
             <Link href="/inventory">
-              <Button>Browse All Inventory</Button>
+              <Button variant="outline" data-testid={`button-view-all-${stateData.slug}`}>
+                View All
+                <ChevronRight className="h-4 w-4 ml-1" />
+              </Button>
             </Link>
           </div>
-        )}
-      </section>
-
-      <Separator />
-
-      {/* ── MAP: H5 ── */}
-      <section className="py-14 mx-auto max-w-7xl px-4" aria-labelledby="map-heading">
-        {/* H5 */}
-        <h5
-          id="map-heading"
-          className="text-xl sm:text-2xl font-bold mb-2"
-          data-testid={`text-state-h5-${stateData.slug}`}
-        >
-          TIGON USA Golf Carts Serving {stateData.name} Communities
-        </h5>
-        <p className="text-muted-foreground mb-6">
-          We deliver to customers across {stateData.name}. Contact us to discuss delivery options near you.
-        </p>
-        <div className="rounded-xl overflow-hidden border shadow-md aspect-video w-full max-h-[450px]">
-          <iframe
-            title={`Map of golf cart communities in ${stateData.name}`}
-            src={mapSrc}
-            width="100%"
-            height="100%"
-            style={{ border: 0 }}
-            allowFullScreen
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            data-testid={`iframe-map-${stateData.slug}`}
-          />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+            {isLoading
+              ? Array.from({ length: 8 }).map((_, i) => <CartCardSkeleton key={i} />)
+              : carts?.carts.slice(0, 8).map((cart) => (
+                  <CartCard key={cart._id} cart={cart} slug={slugMap?.idToSlug[cart._id]} />
+                ))}
+          </div>
         </div>
       </section>
 
-      <Separator />
+      {/* ── STORES — matches home page ── */}
+      {stores && stores.length > 0 && (
+        <section className="py-12 border-t">
+          <div className="mx-auto max-w-7xl px-4">
+            <div className="text-center mb-8">
+              <h2 className="text-2xl font-bold">Our Locations</h2>
+              <p className="text-sm text-muted-foreground mt-1">Visit us at one of our dealerships</p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
+              {stores.map((store) => (
+                <Card key={store.storeId} className="p-4" data-testid={`card-store-${store.storeId}-${stateData.slug}`}>
+                  <div className="flex items-start gap-3">
+                    <div className="shrink-0 w-9 h-9 rounded-md bg-primary/10 flex items-center justify-center">
+                      <MapPin className="h-4 w-4 text-primary" />
+                    </div>
+                    <div className="min-w-0">
+                      <h3 className="font-semibold text-sm">{store.name}</h3>
+                      <p className="text-xs text-muted-foreground mt-0.5">
+                        {store.address.address1}
+                        {store.address.address2 ? `, ${store.address.address2}` : ""}
+                      </p>
+                      <p className="text-xs text-muted-foreground">
+                        {store.address.city}, {store.address.state} {store.address.postalCode}
+                      </p>
+                    </div>
+                  </div>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
-      {/* ── CITIES / POPULAR AREAS: H6 ── */}
-      <section className="py-14 bg-muted/30" aria-labelledby="cities-heading">
+      {/* ── REGULATIONS — H6 ── */}
+      <section className="py-10 border-t bg-muted/30">
         <div className="mx-auto max-w-7xl px-4">
-          {/* H6 */}
-          <h6
-            id="cities-heading"
-            className="text-lg sm:text-xl font-bold mb-2"
-            data-testid={`text-state-h6-${stateData.slug}`}
-          >
-            Top Golf Cart Communities in {stateData.name}
-          </h6>
-          <p className="text-muted-foreground mb-8">
-            TIGON USA proudly serves golf cart buyers across {stateData.name}, including these popular communities:
-          </p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3">
-            {stateData.cities.map((city, i) => (
-              <div
-                key={i}
-                className="flex items-center gap-2 bg-background border rounded-lg px-3 py-2.5"
-                data-testid={`badge-city-${stateData.slug}-${i}`}
-              >
-                <MapPin className="h-3.5 w-3.5 text-green-500 shrink-0" />
-                <span className="text-xs font-medium">{city}</span>
+          <div className="max-w-3xl">
+            <div className="flex items-center gap-2 mb-3">
+              <div className="inline-flex items-center justify-center w-8 h-8 rounded-md bg-primary/10">
+                <Shield className="h-4 w-4 text-primary" />
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── REGULATIONS INFO ── */}
-      <section className="py-14 mx-auto max-w-7xl px-4" aria-labelledby="regulations-heading">
-        <div className="max-w-3xl">
-          <div className="flex items-center gap-2 mb-4">
-            <Shield className="h-5 w-5 text-green-500" />
-            <span
-              id="regulations-heading"
-              className="text-base font-bold uppercase tracking-wide text-green-600 dark:text-green-400"
-              data-testid={`text-state-regulations-${stateData.slug}`}
-            >
-              {stateData.name} Golf Cart Laws &amp; Requirements
-            </span>
-          </div>
-          <p className="text-sm text-muted-foreground leading-relaxed border-l-4 border-green-500 pl-4">
-            {stateData.regulations}
-          </p>
-          <p className="text-xs text-muted-foreground mt-3">
-            * Always verify current regulations with your local municipality or county. Laws may change.
-          </p>
-        </div>
-      </section>
-
-      <Separator />
-
-      {/* ── BRANDS ROW ── */}
-      <section className="py-12 mx-auto max-w-7xl px-4" aria-label="Golf cart brands we carry">
-        <p className="text-center text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-6">
-          Brands We Carry in {stateData.name}
-        </p>
-        <div className="flex flex-wrap justify-center gap-4">
-          {[
-            { name: "DENAGO", href: "/denago", color: "bg-green-600" },
-            { name: "EVOLUTION", href: "/evolution", color: "bg-blue-600" },
-            { name: "SWIFT EV", href: "/swift-ev", color: "bg-yellow-600" },
-            { name: "TEKO EV", href: "/teko-ev", color: "bg-orange-700" },
-            { name: "TARA EV", href: "/tara-ev", color: "bg-purple-700" },
-          ].map((brand) => (
-            <Link key={brand.name} href={brand.href}>
-              <span
-                className={`inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-white text-sm font-bold ${brand.color} hover:opacity-90 transition-opacity cursor-pointer`}
-                data-testid={`link-brand-${brand.name.toLowerCase().replace(/\s/g, "-")}-${stateData.slug}`}
+              {/* H6 */}
+              <h6
+                className="text-base font-semibold"
+                data-testid={`text-state-h6-${stateData.slug}`}
               >
-                <Star className="h-3.5 w-3.5" />
-                {brand.name}
-              </span>
-            </Link>
-          ))}
+                {stateData.name} Golf Cart Laws &amp; Requirements
+              </h6>
+            </div>
+            <p className="text-sm text-muted-foreground leading-relaxed border-l-4 border-primary pl-4">
+              {stateData.regulations}
+            </p>
+            <p className="text-xs text-muted-foreground mt-3">
+              * Always verify current regulations with your local municipality or county.
+            </p>
+          </div>
         </div>
       </section>
 
-      {/* ── FINAL CTA ── */}
-      <section className="py-16 bg-green-600 dark:bg-green-700 text-white" aria-label="Call to action">
+      {/* ── CTA — matches home page ── */}
+      <section className="py-16 bg-primary text-primary-foreground">
         <div className="mx-auto max-w-7xl px-4 text-center">
-          <p className="text-xs font-semibold uppercase tracking-widest mb-3 text-green-200">
-            Ready to Ride in {stateData.name}?
+          <h2 className="text-3xl font-bold mb-4">
+            Ready to Find Your Golf Cart in {stateData.name}?
+          </h2>
+          <p className="text-primary-foreground/80 max-w-xl mx-auto mb-8">
+            Our experts are standing by to help you find the perfect cart. Call now or apply for 0% financing on any new or used golf cart.
           </p>
-          <p className="text-2xl sm:text-3xl font-extrabold mb-3">
-            Call TIGON USA Today — We Ship Nationwide
-          </p>
-          <p className="text-white/80 mb-8 max-w-xl mx-auto text-base">
-            Speak directly with a golf cart expert. 0% financing available for qualified buyers. New and used inventory updated daily.
-          </p>
-          <div className="flex flex-wrap justify-center gap-4">
+          <div className="flex flex-wrap justify-center gap-3">
             <a href={PHONE_TEL}>
-              <Button size="lg" className="bg-white text-green-700 hover:bg-white/90 font-bold" data-testid={`button-cta-call-${stateData.slug}`}>
-                <Phone className="h-4 w-4 mr-2" />
+              <Button variant="secondary" size="lg" data-testid={`button-cta-call-${stateData.slug}`}>
+                <Phone className="h-5 w-5 mr-2" />
                 Call {PHONE_NUMBER}
               </Button>
             </a>
             <a href={APPLY_URL} target="_blank" rel="noopener noreferrer">
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10" data-testid={`button-cta-apply-${stateData.slug}`}>
+              <Button
+                variant="outline"
+                size="lg"
+                className="border-primary-foreground/40 text-primary-foreground hover:bg-primary-foreground/10"
+                data-testid={`button-cta-apply-${stateData.slug}`}
+              >
                 Apply for Financing
                 <ChevronRight className="h-4 w-4 ml-1" />
               </Button>
             </a>
-            <Link href="/inventory">
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10" data-testid={`button-cta-inventory-${stateData.slug}`}>
-                View All Inventory
-              </Button>
-            </Link>
           </div>
         </div>
       </section>
