@@ -32,7 +32,19 @@ interface StaticVehiclePageProps {
   accentColor: string;
 }
 
+function getPricing(price: string): { msrp: string; monthly: string } | null {
+  const cleaned = price.replace(/[$,]/g, "").trim();
+  const num = parseFloat(cleaned);
+  if (isNaN(num)) return null;
+  const monthly = Math.ceil(num / 36);
+  return {
+    msrp: `$${num.toLocaleString("en-US")}`,
+    monthly: `$${monthly.toLocaleString("en-US")}`,
+  };
+}
+
 export default function StaticVehiclePage({ model, brand, brandSlug, brandColor, accentColor }: StaticVehiclePageProps) {
+  const pricing = getPricing(model.price);
   return (
     <div className="min-h-screen bg-background">
       {/* Breadcrumb */}
@@ -99,6 +111,24 @@ export default function StaticVehiclePage({ model, brand, brandSlug, brandColor,
                   </div>
                 ))}
               </div>
+
+              {/* Pricing */}
+              {pricing && (
+                <div className="rounded-xl border bg-muted/30 px-5 py-4 mb-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                  <div>
+                    <p className="text-xs text-muted-foreground uppercase tracking-wide font-medium mb-0.5">MSRP</p>
+                    <p className="text-3xl font-extrabold tracking-tight" style={{ color: brandColor }} data-testid="text-msrp">
+                      {pricing.msrp}
+                    </p>
+                  </div>
+                  <div className="sm:text-right">
+                    <p className="text-xs text-muted-foreground uppercase tracking-wide font-medium mb-0.5">0% Financing — 36 months</p>
+                    <p className="text-2xl font-bold" data-testid="text-monthly">
+                      {pricing.monthly}<span className="text-base font-medium text-muted-foreground">/mo</span>
+                    </p>
+                  </div>
+                </div>
+              )}
 
               {/* CTAs */}
               <div className="flex flex-col sm:flex-row gap-3">
