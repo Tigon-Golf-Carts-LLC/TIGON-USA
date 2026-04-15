@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { useParams, Link } from "wouter";
-import { Phone, ChevronLeft, Zap, Fuel, Shield, Users, MapPin, Calendar, Gauge, Clock, Battery, Wrench, CheckCircle2, Mail, Copy, Link2 } from "lucide-react";
+import { Phone, ChevronLeft, Zap, Fuel, Shield, Users, MapPin, Calendar, Gauge, Clock, Battery, Wrench, CheckCircle2, Mail, Link2, Share2 } from "lucide-react";
 import { SiFacebook, SiInstagram, SiPinterest } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import type { Cart, Store } from "@shared/schema";
 import { formatPrice, getAllCartImages, buildCartTitle, PHONE_NUMBER, PHONE_TEL, STATE_ABBREVIATIONS } from "@/lib/constants";
 import { useState } from "react";
@@ -213,79 +214,107 @@ export default function CartDetail() {
           </div>
 
           {/* Social Sharing */}
-          <div className="flex flex-wrap items-center gap-3">
-            <span className="text-xs font-medium text-muted-foreground uppercase tracking-wide">Share:</span>
-            <div className="flex items-center gap-2 flex-wrap">
-              <a
-                href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(typeof window !== "undefined" ? window.location.href : "")}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-testid="button-share-facebook"
-                title="Share on Facebook"
-              >
-                <Button variant="outline" size="icon" className="h-9 w-9 rounded-full hover:border-[#1877F2] hover:text-[#1877F2]">
-                  <SiFacebook className="h-4 w-4" />
-                </Button>
-              </a>
-
-              <Button
-                variant="outline"
-                size="icon"
-                className="h-9 w-9 rounded-full hover:border-[#E1306C] hover:text-[#E1306C]"
-                onClick={() => {
-                  navigator.clipboard.writeText(typeof window !== "undefined" ? window.location.href : "");
-                  setInstaCopied(true);
-                  setTimeout(() => setInstaCopied(false), 2500);
-                }}
-                data-testid="button-share-instagram"
-                title="Copy link to share on Instagram"
-              >
-                <SiInstagram className="h-4 w-4" />
+          <Popover>
+            <PopoverTrigger asChild>
+              <Button variant="outline" className="w-full" data-testid="button-share-open">
+                <Share2 className="h-4 w-4 mr-2" />
+                Share This Cart
               </Button>
+            </PopoverTrigger>
+            <PopoverContent className="w-72 p-4" align="start" data-testid="popover-share">
+              <p className="text-sm font-semibold mb-3">Share this cart</p>
 
-              <a
-                href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(typeof window !== "undefined" ? window.location.href : "")}&description=${encodeURIComponent(title)}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-testid="button-share-pinterest"
-                title="Save to Pinterest"
-              >
-                <Button variant="outline" size="icon" className="h-9 w-9 rounded-full hover:border-[#E60023] hover:text-[#E60023]">
-                  <SiPinterest className="h-4 w-4" />
-                </Button>
-              </a>
+              <div className="grid grid-cols-5 gap-2 mb-4">
+                <a
+                  href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(typeof window !== "undefined" ? window.location.href : "")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="button-share-facebook"
+                  className="flex flex-col items-center gap-1.5 group"
+                >
+                  <div className="h-11 w-11 rounded-full border flex items-center justify-center group-hover:border-[#1877F2] group-hover:text-[#1877F2] transition-colors">
+                    <SiFacebook className="h-5 w-5" />
+                  </div>
+                  <span className="text-[10px] text-muted-foreground">Facebook</span>
+                </a>
 
-              <a
-                href={`mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(`Check out this golf cart: ${typeof window !== "undefined" ? window.location.href : ""}`)}`}
-                data-testid="button-share-email"
-                title="Share via Email"
-              >
-                <Button variant="outline" size="icon" className="h-9 w-9 rounded-full">
-                  <Mail className="h-4 w-4" />
-                </Button>
-              </a>
+                <button
+                  onClick={() => {
+                    navigator.clipboard.writeText(typeof window !== "undefined" ? window.location.href : "");
+                    setInstaCopied(true);
+                    setTimeout(() => setInstaCopied(false), 2500);
+                  }}
+                  data-testid="button-share-instagram"
+                  className="flex flex-col items-center gap-1.5 group"
+                >
+                  <div className="h-11 w-11 rounded-full border flex items-center justify-center group-hover:border-[#E1306C] group-hover:text-[#E1306C] transition-colors">
+                    <SiInstagram className="h-5 w-5" />
+                  </div>
+                  <span className="text-[10px] text-muted-foreground">Instagram</span>
+                </button>
 
-              <Button
-                variant="outline"
-                size="icon"
-                className="h-9 w-9 rounded-full"
-                onClick={() => {
-                  navigator.clipboard.writeText(typeof window !== "undefined" ? window.location.href : "");
-                  setCopied(true);
-                  setTimeout(() => setCopied(false), 2500);
-                }}
-                data-testid="button-share-copy"
-                title="Copy link"
-              >
-                {copied ? <CheckCircle2 className="h-4 w-4 text-green-500" /> : <Link2 className="h-4 w-4" />}
-              </Button>
-            </div>
-            {(copied || instaCopied) && (
-              <span className="text-xs text-primary font-medium animate-in fade-in">
-                {instaCopied ? "Copied! Paste in Instagram." : "Link copied!"}
-              </span>
-            )}
-          </div>
+                <a
+                  href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(typeof window !== "undefined" ? window.location.href : "")}&description=${encodeURIComponent(title)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="button-share-pinterest"
+                  className="flex flex-col items-center gap-1.5 group"
+                >
+                  <div className="h-11 w-11 rounded-full border flex items-center justify-center group-hover:border-[#E60023] group-hover:text-[#E60023] transition-colors">
+                    <SiPinterest className="h-5 w-5" />
+                  </div>
+                  <span className="text-[10px] text-muted-foreground">Pinterest</span>
+                </a>
+
+                <a
+                  href={`mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(`Check out this golf cart: ${typeof window !== "undefined" ? window.location.href : ""}`)}`}
+                  data-testid="button-share-email"
+                  className="flex flex-col items-center gap-1.5 group"
+                >
+                  <div className="h-11 w-11 rounded-full border flex items-center justify-center group-hover:border-primary group-hover:text-primary transition-colors">
+                    <Mail className="h-5 w-5" />
+                  </div>
+                  <span className="text-[10px] text-muted-foreground">Email</span>
+                </a>
+
+                <button
+                  onClick={() => {
+                    navigator.clipboard.writeText(typeof window !== "undefined" ? window.location.href : "");
+                    setCopied(true);
+                    setTimeout(() => setCopied(false), 2500);
+                  }}
+                  data-testid="button-share-copy"
+                  className="flex flex-col items-center gap-1.5 group"
+                >
+                  <div className="h-11 w-11 rounded-full border flex items-center justify-center group-hover:border-primary group-hover:text-primary transition-colors">
+                    {copied ? <CheckCircle2 className="h-5 w-5 text-green-500" /> : <Link2 className="h-5 w-5" />}
+                  </div>
+                  <span className="text-[10px] text-muted-foreground">Copy Link</span>
+                </button>
+              </div>
+
+              <div className="flex items-center gap-2 bg-muted rounded-md px-3 py-2">
+                <span className="text-xs text-muted-foreground truncate flex-1">
+                  {typeof window !== "undefined" ? window.location.href : ""}
+                </span>
+                <button
+                  onClick={() => {
+                    navigator.clipboard.writeText(typeof window !== "undefined" ? window.location.href : "");
+                    setCopied(true);
+                    setTimeout(() => setCopied(false), 2500);
+                  }}
+                  className="shrink-0 text-muted-foreground hover:text-foreground transition-colors"
+                >
+                  {copied ? <CheckCircle2 className="h-4 w-4 text-green-500" /> : <Link2 className="h-4 w-4" />}
+                </button>
+              </div>
+              {(copied || instaCopied) && (
+                <p className="text-xs text-green-500 mt-2 font-medium">
+                  {instaCopied ? "Copied! Open Instagram and paste." : "Link copied to clipboard!"}
+                </p>
+              )}
+            </PopoverContent>
+          </Popover>
 
           <Tabs defaultValue="specs" className="w-full">
             <TabsList className="w-full">
