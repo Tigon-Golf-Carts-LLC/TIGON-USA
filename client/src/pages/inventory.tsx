@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useLocation, useSearch } from "wouter";
-import { Search, ArrowUpDown, ChevronLeft, ChevronRight, SlidersHorizontal } from "lucide-react";
+import { Search, ArrowUpDown, ChevronLeft, ChevronRight, SlidersHorizontal, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
@@ -12,6 +12,7 @@ import { CartCard, CartCardSkeleton } from "@/components/cart-card";
 import { InventoryFilters, FilterContent, defaultFilters, type FilterState } from "@/components/inventory-filters";
 import type { CartsResponse } from "@shared/schema";
 import { apiRequest } from "@/lib/queryClient";
+import { PHONE_TEL, PHONE_NUMBER } from "@/lib/constants";
 
 interface SlugMap {
   slugToId: Record<string, string>;
@@ -172,6 +173,19 @@ export default function Inventory() {
                     totalCarts={data?.totalCarts || 0}
                   />
                 </ScrollArea>
+                <div className="shrink-0 border-t px-4 py-4 space-y-2">
+                  <a href={PHONE_TEL} className="block w-full">
+                    <Button className="w-full bg-red-600 hover:bg-red-700 text-white" data-testid="button-filter-call-now">
+                      <Phone className="h-4 w-4 mr-2" />
+                      Call Now — {PHONE_NUMBER}
+                    </Button>
+                  </a>
+                  <a href="/financing" className="block w-full">
+                    <Button variant="outline" className="w-full" data-testid="button-filter-apply-financing">
+                      Apply for Financing
+                    </Button>
+                  </a>
+                </div>
               </SheetContent>
             </Sheet>
           </div>
