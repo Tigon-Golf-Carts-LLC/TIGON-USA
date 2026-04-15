@@ -99,12 +99,19 @@ export function CartCard({ cart, slug }: CartCardProps) {
               </p>
             )}
           </div>
-          <a href={PHONE_TEL}>
-            <Button size="sm" data-testid={`button-call-${cart._id}`}>
-              <Phone className="h-3.5 w-3.5 mr-1.5" />
-              Call Now
-            </Button>
-          </a>
+          <div className="flex flex-col gap-1.5">
+            <Link href={cartUrl}>
+              <Button size="sm" variant="outline" className="w-full" data-testid={`button-view-${cart._id}`}>
+                View Cart
+              </Button>
+            </Link>
+            <a href={PHONE_TEL}>
+              <Button size="sm" className="w-full" data-testid={`button-call-${cart._id}`}>
+                <Phone className="h-3.5 w-3.5 mr-1.5" />
+                Call Now
+              </Button>
+            </a>
+          </div>
         </div>
       </div>
     </Card>
