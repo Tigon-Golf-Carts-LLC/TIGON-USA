@@ -52,7 +52,7 @@ function Router() {
       <Route path="/teko-ev/:model" component={TekoEvModelPage} />
       <Route path="/tara-ev" component={TaraEvPage} />
       <Route path="/tara-ev/:model" component={TaraEvModelPage} />
-      <Route path="/locations" component={Locations} />
+      <Route path="/location" component={Locations} />
       <Route path="/:state" component={StateLandingPage} />
       <Route component={NotFound} />
     </Switch>

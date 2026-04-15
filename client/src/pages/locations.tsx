@@ -22,7 +22,7 @@ export default function Locations() {
         <div className="flex items-center gap-2 text-sm text-muted-foreground mb-2">
           <Link href="/" className="hover:text-foreground transition-colors">Home</Link>
           <ChevronRight className="h-3.5 w-3.5" />
-          <span>Locations</span>
+          <span>Location</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold mb-2" data-testid="text-locations-title">
           Golf Carts for Sale — Browse by State

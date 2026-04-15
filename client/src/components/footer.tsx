@@ -39,7 +39,7 @@ export function Footer() {
               <Link href="/inventory?isUsed=true" className="block text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-footer-used">
                 Used Carts
               </Link>
-              <Link href="/locations" className="block text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-footer-locations">
+              <Link href="/location" className="block text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-footer-locations">
                 Locations
               </Link>
             </div>
