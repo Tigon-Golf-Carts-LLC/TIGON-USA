@@ -70,7 +70,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       <section className="py-12 border-b">
         <div className="mx-auto max-w-7xl px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
@@ -91,13 +90,12 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {brands && brands.length > 0 && (
         <section className="py-12 border-b" data-testid="section-brands">
           <div className="mx-auto max-w-7xl px-4">
             <div className="flex items-center justify-between mb-8">
               <div>
-                <h2 className="text-2xl font-bold">Shop by Brand</h2>
+                <h2 className="text-2xl font-bold">Shop By Golf Cart Brand</h2>
                 <p className="text-sm text-muted-foreground mt-1">Browse golf carts from top manufacturers</p>
               </div>
             </div>
@@ -113,7 +111,6 @@ export default function Home() {
           </div>
         </section>
       )}
-
       <section className="py-12" data-testid="section-featured">
         <div className="mx-auto max-w-7xl px-4">
           <div className="flex items-center justify-between mb-8">
@@ -140,7 +137,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {stores && stores.length > 0 && (
         <section className="py-12 border-t" data-testid="section-locations">
           <div className="mx-auto max-w-7xl px-4">
@@ -172,7 +168,6 @@ export default function Home() {
           </div>
         </section>
       )}
-
       <section className="py-16 bg-primary text-primary-foreground">
         <div className="mx-auto max-w-7xl px-4 text-center">
           <h2 className="text-3xl font-bold mb-4">Ready to Find Your Golf Cart?</h2>
