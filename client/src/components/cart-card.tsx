@@ -20,6 +20,9 @@ export function CartCard({ cart, slug }: CartCardProps) {
   const color = cart.cartAttributes?.cartColor || "";
   const title = buildCartTitle(make, model, color);
   const price = formatPrice(cart.retailPrice);
+  const monthly = cart.retailPrice
+    ? "$" + Math.ceil(cart.retailPrice / 36).toLocaleString("en-US")
+    : null;
   const isUsed = cart.isUsed === true;
   const isElectric = cart.isElectric === true;
   const isStreetLegal = cart.title?.isStreetLegal === true;
@@ -84,10 +87,18 @@ export function CartCard({ cart, slug }: CartCardProps) {
           </div>
         )}
 
-        <div className="flex items-center justify-between gap-2 pt-1">
-          <p className="text-lg font-bold text-primary" data-testid={`text-price-${cart._id}`}>
-            {price}
-          </p>
+        <div className="flex items-end justify-between gap-2 pt-1">
+          <div>
+            <p className="text-[10px] text-muted-foreground uppercase tracking-wide font-medium leading-none mb-0.5">MSRP</p>
+            <p className="text-lg font-bold text-primary leading-none" data-testid={`text-price-${cart._id}`}>
+              {price}
+            </p>
+            {monthly && (
+              <p className="text-xs text-muted-foreground mt-1" data-testid={`text-monthly-${cart._id}`}>
+                {monthly}/mo @ 0% / 36 mo
+              </p>
+            )}
+          </div>
           <a href={PHONE_TEL}>
             <Button size="sm" data-testid={`button-call-${cart._id}`}>
               <Phone className="h-3.5 w-3.5 mr-1.5" />
@@ -107,8 +118,12 @@ export function CartCardSkeleton() {
       <div className="p-4 space-y-3">
         <Skeleton className="h-4 w-3/4" />
         <Skeleton className="h-3 w-1/2" />
-        <div className="flex items-center justify-between pt-1">
-          <Skeleton className="h-6 w-24" />
+        <div className="flex items-end justify-between pt-1">
+          <div className="space-y-1.5">
+            <Skeleton className="h-3 w-10" />
+            <Skeleton className="h-6 w-24" />
+            <Skeleton className="h-3 w-32" />
+          </div>
           <Skeleton className="h-8 w-24" />
         </div>
       </div>
