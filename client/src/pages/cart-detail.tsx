@@ -395,10 +395,10 @@ export default function CartDetail() {
               <AccordionContent>
                 <div className="divide-y pb-1">
                   <SpecRow label="Condition" value={isUsed ? "Used" : "New"} />
+                  <SpecRow label="Odometer" value={isUsed ? String(cart.odometer || 0) : "0"} icon={Gauge} />
                   <SpecRow label="Power" value={isElectric ? "Electric" : "Gas"} icon={isElectric ? Zap : Fuel} />
-                  {cart.vinNo && <SpecRow label="VIN" value={cart.vinNo} />}
                   {cart.serialNo && <SpecRow label="Serial Number" value={cart.serialNo} />}
-                  {cart.odometer && <SpecRow label="Odometer" value={String(cart.odometer)} icon={Gauge} />}
+                  {cart.vinNo && <SpecRow label="VIN" value={cart.vinNo} />}
                   {cart.hour && <SpecRow label="Hours" value={String(cart.hour)} icon={Clock} />}
                   {cart.warrantyLength && <SpecRow label="Warranty" value={cart.warrantyLength} icon={Wrench} />}
                 </div>
