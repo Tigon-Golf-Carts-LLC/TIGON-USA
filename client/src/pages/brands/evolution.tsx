@@ -147,6 +147,23 @@ export default function EvolutionPage() {
                             <div className="text-xs font-bold">{model.topSpeed.split(" ")[0]} mph</div>
                           </div>
                         </div>
+                        {(() => {
+                          const num = parseFloat(model.price.replace(/[$,]/g, ""));
+                          return !isNaN(num) ? (
+                            <div className="mb-2 rounded-lg border bg-muted/30 px-3 py-2 flex items-center justify-between">
+                              <div>
+                                <p className="text-[10px] text-muted-foreground uppercase tracking-wide font-medium">MSRP</p>
+                                <p className="text-base font-extrabold" style={{ color: BRAND_COLOR }}>${num.toLocaleString("en-US")}</p>
+                              </div>
+                              <div className="text-right">
+                                <p className="text-[10px] text-muted-foreground uppercase tracking-wide font-medium">0% / 36 mo</p>
+                                <p className="text-sm font-bold">${Math.ceil(num / 36).toLocaleString("en-US")}<span className="text-xs font-normal text-muted-foreground">/mo</span></p>
+                              </div>
+                            </div>
+                          ) : (
+                            <p className="text-xs text-muted-foreground mb-2">{model.price}</p>
+                          );
+                        })()}
                         <Button
                           size="sm"
                           className="w-full text-xs text-white"
