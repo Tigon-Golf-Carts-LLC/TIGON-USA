@@ -92,6 +92,7 @@ export default function CartDetail() {
   const title = buildCartTitle(make, model, color);
   const numericPrice = cart.retailPrice || 0;
   const price = formatPrice(numericPrice);
+  // DMS API field: isUsed === true → USED | isUsed === false → NEW
   const isUsed = cart.isUsed === true;
   const isElectric = cart.isElectric === true;
   const isStreetLegal = cart.title?.isStreetLegal === true;

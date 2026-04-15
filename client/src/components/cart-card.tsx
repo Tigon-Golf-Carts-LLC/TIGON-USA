@@ -23,6 +23,7 @@ export function CartCard({ cart, slug }: CartCardProps) {
   const monthly = cart.retailPrice
     ? "$" + Math.ceil(cart.retailPrice / 36).toLocaleString("en-US")
     : null;
+  // DMS API field: isUsed === true → USED | isUsed === false → NEW
   const isUsed = cart.isUsed === true;
   const isElectric = cart.isElectric === true;
   const isStreetLegal = cart.title?.isStreetLegal === true;
