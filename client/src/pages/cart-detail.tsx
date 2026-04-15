@@ -1,6 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
 import { useParams, Link } from "wouter";
-import { Phone, ChevronLeft, Zap, Fuel, Shield, Users, MapPin, Calendar, Gauge, Clock, Battery, Wrench, CheckCircle2 } from "lucide-react";
+import { Phone, ChevronLeft, Zap, Fuel, Shield, Users, MapPin, Calendar, Gauge, Clock, Battery, Wrench, CheckCircle2, Mail, Copy, Link2 } from "lucide-react";
+import { SiFacebook, SiInstagram, SiPinterest } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -31,6 +32,8 @@ interface SlugMap {
 export default function CartDetail() {
   const { slug } = useParams<{ slug: string }>();
   const [selectedImage, setSelectedImage] = useState(0);
+  const [copied, setCopied] = useState(false);
+  const [instaCopied, setInstaCopied] = useState(false);
 
   const { data: slugMap, isLoading: slugMapLoading } = useQuery<SlugMap>({
     queryKey: ["/api/slug-map"],
@@ -207,6 +210,81 @@ export default function CartDetail() {
                 Apply Now - 0% Financing
               </Button>
             </Link>
+          </div>
+
+          {/* Social Sharing */}
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="text-xs font-medium text-muted-foreground uppercase tracking-wide">Share:</span>
+            <div className="flex items-center gap-2 flex-wrap">
+              <a
+                href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(typeof window !== "undefined" ? window.location.href : "")}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="button-share-facebook"
+                title="Share on Facebook"
+              >
+                <Button variant="outline" size="icon" className="h-9 w-9 rounded-full hover:border-[#1877F2] hover:text-[#1877F2]">
+                  <SiFacebook className="h-4 w-4" />
+                </Button>
+              </a>
+
+              <Button
+                variant="outline"
+                size="icon"
+                className="h-9 w-9 rounded-full hover:border-[#E1306C] hover:text-[#E1306C]"
+                onClick={() => {
+                  navigator.clipboard.writeText(typeof window !== "undefined" ? window.location.href : "");
+                  setInstaCopied(true);
+                  setTimeout(() => setInstaCopied(false), 2500);
+                }}
+                data-testid="button-share-instagram"
+                title="Copy link to share on Instagram"
+              >
+                <SiInstagram className="h-4 w-4" />
+              </Button>
+
+              <a
+                href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(typeof window !== "undefined" ? window.location.href : "")}&description=${encodeURIComponent(title)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="button-share-pinterest"
+                title="Save to Pinterest"
+              >
+                <Button variant="outline" size="icon" className="h-9 w-9 rounded-full hover:border-[#E60023] hover:text-[#E60023]">
+                  <SiPinterest className="h-4 w-4" />
+                </Button>
+              </a>
+
+              <a
+                href={`mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(`Check out this golf cart: ${typeof window !== "undefined" ? window.location.href : ""}`)}`}
+                data-testid="button-share-email"
+                title="Share via Email"
+              >
+                <Button variant="outline" size="icon" className="h-9 w-9 rounded-full">
+                  <Mail className="h-4 w-4" />
+                </Button>
+              </a>
+
+              <Button
+                variant="outline"
+                size="icon"
+                className="h-9 w-9 rounded-full"
+                onClick={() => {
+                  navigator.clipboard.writeText(typeof window !== "undefined" ? window.location.href : "");
+                  setCopied(true);
+                  setTimeout(() => setCopied(false), 2500);
+                }}
+                data-testid="button-share-copy"
+                title="Copy link"
+              >
+                {copied ? <CheckCircle2 className="h-4 w-4 text-green-500" /> : <Link2 className="h-4 w-4" />}
+              </Button>
+            </div>
+            {(copied || instaCopied) && (
+              <span className="text-xs text-primary font-medium animate-in fade-in">
+                {instaCopied ? "Copied! Paste in Instagram." : "Link copied!"}
+              </span>
+            )}
           </div>
 
           <Tabs defaultValue="specs" className="w-full">
