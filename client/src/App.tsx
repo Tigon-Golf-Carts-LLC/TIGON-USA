@@ -21,6 +21,7 @@ import TekoEvPage from "@/pages/brands/teko-ev";
 import TekoEvModelPage from "@/pages/brands/teko-ev-model";
 import TaraEvPage from "@/pages/brands/tara-ev";
 import TaraEvModelPage from "@/pages/brands/tara-ev-model";
+import StateLandingPage from "@/pages/states/state-landing";
 import NotFound from "@/pages/not-found";
 
 function ScrollToTop() {
@@ -50,6 +51,7 @@ function Router() {
       <Route path="/teko-ev/:model" component={TekoEvModelPage} />
       <Route path="/tara-ev" component={TaraEvPage} />
       <Route path="/tara-ev/:model" component={TaraEvModelPage} />
+      <Route path="/:state" component={StateLandingPage} />
       <Route component={NotFound} />
     </Switch>
     </>

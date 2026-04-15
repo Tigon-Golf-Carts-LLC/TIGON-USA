@@ -55,6 +55,15 @@ Base URL: `https://api.tigondms.com/wp-website`
 - `client/public/assets/teko-ev/` - 5 model images
 - `client/public/assets/tara-ev/` - 5 model images
 
+## State Landing Pages
+50 individual state landing pages live in `client/src/pages/states/state-landing.tsx` (single shared template) with data in `client/src/data/states.ts`. Routes use `/:state` slug pattern (e.g. `/florida`, `/south-carolina`). Each state page has:
+- Unique H1, H2, H3, H4, H5, H6 headings
+- Unique meta title, meta description, and OG tags (set via useEffect)
+- Unique intro copy, city list, highlights, and regulations per state
+- Google Maps embed centered on that state's featured community
+- Live inventory grid (6 newest carts from DMS API)
+- All CTAs: Call Now (red) + Apply for Financing + Browse Inventory
+
 ## Routes
 - `/` - Home
 - `/inventory` - Live DMS inventory with filters
@@ -70,6 +79,7 @@ Base URL: `https://api.tigondms.com/wp-website`
 - `/teko-ev/:model` - TEKO EV model detail page
 - `/tara-ev` - TARA EV brand landing (5 models)
 - `/tara-ev/:model` - TARA EV model detail page
+- `/:state` - State landing page (50 US states, e.g. `/florida`, `/south-carolina`, `/new-york`)
 
 ## S3 Image URLs
 - Cart images: `https://s3.amazonaws.com/prod.docs.s3/carts/{filename}`
