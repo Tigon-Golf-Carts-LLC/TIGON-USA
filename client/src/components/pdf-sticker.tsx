@@ -74,24 +74,6 @@ export function PdfSticker({ cartId, title }: PdfStickerProps) {
 
   return (
     <div className="space-y-2">
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <FileText className="h-4 w-4 text-primary" />
-          <p className="text-sm font-semibold">Window Sticker (Monroney)</p>
-        </div>
-        <a
-          href={pdfUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          data-testid="link-window-sticker-download"
-        >
-          <Button variant="outline" size="sm">
-            <Download className="h-3.5 w-3.5 mr-1.5" />
-            Download
-          </Button>
-        </a>
-      </div>
-
       <div className="rounded-lg border overflow-hidden bg-card">
         {loading && !error && (
           <div className="flex flex-col items-center justify-center gap-3 py-16 text-muted-foreground">
@@ -123,6 +105,24 @@ export function PdfSticker({ cartId, title }: PdfStickerProps) {
             data-testid={`canvas-sticker-page-${i}`}
           />
         ))}
+      </div>
+
+      <div className="flex items-center justify-between">
+        <div className="flex items-center gap-2">
+          <FileText className="h-4 w-4 text-primary" />
+          <p className="text-sm font-semibold">Window Sticker (Monroney)</p>
+        </div>
+        <a
+          href={pdfUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-testid="link-window-sticker-download"
+        >
+          <Button variant="outline" size="sm">
+            <Download className="h-3.5 w-3.5 mr-1.5" />
+            Download
+          </Button>
+        </a>
       </div>
     </div>
   );
