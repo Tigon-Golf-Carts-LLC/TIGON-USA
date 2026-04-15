@@ -118,7 +118,7 @@ export default function Home() {
               <h2 className="text-2xl font-bold">Latest Inventory</h2>
               <p className="text-sm text-muted-foreground mt-1">
                 {featured?.totalCarts
-                  ? `${featured.totalCarts.toLocaleString()} carts available`
+                  ? `${featured.totalCarts.toLocaleString()} golf carts available`
                   : "Browse our selection"}
               </p>
             </div>
