@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { useParams, Link } from "wouter";
-import { Phone, ChevronLeft, Zap, Fuel, Shield, Users, MapPin, Calendar, Gauge, Clock, Battery, Wrench, CheckCircle2, Mail, Link2, Share2 } from "lucide-react";
+import { Phone, ChevronLeft, Zap, Fuel, Shield, Users, MapPin, Calendar, Gauge, Clock, Battery, Wrench, CheckCircle2, Mail, Link2, Share2, MessageSquare } from "lucide-react";
 import { SiFacebook, SiInstagram, SiPinterest } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -277,20 +277,16 @@ export default function CartDetail() {
                   <span className="text-[10px] text-muted-foreground">Email</span>
                 </a>
 
-                <button
-                  onClick={() => {
-                    navigator.clipboard.writeText(typeof window !== "undefined" ? window.location.href : "");
-                    setCopied(true);
-                    setTimeout(() => setCopied(false), 2500);
-                  }}
-                  data-testid="button-share-copy"
+                <a
+                  href={`sms:?&body=${encodeURIComponent(`Check out this golf cart: ${typeof window !== "undefined" ? window.location.href : ""}`)}`}
+                  data-testid="button-share-sms"
                   className="flex flex-col items-center gap-1.5 group"
                 >
-                  <div className="h-11 w-11 rounded-full border flex items-center justify-center group-hover:border-primary group-hover:text-primary transition-colors">
-                    {copied ? <CheckCircle2 className="h-5 w-5 text-green-500" /> : <Link2 className="h-5 w-5" />}
+                  <div className="h-11 w-11 rounded-full border flex items-center justify-center group-hover:border-green-500 group-hover:text-green-500 transition-colors">
+                    <MessageSquare className="h-5 w-5" />
                   </div>
-                  <span className="text-[10px] text-muted-foreground">Copy Link</span>
-                </button>
+                  <span className="text-[10px] text-muted-foreground">Send Text</span>
+                </a>
               </div>
 
               <div className="flex items-center gap-2 bg-muted rounded-md px-3 py-2">
