@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { useParams, Link } from "wouter";
-import { Phone, ChevronLeft, Zap, Fuel, Shield, Users, MapPin, Calendar, Gauge, Clock, Battery, Wrench, CheckCircle2, Mail, Link2, Share2, MessageSquare, FileText, ExternalLink } from "lucide-react";
+import { Phone, ChevronLeft, Zap, Fuel, Shield, Users, MapPin, Calendar, Gauge, Clock, Battery, Wrench, CheckCircle2, Mail, Link2, Share2, MessageSquare, FileText, Download } from "lucide-react";
 import { SiFacebook, SiInstagram, SiPinterest } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -155,22 +155,33 @@ export default function CartDetail() {
           )}
 
           {/* Monroney / Window Sticker */}
-          <a
-            href={`https://s3.amazonaws.com/prod.docs.s3/cart-window-stickers/${cart._id}.pdf`}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-testid="link-window-sticker"
-            className="flex items-center gap-3 border rounded-lg p-3 hover:border-primary hover:bg-primary/5 transition-colors group"
-          >
-            <div className="shrink-0 w-10 h-10 bg-primary/10 rounded-md flex items-center justify-center">
-              <FileText className="h-5 w-5 text-primary" />
+          <div className="space-y-2">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <FileText className="h-4 w-4 text-primary" />
+                <p className="text-sm font-semibold">Window Sticker (Monroney)</p>
+              </div>
+              <a
+                href={`https://s3.amazonaws.com/prod.docs.s3/cart-window-stickers/${cart._id}.pdf`}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="link-window-sticker-download"
+              >
+                <Button variant="outline" size="sm">
+                  <Download className="h-3.5 w-3.5 mr-1.5" />
+                  Download
+                </Button>
+              </a>
             </div>
-            <div className="flex-1 min-w-0">
-              <p className="text-sm font-semibold">Window Sticker (Monroney)</p>
-              <p className="text-xs text-muted-foreground">View or download the official window sticker</p>
+            <div className="rounded-lg border overflow-hidden bg-muted">
+              <iframe
+                src={`https://s3.amazonaws.com/prod.docs.s3/cart-window-stickers/${cart._id}.pdf`}
+                className="w-full h-[480px] sm:h-[560px]"
+                title="Window Sticker (Monroney)"
+                data-testid="iframe-window-sticker"
+              />
             </div>
-            <ExternalLink className="h-4 w-4 text-muted-foreground group-hover:text-primary transition-colors shrink-0" />
-          </a>
+          </div>
         </div>
 
         <div className="space-y-6">
