@@ -7,7 +7,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { Skeleton } from "@/components/ui/skeleton";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import type { Cart, Store } from "@shared/schema";
 import { formatPrice, getAllCartImages, buildCartTitle, PHONE_NUMBER, PHONE_TEL, STATE_ABBREVIATIONS } from "@/lib/constants";
@@ -316,18 +316,13 @@ export default function CartDetail() {
             </PopoverContent>
           </Popover>
 
-          <Tabs defaultValue="specs" className="w-full">
-            <TabsList className="w-full">
-              <TabsTrigger value="specs" className="flex-1" data-testid="tab-specs">Specifications</TabsTrigger>
-              <TabsTrigger value="battery" className="flex-1" data-testid="tab-battery">
-                {isElectric ? "Battery" : "Engine"}
-              </TabsTrigger>
-              <TabsTrigger value="details" className="flex-1" data-testid="tab-details">Details</TabsTrigger>
-            </TabsList>
-
-            <TabsContent value="specs" className="mt-4">
-              <Card className="p-4">
-                <div className="divide-y">
+          <Accordion type="multiple" className="w-full space-y-2">
+            <AccordionItem value="specs" className="border rounded-lg px-4" data-testid="accordion-specs">
+              <AccordionTrigger className="text-sm font-semibold hover:no-underline py-3">
+                Specifications
+              </AccordionTrigger>
+              <AccordionContent>
+                <div className="divide-y pb-1">
                   {make && <SpecRow label="Make" value={make} />}
                   {model && <SpecRow label="Model" value={model} />}
                   {year && <SpecRow label="Year" value={year} icon={Calendar} />}
@@ -359,12 +354,15 @@ export default function CartDetail() {
                     <SpecRow label="Extended Top" value={cart.cartAttributes.hasExtendedTop ? "Yes" : "No"} />
                   )}
                 </div>
-              </Card>
-            </TabsContent>
+              </AccordionContent>
+            </AccordionItem>
 
-            <TabsContent value="battery" className="mt-4">
-              <Card className="p-4">
-                <div className="divide-y">
+            <AccordionItem value="battery" className="border rounded-lg px-4" data-testid="accordion-battery">
+              <AccordionTrigger className="text-sm font-semibold hover:no-underline py-3">
+                {isElectric ? "Battery" : "Engine"}
+              </AccordionTrigger>
+              <AccordionContent>
+                <div className="divide-y pb-1">
                   {isElectric && cart.battery ? (
                     <>
                       {cart.battery.type && <SpecRow label="Battery Type" value={cart.battery.type} icon={Battery} />}
@@ -387,12 +385,15 @@ export default function CartDetail() {
                     </p>
                   )}
                 </div>
-              </Card>
-            </TabsContent>
+              </AccordionContent>
+            </AccordionItem>
 
-            <TabsContent value="details" className="mt-4">
-              <Card className="p-4">
-                <div className="divide-y">
+            <AccordionItem value="details" className="border rounded-lg px-4" data-testid="accordion-details">
+              <AccordionTrigger className="text-sm font-semibold hover:no-underline py-3">
+                Details
+              </AccordionTrigger>
+              <AccordionContent>
+                <div className="divide-y pb-1">
                   <SpecRow label="Condition" value={isUsed ? "Used" : "New"} />
                   <SpecRow label="Power" value={isElectric ? "Electric" : "Gas"} icon={isElectric ? Zap : Fuel} />
                   {cart.vinNo && <SpecRow label="VIN" value={cart.vinNo} />}
@@ -401,9 +402,9 @@ export default function CartDetail() {
                   {cart.hour && <SpecRow label="Hours" value={String(cart.hour)} icon={Clock} />}
                   {cart.warrantyLength && <SpecRow label="Warranty" value={cart.warrantyLength} icon={Wrench} />}
                 </div>
-              </Card>
-            </TabsContent>
-          </Tabs>
+              </AccordionContent>
+            </AccordionItem>
+          </Accordion>
         </div>
       </div>
     </div>
