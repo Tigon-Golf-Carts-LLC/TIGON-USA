@@ -89,7 +89,7 @@ export function CartCard({ cart, slug }: CartCardProps) {
 
         <div className="flex items-end justify-between gap-2 pt-1">
           <div>
-            <p className="text-[10px] text-muted-foreground uppercase tracking-wide font-medium leading-none mb-0.5">MSRP</p>
+            <p className="text-[10px] text-muted-foreground uppercase tracking-wide font-medium leading-none mb-0.5">{isUsed ? "Price" : "MSRP"}</p>
             <p className="text-lg font-bold text-primary leading-none" data-testid={`text-price-${cart._id}`}>
               {price}
             </p>
