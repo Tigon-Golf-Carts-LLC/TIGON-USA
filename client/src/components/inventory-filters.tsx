@@ -1,13 +1,10 @@
 import { useState, useEffect, useCallback } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { Search, SlidersHorizontal, X, RotateCcw } from "lucide-react";
+import { RotateCcw } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Badge } from "@/components/ui/badge";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Separator } from "@/components/ui/separator";
 import { ScrollArea } from "@/components/ui/scroll-area";
-import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import type { Store, CartModel } from "@shared/schema";
 import { STATE_ABBREVIATIONS } from "@/lib/constants";
 import { apiRequest } from "@/lib/queryClient";
@@ -104,7 +101,7 @@ function CheckboxItem({
   );
 }
 
-function FilterContent({ filters, onFiltersChange, totalCarts }: InventoryFiltersProps) {
+export function FilterContent({ filters, onFiltersChange, totalCarts }: InventoryFiltersProps) {
   const { data: stores } = useQuery<Store[]>({ queryKey: ["/api/stores"] });
   const { data: brands } = useQuery<BrandItem[]>({ queryKey: ["/api/brands"] });
 
@@ -287,53 +284,15 @@ function FilterContent({ filters, onFiltersChange, totalCarts }: InventoryFilter
 }
 
 export function InventoryFilters({ filters, onFiltersChange, totalCarts }: InventoryFiltersProps) {
-  const activeCount =
-    (filters.isNew ? 1 : 0) +
-    (filters.isUsed ? 1 : 0) +
-    (filters.isElectric ? 1 : 0) +
-    (filters.isGas ? 1 : 0) +
-    (filters.isStreetLegal ? 1 : 0) +
-    (filters.isLifted ? 1 : 0) +
-    filters.makes.length +
-    filters.models.length +
-    filters.colors.length +
-    filters.storeIds.length +
-    filters.seats.length +
-    filters.driveTrain.length;
-
   return (
-    <>
-      <div className="hidden lg:block w-64 shrink-0">
-        <div className="sticky top-20">
-          <ScrollArea className="h-[calc(100vh-6rem)]">
-            <div className="pr-4">
-              <FilterContent filters={filters} onFiltersChange={onFiltersChange} totalCarts={totalCarts} />
-            </div>
-          </ScrollArea>
-        </div>
+    <div className="hidden lg:block w-64 shrink-0">
+      <div className="sticky top-20">
+        <ScrollArea className="h-[calc(100vh-6rem)]">
+          <div className="pr-4">
+            <FilterContent filters={filters} onFiltersChange={onFiltersChange} totalCarts={totalCarts} />
+          </div>
+        </ScrollArea>
       </div>
-
-      <div className="lg:hidden">
-        <Sheet>
-          <SheetTrigger asChild>
-            <Button variant="outline" size="sm" data-testid="button-open-filters">
-              <SlidersHorizontal className="h-4 w-4 mr-2" />
-              Filters
-              {activeCount > 0 && (
-                <Badge variant="default" className="ml-2">{activeCount}</Badge>
-              )}
-            </Button>
-          </SheetTrigger>
-          <SheetContent side="left" className="w-80 p-0">
-            <SheetHeader className="px-4 pt-4 pb-2">
-              <SheetTitle>Filter Inventory</SheetTitle>
-            </SheetHeader>
-            <ScrollArea className="h-[calc(100vh-4rem)] px-4 pb-4">
-              <FilterContent filters={filters} onFiltersChange={onFiltersChange} totalCarts={totalCarts} />
-            </ScrollArea>
-          </SheetContent>
-        </Sheet>
-      </div>
-    </>
+    </div>
   );
 }

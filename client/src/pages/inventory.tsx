@@ -1,12 +1,15 @@
 import { useState, useEffect, useCallback } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useLocation, useSearch } from "wouter";
-import { Search, ArrowUpDown, ChevronLeft, ChevronRight } from "lucide-react";
+import { Search, ArrowUpDown, ChevronLeft, ChevronRight, SlidersHorizontal } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
+import { ScrollArea } from "@/components/ui/scroll-area";
 import { CartCard, CartCardSkeleton } from "@/components/cart-card";
-import { InventoryFilters, defaultFilters, type FilterState } from "@/components/inventory-filters";
+import { InventoryFilters, FilterContent, defaultFilters, type FilterState } from "@/components/inventory-filters";
 import type { CartsResponse } from "@shared/schema";
 import { apiRequest } from "@/lib/queryClient";
 
@@ -121,6 +124,57 @@ export default function Inventory() {
           />
         </div>
         <div className="flex items-center gap-2">
+          <div className="lg:hidden">
+            <Sheet>
+              <SheetTrigger asChild>
+                <Button variant="outline" size="sm" data-testid="button-open-filters">
+                  <SlidersHorizontal className="h-4 w-4 mr-2" />
+                  Filters
+                  {(
+                    (filters.isNew ? 1 : 0) +
+                    (filters.isUsed ? 1 : 0) +
+                    (filters.isElectric ? 1 : 0) +
+                    (filters.isGas ? 1 : 0) +
+                    (filters.isStreetLegal ? 1 : 0) +
+                    (filters.isLifted ? 1 : 0) +
+                    filters.makes.length +
+                    filters.models.length +
+                    filters.colors.length +
+                    filters.storeIds.length +
+                    filters.seats.length +
+                    filters.driveTrain.length
+                  ) > 0 && (
+                    <Badge variant="default" className="ml-2">
+                      {(filters.isNew ? 1 : 0) +
+                        (filters.isUsed ? 1 : 0) +
+                        (filters.isElectric ? 1 : 0) +
+                        (filters.isGas ? 1 : 0) +
+                        (filters.isStreetLegal ? 1 : 0) +
+                        (filters.isLifted ? 1 : 0) +
+                        filters.makes.length +
+                        filters.models.length +
+                        filters.colors.length +
+                        filters.storeIds.length +
+                        filters.seats.length +
+                        filters.driveTrain.length}
+                    </Badge>
+                  )}
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="left" className="w-80 p-0">
+                <SheetHeader className="px-4 pt-4 pb-2">
+                  <SheetTitle>Filter Inventory</SheetTitle>
+                </SheetHeader>
+                <ScrollArea className="h-[calc(100vh-4rem)] px-4 pb-4">
+                  <FilterContent
+                    filters={filters}
+                    onFiltersChange={handleFiltersChange}
+                    totalCarts={data?.totalCarts || 0}
+                  />
+                </ScrollArea>
+              </SheetContent>
+            </Sheet>
+          </div>
           <Select
             value={filters.priceSortASC === null ? "default" : filters.priceSortASC ? "low" : "high"}
             onValueChange={handleSortChange}
