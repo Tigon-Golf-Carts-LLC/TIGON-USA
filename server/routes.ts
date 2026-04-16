@@ -79,14 +79,14 @@ async function fetchDMS(endpoint: string, body?: any): Promise<any> {
 
 function sortCartsImageFirst(carts: any[]): any[] {
   return [...carts].sort((a, b) => {
-    // isUsed: true = USED, isUsed: false (or null/undefined) = NEW
+    // Images take top priority, then New vs Used within each group
     const aIsNew = a.isUsed !== true;
     const bIsNew = b.isUsed !== true;
     const aHasImages = Array.isArray(a.imageUrls) && a.imageUrls.length > 0;
     const bHasImages = Array.isArray(b.imageUrls) && b.imageUrls.length > 0;
 
-    const aScore = (aIsNew ? 2 : 0) + (aHasImages ? 1 : 0);
-    const bScore = (bIsNew ? 2 : 0) + (bHasImages ? 1 : 0);
+    const aScore = (aHasImages ? 2 : 0) + (aIsNew ? 1 : 0);
+    const bScore = (bHasImages ? 2 : 0) + (bIsNew ? 1 : 0);
 
     return bScore - aScore;
   });
