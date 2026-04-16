@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { useParams, Link } from "wouter";
-import { Phone, ChevronLeft, Zap, Fuel, Shield, Users, MapPin, Calendar, Gauge, Clock, Battery, Wrench, CheckCircle2, Mail, Link2, Share2, MessageSquare } from "lucide-react";
+import { Phone, ChevronLeft, Zap, Fuel, Shield, Users, MapPin, Calendar, Gauge, Clock, Battery, Wrench, CheckCircle2, Mail, Link2, Share2, MessageSquare, Navigation } from "lucide-react";
 import { SiFacebook, SiInstagram, SiPinterest } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -12,6 +12,7 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 import { PdfSticker } from "@/components/pdf-sticker";
 import type { Cart, Store } from "@shared/schema";
 import { formatPrice, getAllCartImages, buildCartTitle, PHONE_NUMBER, PHONE_TEL, STATE_ABBREVIATIONS } from "@/lib/constants";
+import { DEALERSHIPS } from "@/data/dealerships";
 import { useState } from "react";
 
 function SpecRow({ label, value, icon: Icon }: { label: string; value: string; icon?: any }) {
@@ -110,6 +111,33 @@ export default function CartDetail() {
   const locationStr = store
     ? `${store.address.city}, ${STATE_ABBREVIATIONS[store.address.state || ""] || store.address.state || ""}`
     : "";
+
+  // Match the DMS store to a dealership record (for map embed, phone, directions)
+  const dealer = store
+    ? DEALERSHIPS.find(
+        (d) => d.city.toLowerCase().trim() === (store.address.city?.toLowerCase().trim() ?? "")
+      )
+    : undefined;
+  const dealerMapSrc = dealer
+    ? `https://maps.google.com/maps?q=${dealer.lat},${dealer.lng}&z=15&output=embed`
+    : store
+    ? `https://maps.google.com/maps?q=${encodeURIComponent(
+        [store.address.address1, store.address.city, store.address.state, store.address.postalCode]
+          .filter(Boolean)
+          .join(", ")
+      )}&z=15&output=embed`
+    : null;
+  const dealerDirectionsUrl = dealer
+    ? `https://www.google.com/maps/dir/?api=1&destination=${dealer.lat},${dealer.lng}`
+    : store
+    ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
+        [store.address.address1, store.address.city, store.address.state, store.address.postalCode]
+          .filter(Boolean)
+          .join(", ")
+      )}`
+    : null;
+  const dealerPhone = dealer?.phone ?? PHONE_NUMBER;
+  const dealerPhoneTel = dealer?.phoneTel ?? PHONE_TEL;
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-6">
@@ -410,6 +438,62 @@ export default function CartDetail() {
                 </div>
               </AccordionContent>
             </AccordionItem>
+
+            {dealerMapSrc && (
+              <AccordionItem value="location" className="border rounded-lg px-4" data-testid="accordion-location">
+                <AccordionTrigger className="text-sm font-semibold hover:no-underline py-3">
+                  <span className="flex items-center gap-2">
+                    <MapPin className="h-4 w-4 text-primary" />
+                    Dealership Location
+                    {(dealer?.city || store?.address.city) && (
+                      <span className="font-normal text-muted-foreground">
+                        — {dealer?.name ?? store?.name}
+                      </span>
+                    )}
+                  </span>
+                </AccordionTrigger>
+                <AccordionContent>
+                  <div className="pb-3 space-y-3">
+                    {dealer?.address && (
+                      <p className="text-sm text-muted-foreground">{dealer.address}</p>
+                    )}
+                    <div className="rounded-md overflow-hidden border">
+                      <iframe
+                        src={dealerMapSrc}
+                        width="100%"
+                        height="240"
+                        style={{ border: 0 }}
+                        allowFullScreen
+                        loading="lazy"
+                        referrerPolicy="no-referrer-when-downgrade"
+                        title="Dealership Location Map"
+                        data-testid="iframe-dealer-map"
+                      />
+                    </div>
+                    <div className="flex gap-2 pt-1">
+                      <a
+                        href={dealerDirectionsUrl ?? "#"}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex-1"
+                        data-testid="button-dealer-directions"
+                      >
+                        <Button variant="outline" className="w-full" size="sm">
+                          <Navigation className="h-4 w-4 mr-2" />
+                          Get Directions
+                        </Button>
+                      </a>
+                      <a href={dealerPhoneTel} className="flex-1" data-testid="button-dealer-call">
+                        <Button className="w-full" size="sm">
+                          <Phone className="h-4 w-4 mr-2" />
+                          Call Now — {dealerPhone}
+                        </Button>
+                      </a>
+                    </div>
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
+            )}
           </Accordion>
         </div>
       </div>
