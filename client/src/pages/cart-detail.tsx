@@ -439,62 +439,57 @@ export default function CartDetail() {
               </AccordionContent>
             </AccordionItem>
 
-            {dealerMapSrc && (
-              <AccordionItem value="location" className="border rounded-lg px-4" data-testid="accordion-location">
-                <AccordionTrigger className="text-sm font-semibold hover:no-underline py-3">
-                  <span className="flex items-center gap-2">
-                    <MapPin className="h-4 w-4 text-primary" />
-                    Dealership Location
-                    {(dealer?.city || store?.address.city) && (
-                      <span className="font-normal text-muted-foreground">
-                        — {dealer?.name ?? store?.name}
-                      </span>
-                    )}
-                  </span>
-                </AccordionTrigger>
-                <AccordionContent>
-                  <div className="pb-3 space-y-3">
-                    {dealer?.address && (
-                      <p className="text-sm text-muted-foreground">{dealer.address}</p>
-                    )}
-                    <div className="rounded-md overflow-hidden border">
-                      <iframe
-                        src={dealerMapSrc}
-                        width="100%"
-                        height="240"
-                        style={{ border: 0 }}
-                        allowFullScreen
-                        loading="lazy"
-                        referrerPolicy="no-referrer-when-downgrade"
-                        title="Dealership Location Map"
-                        data-testid="iframe-dealer-map"
-                      />
-                    </div>
-                    <div className="flex gap-2 pt-1">
-                      <a
-                        href={dealerDirectionsUrl ?? "#"}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex-1"
-                        data-testid="button-dealer-directions"
-                      >
-                        <Button variant="outline" className="w-full" size="sm">
-                          <Navigation className="h-4 w-4 mr-2" />
-                          Get Directions
-                        </Button>
-                      </a>
-                      <a href={dealerPhoneTel} className="flex-1" data-testid="button-dealer-call">
-                        <Button className="w-full" size="sm">
-                          <Phone className="h-4 w-4 mr-2" />
-                          Call Now — {dealerPhone}
-                        </Button>
-                      </a>
-                    </div>
-                  </div>
-                </AccordionContent>
-              </AccordionItem>
-            )}
           </Accordion>
+
+          {dealerMapSrc && (
+            <div className="border rounded-lg p-4 space-y-3" data-testid="section-dealer-location">
+              <div>
+                <h2 className="text-sm font-semibold flex items-center gap-2">
+                  <MapPin className="h-4 w-4 text-primary" />
+                  Dealership Location
+                </h2>
+                {(dealer?.name ?? store?.name) && (
+                  <p className="text-sm text-muted-foreground mt-0.5">{dealer?.name ?? store?.name}</p>
+                )}
+                {dealer?.address && (
+                  <p className="text-xs text-muted-foreground">{dealer.address}</p>
+                )}
+              </div>
+              <div className="rounded-md overflow-hidden border">
+                <iframe
+                  src={dealerMapSrc}
+                  width="100%"
+                  height="260"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Dealership Location Map"
+                  data-testid="iframe-dealer-map"
+                />
+              </div>
+              <div className="flex gap-2">
+                <a
+                  href={dealerDirectionsUrl ?? "#"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1"
+                  data-testid="button-dealer-directions"
+                >
+                  <Button variant="outline" className="w-full" size="sm">
+                    <Navigation className="h-4 w-4 mr-2" />
+                    Get Directions
+                  </Button>
+                </a>
+                <a href={dealerPhoneTel} className="flex-1" data-testid="button-dealer-call">
+                  <Button className="w-full" size="sm">
+                    <Phone className="h-4 w-4 mr-2" />
+                    Call Now — {dealerPhone}
+                  </Button>
+                </a>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </div>
