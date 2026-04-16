@@ -198,11 +198,25 @@ export default function CartDetail() {
             {year && <span className="text-sm text-muted-foreground">{year}</span>}
             <h1 className="text-2xl sm:text-3xl font-bold mt-1" data-testid="text-cart-title">{title}</h1>
             {locationStr && (
-              <div className="flex items-center gap-1.5 text-sm text-muted-foreground mt-2">
-                <MapPin className="h-4 w-4 text-primary" />
-                {locationStr}
-                {store && <span>- {store.name}</span>}
-              </div>
+              dealer?.googleMapsUrl ? (
+                <a
+                  href={dealer.googleMapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1.5 text-sm text-muted-foreground mt-2 hover:text-primary transition-colors w-fit"
+                  data-testid="link-dealer-location"
+                >
+                  <MapPin className="h-4 w-4 text-primary" />
+                  {locationStr}
+                  {store && <span>- {store.name}</span>}
+                </a>
+              ) : (
+                <div className="flex items-center gap-1.5 text-sm text-muted-foreground mt-2">
+                  <MapPin className="h-4 w-4 text-primary" />
+                  {locationStr}
+                  {store && <span>- {store.name}</span>}
+                </div>
+              )
             )}
           </div>
 
