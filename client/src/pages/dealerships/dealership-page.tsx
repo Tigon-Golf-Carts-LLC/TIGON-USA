@@ -48,7 +48,7 @@ export default function DealershipPage() {
   const fallbackEnabled = !!dealer && (!!stores && !storeId || (!!locationCarts && locationCarts.carts.length === 0));
 
   const { data: allCarts, isLoading: allLoading } = useQuery<CartsResponse>({
-    queryKey: ["/api/carts?pageNumber=0&pageSize=8&isNew=true"],
+    queryKey: ["/api/carts?pageNumber=0&pageSize=8"],
     enabled: fallbackEnabled,
   });
 

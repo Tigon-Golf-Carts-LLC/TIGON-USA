@@ -54,6 +54,7 @@ export const CartSchema = z.object({
   cartType: CartTypeSchema.optional().nullable(),
   retailPrice: z.number().optional().nullable(),
   isElectric: z.boolean().optional().nullable(),
+  // CONDITION SOURCE OF TRUTH: isUsed === true → USED | isUsed === false/null/undefined → NEW
   isUsed: z.boolean().optional().nullable(),
   cartAttributes: CartAttributesSchema.optional().nullable(),
   battery: BatterySchema.optional().nullable(),

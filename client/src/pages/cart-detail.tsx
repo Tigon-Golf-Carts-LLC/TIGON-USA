@@ -92,7 +92,12 @@ export default function CartDetail() {
   const title = buildCartTitle(make, model, color);
   const numericPrice = cart.retailPrice || 0;
   const price = formatPrice(numericPrice);
-  // DMS API field: isUsed === true → USED | isUsed === false → NEW
+  // ── CONDITION LOGIC ──────────────────────────────────────────────────────────
+  // Sole source of truth: DMS API field `isUsed`
+  //   isUsed === true              → USED  (badge: "Used", label: "Price")
+  //   isUsed === false             → NEW   (badge: "New",  label: "MSRP")
+  //   isUsed === null / undefined  → NEW   (treated as new)
+  // ─────────────────────────────────────────────────────────────────────────────
   const isUsed = cart.isUsed === true;
   const isElectric = cart.isElectric === true;
   const isStreetLegal = cart.title?.isStreetLegal === true;

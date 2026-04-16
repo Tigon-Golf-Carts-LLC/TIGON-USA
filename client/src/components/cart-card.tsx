@@ -23,7 +23,12 @@ export function CartCard({ cart, slug }: CartCardProps) {
   const monthly = cart.retailPrice
     ? "$" + Math.ceil(cart.retailPrice / 36).toLocaleString("en-US")
     : null;
-  // DMS API field: isUsed === true → USED | isUsed === false → NEW
+  // ── CONDITION LOGIC ──────────────────────────────────────────────────────────
+  // Sole source of truth: DMS API field `isUsed`
+  //   isUsed === true              → USED  (badge: "Used", label: "Price")
+  //   isUsed === false             → NEW   (badge: "New",  label: "MSRP")
+  //   isUsed === null / undefined  → NEW   (treated as new)
+  // ─────────────────────────────────────────────────────────────────────────────
   const isUsed = cart.isUsed === true;
   const isElectric = cart.isElectric === true;
   const isStreetLegal = cart.title?.isStreetLegal === true;

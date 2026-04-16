@@ -16,22 +16,39 @@ A vehicle dealership website for TIGON USA that pulls inventory from the Tigon D
 - Dark/light theme toggle
 - Responsive design
 - Static brand pages for DENAGO (6 models), EVOLUTION (31 models), SWIFT EV (4 models), TEKO EV (5 models), and TARA EV (5 models) — never fetched from DMS
-- Daily inventory refresh at 11 PM EST (scheduled), change detection via _id/vinNo/serialNo
+- Daily inventory refresh at 11 PM EST (scheduled), startup refresh on boot, background image fetch for carts missing photos
+- 14 dealership location pages with store-specific inventory, map, phone, social links
+- 50 state landing pages with SEO, maps, H1-H6 headings, live inventory
 
-## Condition Logic (DMS API Field: `isUsed`)
-The **sole source of truth** for a cart's condition is the `isUsed` boolean from the DMS API payload:
+## Condition Logic (DMS API Field: `isUsed`) — AUTHORITATIVE RULE
+The **sole source of truth** for a cart's condition is the `isUsed` boolean from the DMS API payload.
+**No other field is used to determine new vs used.**
 
 | DMS Value | Condition | Badge | Price Label |
 |-----------|-----------|-------|-------------|
-| `isUsed: true` | **USED** | "Used" (secondary badge) | "Price" |
+| `isUsed: true` | **USED** | "Used" (secondary/grey badge) | "Price" |
 | `isUsed: false` | **NEW** | "New" (primary/green badge) | "MSRP" |
 | `isUsed: null` / `undefined` | treated as **NEW** | "New" | "MSRP" |
 
+### Implementation — same logic in every file, no exceptions:
+```ts
+// correct pattern used everywhere:
+const isUsed = cart.isUsed === true;
+// isUsed → badge "Used" / label "Price"
+// !isUsed → badge "New" / label "MSRP"
+```
+
 Applied consistently in:
-- `client/src/components/cart-card.tsx` — badge + MSRP/Price label
+- `client/src/components/cart-card.tsx` — badge + MSRP/Price label on every inventory card
 - `client/src/pages/cart-detail.tsx` — badge + Condition row in Details accordion
-- `server/routes.ts` — sort order (new carts sorted first)
-- Inventory filters use `isNew=true` / `isUsed=true` as DMS API query params (not cart attributes)
+- `server/routes.ts` — sort order (`isUsed !== true` = new, sorted higher)
+- `shared/schema.ts` — `isUsed: z.boolean().optional().nullable()` with inline comment
+
+### Inventory filter params (separate from condition):
+- `isNew=true` / `isUsed=true` are **DMS API query params** for filtering which carts to fetch
+- They do NOT affect the badge/condition display — the badge always reads `cart.isUsed`
+- Home page uses `?isNew=true` to show new inventory section only
+- State pages, dealership pages, and full inventory use no condition filter (show all)
 
 ## External API (Tigon DMS)
 Base URL: `https://api.tigondms.com/wp-website`
@@ -44,8 +61,11 @@ Base URL: `https://api.tigondms.com/wp-website`
 ## Project Structure
 - `client/src/pages/` - Home, Inventory, CartDetail, Financing, NotFound
 - `client/src/pages/brands/` - denago.tsx, evolution.tsx, swift-ev.tsx, teko-ev.tsx, tara-ev.tsx (brand landings); matching `-model.tsx` files (detail pages)
+- `client/src/pages/states/state-landing.tsx` - shared template for all 50 state pages
+- `client/src/pages/dealerships/dealership-page.tsx` - shared template for all 14 dealership pages
+- `client/src/pages/locations.tsx` - `/location` grid of all 50 state cards
 - `client/src/components/` - Header, Footer, CartCard, InventoryFilters, ThemeProvider, StaticVehiclePage, PdfSticker
-- `client/src/data/` - denago-models.ts (6), evolution-models.ts (31), swift-ev-models.ts (4), teko-ev-models.ts (5), tara-ev-models.ts (5) — static data
+- `client/src/data/` - denago-models.ts, evolution-models.ts, swift-ev-models.ts, teko-ev-models.ts, tara-ev-models.ts, states.ts, dealerships.ts
 - `client/src/lib/constants.ts` - shared constants, helpers (PHONE_NUMBER, PHONE_TEL, APPLY_URL, etc.)
 - `server/routes.ts` - API proxy routes with caching, scheduled refresh at 11 PM EST
 - `shared/schema.ts` - TypeScript types/Zod schemas for DMS data
@@ -61,34 +81,69 @@ Base URL: `https://api.tigondms.com/wp-website`
 - Unique meta title, meta description, and OG tags (set via useEffect)
 - Unique intro copy, city list, highlights, and regulations per state
 - Google Maps embed centered on that state's featured community
-- Live inventory grid (6 newest carts from DMS API)
+- Live inventory grid (8 carts, new + used, sorted images-first)
 - All CTAs: Call Now (red) + Apply for Financing + Browse Inventory
+
+## Dealership Location Pages
+14 individual dealership pages in `client/src/pages/dealerships/dealership-page.tsx` with data in `client/src/data/dealerships.ts`. Each page:
+- Matches by city to DMS store → fetches that store's inventory via `storeIds` filter
+- Falls back to full inventory if no location match
+- Shows address, phone, Google Maps embed, social links (Facebook, YouTube, Pinterest, Google Review)
+- CTA: Call Now (location-specific number), Apply for Financing, Get Directions
+
+| Slug | Location |
+|------|----------|
+| `/hatfield` | Hatfield, PA — 215-595-8736 |
+| `/ocean-view` | Ocean View, NJ — 609-840-0404 |
+| `/long-pond` | Long Pond, PA — 570-580-0567 |
+| `/pocono` | Pocono Pines, PA — 570-643-0152 |
+| `/dover` | Dover, DE — 302-546-0010 |
+| `/scranton-wilkes-barre` | Scranton, PA — 570-344-4443 |
+| `/raleigh` | Raleigh, NC — 984-489-0296 |
+| `/south-bend` | South Bend, IN — 574-703-0456 |
+| `/gloucester-point` | Gloucester Point, VA — 804-792-0234 |
+| `/bayville` | Bayville, NJ — 732-908-7166 |
+| `/waretown` | Waretown, NJ — 732-998-8146 |
+| `/orangeburg` | Orangeburg, SC — 803-596-0246 |
+| `/swanton` | Swanton, OH — 419-402-8400 |
+| `/lecanto` | Lecanto, FL — 352-453-0345 |
+| `/rio-grande` | Rio Grande, NJ — 609-551-0234 |
 
 ## Routes
 - `/` - Home
 - `/inventory` - Live DMS inventory with filters
 - `/golfcart/:slug` - Individual cart detail (DMS)
 - `/financing` - Financing page
-- `/denago` - DENAGO brand landing (6 models: City, Nomad, Nomad XL, Rover XL, Rover XL6, Rover XXL)
+- `/location` - All 50 state location cards grid
+- `/denago` - DENAGO brand landing
 - `/denago/:model` - DENAGO model detail page
-- `/evolution` - EVOLUTION brand landing (31 models grouped by series)
+- `/evolution` - EVOLUTION brand landing
 - `/evolution/:model` - EVOLUTION model detail page
-- `/swift-ev` - SWIFT EV brand landing (4 models: Mach 4, Mach 4E, Mach 6, Mach 6E)
+- `/swift-ev` - SWIFT EV brand landing
 - `/swift-ev/:model` - SWIFT EV model detail page
-- `/teko-ev` - TEKO EV brand landing (5 models: Turbolite, Turbo, Trophy, Trophy Plus, Triumph)
+- `/teko-ev` - TEKO EV brand landing
 - `/teko-ev/:model` - TEKO EV model detail page
-- `/tara-ev` - TARA EV brand landing (5 models)
+- `/tara-ev` - TARA EV brand landing
 - `/tara-ev/:model` - TARA EV model detail page
-- `/:state` - State landing page (50 US states, e.g. `/florida`, `/south-carolina`, `/new-york`)
+- `/hatfield`, `/ocean-view`, `/long-pond`, `/pocono`, `/dover`, `/scranton-wilkes-barre`, `/raleigh`, `/south-bend`, `/gloucester-point`, `/bayville`, `/waretown`, `/orangeburg`, `/swanton`, `/lecanto`, `/rio-grande` - Dealership pages
+- `/:state` - State landing page (50 US states)
 
-## S3 Image URLs
+## Inventory Sort Order
+Carts are sorted by: **1) Has photo** (primary) → **2) New before Used** (secondary)
+Score: `(hasImages ? 2 : 0) + (isUsed !== true ? 1 : 0)` — higher = earlier in list.
+Price sort (`priceSortASC`) bypasses this when active.
+
+## Image Handling
 - Cart images: `https://s3.amazonaws.com/prod.docs.s3/carts/{filename}`
 - Window stickers (Monroney PDFs): `https://s3.amazonaws.com/prod.docs.s3/cart-window-stickers/{cart._id}.pdf`
+- On server startup: full inventory refresh seeds `inventoryStore` with all 500 carts
+- Background fetch: carts missing images trigger individual DMS lookups after list responses
+- Fallback image: TIGON "Images Coming Soon" placeholder on `onError`
 
 ## Cart Detail Page Features
 - Image gallery with thumbnails
-- New/Used badge, Street Legal badge, power/passenger/drivetrain/lift badges
-- Price block with monthly payment (0% APR / 48 months)
+- New/Used badge (from `isUsed`), Street Legal badge, power/passenger/drivetrain/lift badges
+- Price block with monthly payment (0% APR / 36 months)
 - Call Now + Apply Now CTAs
 - Share popover (Facebook, Instagram copy-link, Pinterest, Email, SMS)
 - Collapsible accordions: Specifications, Battery/Engine, Details
@@ -97,3 +152,7 @@ Base URL: `https://api.tigondms.com/wp-website`
 
 ## Theme
 Green primary (#22c55e range), dark mode default, Plus Jakarta Sans font
+
+## Brand Colors
+- TEKO EV: #c2410c
+- TARA EV: #6d28d9
