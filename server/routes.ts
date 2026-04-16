@@ -214,6 +214,11 @@ export async function registerRoutes(
   app: Express
 ): Promise<Server> {
 
+  // Seed inventoryStore immediately on startup so image merges work from first request
+  refreshInventory().catch((err) =>
+    console.error("[inventory] Startup refresh failed:", err.message)
+  );
+
   // Kick off the nightly refresh scheduler
   scheduleNextRefresh();
 
@@ -273,7 +278,46 @@ export async function registerRoutes(
         const hasPriceSort = filterBody.priceSortASC !== undefined;
         allSorted = hasPriceSort ? enriched : sortCartsImageFirst(enriched);
         setCache(bulkKey, allSorted);
-      }
+
+        // Background: fetch individual cart details for carts missing images
+        // so inventoryStore is populated for future requests
+        const missingImageIds = enriched
+          .filter((c) => !c.imageUrls || c.imageUrls.length === 0)
+          .map((c) => c._id as string)
+          .filter(Boolean)
+          .slice(0, 20); // cap at 20 per bulk request to avoid flooding
+
+        if (missingImageIds.length > 0) {
+          setImmediate(async () => {
+            for (const cartId of missingImageIds) {
+              try {
+                const detail = await fetchDMS("/get-cart-by-id", { cartId });
+                const imgs: string[] = detail?.imageUrls || [];
+                if (imgs.length > 0) {
+                  const entry = inventoryStore.get(cartId);
+                  if (entry) {
+                    entry.imageUrls = imgs;
+                  } else {
+                    inventoryStore.set(cartId, {
+                      _id: cartId,
+                      vinNo: detail?.vinNo,
+                      serialNo: detail?.serialNo,
+                      imageUrls: imgs,
+                      data: detail,
+                      lastSeen: Date.now(),
+                      lastChanged: Date.now(),
+                    });
+                  }
+                  // Bust caches so next request sees fresh images
+                  clearAllInventoryCaches();
+                }
+              } catch {
+                // silently ignore individual failures
+              }
+            }
+          });
+        }
+      } // end if (!allSorted)
 
       const start = pageNumber * pageSize;
       const sliced = allSorted.slice(start, start + pageSize);
