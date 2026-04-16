@@ -8,7 +8,16 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { CartCard, CartCardSkeleton } from "@/components/cart-card";
 import type { CartsResponse, Store } from "@shared/schema";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
+import { DEALERSHIPS } from "@/data/dealerships";
 import heroBg from "@assets/TIGON_USA_1770662360553.png";
+
+function getDealerSlug(store: Store): string | undefined {
+  const city = store.address.city?.toLowerCase().trim() ?? "";
+  const found = DEALERSHIPS.find(
+    (d) => d.city.toLowerCase() === city
+  );
+  return found?.slug;
+}
 
 interface SlugMap {
   slugToId: Record<string, string>;
@@ -145,25 +154,44 @@ export default function Home() {
               <p className="text-sm text-muted-foreground mt-1">Visit us at one of our dealerships</p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
-              {stores.map((store) => (
-                <Card key={store.storeId} className="p-4 hover-elevate" data-testid={`card-store-${store.storeId}`}>
-                  <div className="flex items-start gap-3">
-                    <div className="shrink-0 w-9 h-9 rounded-md bg-primary/10 flex items-center justify-center">
-                      <MapPin className="h-4 w-4 text-primary" />
+              {stores.map((store) => {
+                const slug = getDealerSlug(store);
+                const inner = (
+                  <Card
+                    key={store.storeId}
+                    className={`p-4 hover-elevate h-full${slug ? " cursor-pointer" : ""}`}
+                    data-testid={`card-store-${store.storeId}`}
+                  >
+                    <div className="flex items-start gap-3">
+                      <div className="shrink-0 w-9 h-9 rounded-md bg-primary/10 flex items-center justify-center">
+                        <MapPin className="h-4 w-4 text-primary" />
+                      </div>
+                      <div className="min-w-0">
+                        <h3 className="font-semibold text-sm">{store.name}</h3>
+                        <p className="text-xs text-muted-foreground mt-0.5">
+                          {store.address.address1}
+                          {store.address.address2 ? `, ${store.address.address2}` : ""}
+                        </p>
+                        <p className="text-xs text-muted-foreground">
+                          {store.address.city}, {store.address.state} {store.address.postalCode}
+                        </p>
+                        {slug && (
+                          <span className="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+                            View Location <ChevronRight className="h-3 w-3" />
+                          </span>
+                        )}
+                      </div>
                     </div>
-                    <div className="min-w-0">
-                      <h3 className="font-semibold text-sm">{store.name}</h3>
-                      <p className="text-xs text-muted-foreground mt-0.5">
-                        {store.address.address1}
-                        {store.address.address2 ? `, ${store.address.address2}` : ""}
-                      </p>
-                      <p className="text-xs text-muted-foreground">
-                        {store.address.city}, {store.address.state} {store.address.postalCode}
-                      </p>
-                    </div>
-                  </div>
-                </Card>
-              ))}
+                  </Card>
+                );
+                return slug ? (
+                  <Link key={store.storeId} href={`/${slug}`} className="block">
+                    {inner}
+                  </Link>
+                ) : (
+                  <div key={store.storeId}>{inner}</div>
+                );
+              })}
             </div>
           </div>
         </section>
