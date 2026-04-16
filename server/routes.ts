@@ -80,10 +80,15 @@ async function fetchDMS(endpoint: string, body?: any): Promise<any> {
 
 function sortCartsImageFirst(carts: any[]): any[] {
   return [...carts].sort((a, b) => {
-    // CONDITION: isUsed === true → USED | isUsed !== true → NEW (false/null/undefined all = NEW)
+    // CONDITION: isUsed === true OR year < current year → USED
     // Sort priority: images first (primary), then new before used (secondary)
-    const aIsNew = a.isUsed !== true;
-    const bIsNew = b.isUsed !== true;
+    const CY = new Date().getFullYear();
+    const aYear = a.cartType?.year ? Number(a.cartType.year) : null;
+    const bYear = b.cartType?.year ? Number(b.cartType.year) : null;
+    const aIsUsed = a.isUsed === true || (aYear !== null && aYear < CY);
+    const bIsUsed = b.isUsed === true || (bYear !== null && bYear < CY);
+    const aIsNew = !aIsUsed;
+    const bIsNew = !bIsUsed;
     const aHasImages = Array.isArray(a.imageUrls) && a.imageUrls.length > 0;
     const bHasImages = Array.isArray(b.imageUrls) && b.imageUrls.length > 0;
 

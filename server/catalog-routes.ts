@@ -139,8 +139,13 @@ export function registerCatalogRoutes(app: Express, inventoryStore: Map<string, 
       } else {
         // latest: images first, new first
         carts.sort((a, b) => {
-          const aScore = (Array.isArray(a.imageUrls) && a.imageUrls.length > 0 ? 2 : 0) + (a.isUsed !== true ? 1 : 0);
-          const bScore = (Array.isArray(b.imageUrls) && b.imageUrls.length > 0 ? 2 : 0) + (b.isUsed !== true ? 1 : 0);
+          const CY = new Date().getFullYear();
+          const aYr = a.cartType?.year ? Number(a.cartType.year) : null;
+          const bYr = b.cartType?.year ? Number(b.cartType.year) : null;
+          const aIsNew = !(a.isUsed === true || (aYr !== null && aYr < CY));
+          const bIsNew = !(b.isUsed === true || (bYr !== null && bYr < CY));
+          const aScore = (Array.isArray(a.imageUrls) && a.imageUrls.length > 0 ? 2 : 0) + (aIsNew ? 1 : 0);
+          const bScore = (Array.isArray(b.imageUrls) && b.imageUrls.length > 0 ? 2 : 0) + (bIsNew ? 1 : 0);
           return bScore - aScore;
         });
       }

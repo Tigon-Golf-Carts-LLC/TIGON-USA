@@ -96,12 +96,13 @@ export default function CartDetail() {
   const numericPrice = cart.retailPrice || 0;
   const price = formatPrice(numericPrice);
   // ── CONDITION LOGIC ──────────────────────────────────────────────────────────
-  // Sole source of truth: DMS API field `isUsed`
-  //   isUsed === true              → USED  (badge: "Used", label: "Price")
-  //   isUsed === false             → NEW   (badge: "New",  label: "MSRP")
-  //   isUsed === null / undefined  → NEW   (treated as new)
+  // Primary: DMS API field `isUsed === true` → USED
+  // Fallback: if cart year < current year (2026), treat as USED
+  //   because DMS often sends isUsed: false/null for older inventory
   // ─────────────────────────────────────────────────────────────────────────────
-  const isUsed = cart.isUsed === true;
+  const CURRENT_YEAR = new Date().getFullYear();
+  const cartYearNum = cart.cartType?.year ? Number(cart.cartType.year) : null;
+  const isUsed = cart.isUsed === true || (cartYearNum !== null && cartYearNum < CURRENT_YEAR);
   const isElectric = cart.isElectric === true;
   const isStreetLegal = cart.title?.isStreetLegal === true;
   const year = cart.cartType?.year || "";

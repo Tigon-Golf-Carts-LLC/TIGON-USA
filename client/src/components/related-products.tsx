@@ -50,7 +50,9 @@ export function RelatedProducts({ productId, limit = 4 }: RelatedProductsProps) 
           const model = cart.cartType?.model ?? "";
           const color = cart.cartAttributes?.cartColor ?? "";
           const title = buildCartTitle(make, model, color);
-          const isUsed = cart.isUsed === true;
+          const CURRENT_YEAR = new Date().getFullYear();
+          const rYear = cart.cartType?.year ? Number(cart.cartType.year) : null;
+          const isUsed = cart.isUsed === true || (rYear !== null && rYear < CURRENT_YEAR);
           const images = getAllCartImages(cart.imageUrls);
           const price = formatPrice(cart.retailPrice);
 

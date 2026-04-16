@@ -20,28 +20,31 @@ A vehicle dealership website for TIGON USA that pulls inventory from the Tigon D
 - 14 dealership location pages with store-specific inventory, map, phone, social links
 - 50 state landing pages with SEO, maps, H1-H6 headings, live inventory
 
-## Condition Logic (DMS API Field: `isUsed`) — AUTHORITATIVE RULE
-The **sole source of truth** for a cart's condition is the `isUsed` boolean from the DMS API payload.
-**No other field is used to determine new vs used.**
+## Condition Logic — AUTHORITATIVE RULE
+Condition is determined by TWO signals (either one → USED):
+1. **DMS field** `isUsed === true` → USED
+2. **Year fallback**: if `cartType.year < currentYear` (i.e., < 2026) → USED (DMS frequently sends `isUsed: false/null` for older stock)
 
-| DMS Value | Condition | Badge | Price Label |
-|-----------|-----------|-------|-------------|
-| `isUsed: true` | **USED** | "Used" (secondary/grey badge) | "Price" |
-| `isUsed: false` | **NEW** | "New" (primary/green badge) | "MSRP" |
-| `isUsed: null` / `undefined` | treated as **NEW** | "New" | "MSRP" |
+| Scenario | Condition | Badge | Price Label |
+|----------|-----------|-------|-------------|
+| `isUsed: true` (any year) | **USED** | "Used" (secondary/grey badge) | "Price" |
+| `isUsed: false/null` + year < 2026 | **USED** | "Used" | "Price" |
+| `isUsed: false/null` + year = 2026 | **NEW** | "New" (primary/green badge) | "MSRP" |
+| `isUsed: false/null` + no year | **NEW** | "New" | "MSRP" |
 
-### Implementation — same logic in every file, no exceptions:
+### Implementation — same pattern in every file, no exceptions:
 ```ts
-// correct pattern used everywhere:
-const isUsed = cart.isUsed === true;
-// isUsed → badge "Used" / label "Price"
-// !isUsed → badge "New" / label "MSRP"
+const CURRENT_YEAR = new Date().getFullYear();
+const cartYear = cart.cartType?.year ? Number(cart.cartType.year) : null;
+const isUsed = cart.isUsed === true || (cartYear !== null && cartYear < CURRENT_YEAR);
 ```
 
 Applied consistently in:
 - `client/src/components/cart-card.tsx` — badge + MSRP/Price label on every inventory card
 - `client/src/pages/cart-detail.tsx` — badge + Condition row in Details accordion
-- `server/routes.ts` — sort order (`isUsed !== true` = new, sorted higher)
+- `client/src/components/related-products.tsx` — badge on related products grid
+- `server/routes.ts` — sort order (new sorted higher than used)
+- `server/catalog-routes.ts` — archive page sort order
 - `shared/schema.ts` — `isUsed: z.boolean().optional().nullable()` with inline comment
 
 ### Inventory filter params (separate from condition):
