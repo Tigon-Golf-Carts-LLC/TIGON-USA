@@ -23,6 +23,7 @@ import TaraEvPage from "@/pages/brands/tara-ev";
 import TaraEvModelPage from "@/pages/brands/tara-ev-model";
 import StateLandingPage from "@/pages/states/state-landing";
 import Locations from "@/pages/locations";
+import DealershipPage from "@/pages/dealerships/dealership-page";
 import NotFound from "@/pages/not-found";
 
 function ScrollToTop() {
@@ -53,6 +54,21 @@ function Router() {
       <Route path="/tara-ev" component={TaraEvPage} />
       <Route path="/tara-ev/:model" component={TaraEvModelPage} />
       <Route path="/location" component={Locations} />
+      <Route path="/hatfield" component={DealershipPage} />
+      <Route path="/ocean-view" component={DealershipPage} />
+      <Route path="/long-pond" component={DealershipPage} />
+      <Route path="/pocono" component={DealershipPage} />
+      <Route path="/dover" component={DealershipPage} />
+      <Route path="/scranton-wilkes-barre" component={DealershipPage} />
+      <Route path="/raleigh" component={DealershipPage} />
+      <Route path="/south-bend" component={DealershipPage} />
+      <Route path="/gloucester-point" component={DealershipPage} />
+      <Route path="/bayville" component={DealershipPage} />
+      <Route path="/waretown" component={DealershipPage} />
+      <Route path="/orangeburg" component={DealershipPage} />
+      <Route path="/swanton" component={DealershipPage} />
+      <Route path="/lecanto" component={DealershipPage} />
+      <Route path="/rio-grande" component={DealershipPage} />
       <Route path="/:state" component={StateLandingPage} />
       <Route component={NotFound} />
     </Switch>
