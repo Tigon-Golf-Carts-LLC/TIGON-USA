@@ -1,5 +1,6 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
+import { registerCatalogRoutes } from "./catalog-routes";
 
 const DMS_BASE_URL = "https://api.tigondms.com/wp-website";
 const S3_BASE = "https://s3.amazonaws.com/prod.docs.s3/carts/";
@@ -49,7 +50,7 @@ function setCache(key: string, data: any) {
 }
 
 function clearAllInventoryCaches() {
-  for (const key of cache.keys()) {
+  Array.from(cache.keys()).forEach((key) => {
     if (
       key.startsWith("cartsBulk:") ||
       key.startsWith("cart:") ||
@@ -59,7 +60,7 @@ function clearAllInventoryCaches() {
     ) {
       cache.delete(key);
     }
-  }
+  });
 }
 
 async function fetchDMS(endpoint: string, body?: any): Promise<any> {
@@ -174,7 +175,7 @@ async function refreshInventory(): Promise<{ added: number; updated: number; rem
 
   // Detect removed carts
   let removed = 0;
-  for (const [id] of inventoryStore) {
+  for (const [id] of Array.from(inventoryStore)) {
     if (!seenIds.has(id)) {
       inventoryStore.delete(id);
       cache.delete(`cart:${id}`);
@@ -627,6 +628,8 @@ export async function registerRoutes(
       res.status(500).json({ error: "Failed to fetch featured carts" });
     }
   });
+
+  registerCatalogRoutes(app, inventoryStore);
 
   return httpServer;
 }

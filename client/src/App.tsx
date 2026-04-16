@@ -24,6 +24,8 @@ import TaraEvModelPage from "@/pages/brands/tara-ev-model";
 import StateLandingPage from "@/pages/states/state-landing";
 import Locations from "@/pages/locations";
 import DealershipPage from "@/pages/dealerships/dealership-page";
+import TaxonomyArchive from "@/pages/catalog/taxonomy-archive";
+import CatalogAdmin from "@/pages/admin/catalog-admin";
 import NotFound from "@/pages/not-found";
 
 function ScrollToTop() {
@@ -54,6 +56,16 @@ function Router() {
       <Route path="/tara-ev" component={TaraEvPage} />
       <Route path="/tara-ev/:model" component={TaraEvModelPage} />
       <Route path="/location" component={Locations} />
+      <Route path="/admin/catalog" component={CatalogAdmin} />
+      <Route path="/catalog/:taxonomySlug/:termSlug">
+        {() => <TaxonomyArchive mode="full" />}
+      </Route>
+      <Route path="/category/:termSlug">
+        {() => <TaxonomyArchive mode="category" />}
+      </Route>
+      <Route path="/tag/:termSlug">
+        {() => <TaxonomyArchive mode="tag" />}
+      </Route>
       <Route path="/hatfield" component={DealershipPage} />
       <Route path="/ocean-view" component={DealershipPage} />
       <Route path="/long-pond" component={DealershipPage} />

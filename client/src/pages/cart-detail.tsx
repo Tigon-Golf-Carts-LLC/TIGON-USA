@@ -10,6 +10,8 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { PdfSticker } from "@/components/pdf-sticker";
+import { TaxonomyBadges } from "@/components/taxonomy-badges";
+import { RelatedProducts } from "@/components/related-products";
 import type { Cart, Store } from "@shared/schema";
 import { formatPrice, getAllCartImages, buildCartTitle, PHONE_NUMBER, PHONE_TEL, STATE_ABBREVIATIONS } from "@/lib/constants";
 import { DEALERSHIPS } from "@/data/dealerships";
@@ -238,6 +240,8 @@ export default function CartDetail() {
               <Badge variant="outline">Lifted</Badge>
             )}
           </div>
+
+          <TaxonomyBadges productId={cart._id} />
 
           <div className="bg-primary/5 dark:bg-primary/10 rounded-md p-5 space-y-3">
             <p className="text-3xl font-bold text-primary" data-testid="text-cart-price">{price}</p>
@@ -505,6 +509,11 @@ export default function CartDetail() {
             </div>
           )}
         </div>
+      </div>
+
+      {/* Related Products */}
+      <div className="mt-12 pt-8 border-t">
+        <RelatedProducts productId={cart._id} limit={4} />
       </div>
     </div>
   );

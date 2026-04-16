@@ -5,8 +5,8 @@ A vehicle dealership website for TIGON USA that pulls inventory from the Tigon D
 
 ## Architecture
 - **Frontend**: React + TypeScript + Vite with Tailwind CSS + shadcn/ui
-- **Backend**: Express.js proxy to Tigon DMS API with in-memory caching
-- **No database needed** - all data comes from external DMS API
+- **Backend**: Express.js proxy to Tigon DMS API with in-memory caching + PostgreSQL for taxonomy catalog
+- **PostgreSQL** — used only for taxonomy/catalog data (taxonomies, terms, assignments, redirects); all inventory data stays in-memory from DMS API
 
 ## Key Features
 - Home page with hero, featured inventory, brands, and store locations
@@ -149,6 +149,37 @@ Price sort (`priceSortASC`) bypasses this when active.
 - Collapsible accordions: Specifications, Battery/Engine, Details
 - Details accordion order: Condition → Odometer → Power → Serial Number → VIN → Hours → Warranty
 - Monroney window sticker (PDF rendered as canvas via pdfjs-dist v4, Download button below sticker)
+
+## Taxonomy Catalog System
+WooCommerce-like taxonomy/term system stored in PostgreSQL, linking DMS cart IDs to custom categories, tags, and labels.
+
+### Database Tables
+- `taxonomies` — taxonomy types (category, tag, custom) with slug, name, description
+- `terms` — terms within a taxonomy with parent/child hierarchy, slug, SEO fields, sort_order
+- `product_terms` — many-to-many assignments linking DMS cart `_id` (string) to term IDs
+- `term_redirects` — slug change history for 301-style redirects
+
+### Files
+- `shared/catalog-schema.ts` — Zod types for all catalog entities + API responses
+- `server/catalog-storage.ts` — DB CRUD for taxonomies, terms, product_terms; slug collision detection; redirect tracking
+- `server/catalog-routes.ts` — Public API (`/api/catalog/*`) + Admin API (`/api/admin/catalog/*`); archive handler with pagination/sort; related products scoring (term overlap + make/model/power type matching)
+- `client/src/components/taxonomy-badges.tsx` — Clickable term pills shown on cart detail pages
+- `client/src/components/related-products.tsx` — Scored related products grid on cart detail pages
+- `client/src/pages/catalog/taxonomy-archive.tsx` — Paginated archive page with breadcrumbs, child terms, SEO meta
+- `client/src/pages/admin/catalog-admin.tsx` — Admin CRUD panel for taxonomies, terms, and product-term assignments
+
+### Routes
+- `/catalog/:taxonomySlug/:termSlug` — full taxonomy archive
+- `/category/:termSlug` — shorthand for "category" taxonomy archive
+- `/tag/:termSlug` — shorthand for "tag" taxonomy archive
+- `/admin/catalog` — admin management panel (no auth gate — add middleware if needed)
+
+### Related Products Scoring (server-side)
+Candidates are carts sharing at least one term with the current cart. Score breakdown:
+- Same make: +5
+- Same model: +3
+- Same power type (electric/gas): +1
+- Per shared term: +2 (weighted by taxonomy, category > tag > custom)
 
 ## Theme
 Green primary (#22c55e range), dark mode default, Plus Jakarta Sans font
