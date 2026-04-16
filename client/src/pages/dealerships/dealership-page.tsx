@@ -10,7 +10,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { CartCard, CartCardSkeleton } from "@/components/cart-card";
 import { getDealershipBySlug } from "@/data/dealerships";
-import type { CartsResponse } from "@shared/schema";
+import type { CartsResponse, Store } from "@shared/schema";
 import heroBg from "@assets/TIGON_USA_1770662360553.png";
 import NotFound from "@/pages/not-found";
 
@@ -26,10 +26,35 @@ export default function DealershipPage() {
   const slug = location.replace(/^\//, "").split("?")[0];
   const dealer = getDealershipBySlug(slug);
 
-  const { data: carts, isLoading } = useQuery<CartsResponse>({
-    queryKey: ["/api/carts?pageNumber=0&pageSize=8&isNew=true"],
+  const { data: stores } = useQuery<Store[]>({
+    queryKey: ["/api/stores"],
     enabled: !!dealer,
   });
+
+  const matchedStore = stores?.find(
+    (s) => s.address.city?.toLowerCase().trim() === dealer?.city.toLowerCase().trim()
+  );
+  const storeId = matchedStore?.storeId;
+
+  const locationCartsKey = storeId
+    ? `/api/carts?pageNumber=0&pageSize=8&storeIds=${storeId}`
+    : null;
+
+  const { data: locationCarts, isLoading: locationLoading } = useQuery<CartsResponse>({
+    queryKey: [locationCartsKey!],
+    enabled: !!storeId,
+  });
+
+  const fallbackEnabled = !!dealer && (!!stores && !storeId || (!!locationCarts && locationCarts.carts.length === 0));
+
+  const { data: allCarts, isLoading: allLoading } = useQuery<CartsResponse>({
+    queryKey: ["/api/carts?pageNumber=0&pageSize=8&isNew=true"],
+    enabled: fallbackEnabled,
+  });
+
+  const carts = (locationCarts && locationCarts.carts.length > 0) ? locationCarts : allCarts;
+  const isLoading = storeId ? locationLoading : allLoading;
+  const isLocationFiltered = !!(locationCarts && locationCarts.carts.length > 0);
 
   const { data: slugMap } = useQuery<SlugMap>({
     queryKey: ["/api/slug-map"],
@@ -300,14 +325,20 @@ export default function DealershipPage() {
         <div className="mx-auto max-w-7xl px-4">
           <div className="flex items-center justify-between mb-8">
             <div>
-              <h2 className="text-2xl font-bold">Latest Inventory</h2>
+              <h2 className="text-2xl font-bold">
+                {isLocationFiltered
+                  ? `Inventory at Our ${dealer.city} Location`
+                  : "Latest Inventory"}
+              </h2>
               <p className="text-sm text-muted-foreground mt-1">
-                {carts?.totalCarts
-                  ? `${carts.totalCarts.toLocaleString()} golf carts available`
-                  : "Browse our selection"}
+                {isLocationFiltered
+                  ? `${carts?.totalCarts?.toLocaleString() ?? ""} golf carts at this location`
+                  : carts?.totalCarts
+                    ? `${carts.totalCarts.toLocaleString()} golf carts available`
+                    : "Browse our selection"}
               </p>
             </div>
-            <Link href="/inventory">
+            <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}` : "/inventory"}>
               <Button variant="outline" data-testid={`button-view-all-${dealer.slug}`}>
                 View All
                 <ChevronRight className="h-4 w-4 ml-1" />
