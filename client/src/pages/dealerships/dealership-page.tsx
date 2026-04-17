@@ -192,12 +192,24 @@ export default function DealershipPage() {
                     : "Browse our selection"}
               </p>
             </div>
-            <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}` : "/inventory"}>
-              <Button variant="outline" data-testid={`button-view-all-${dealer.slug}`}>
-                View All
-                <ChevronRight className="h-4 w-4 ml-1" />
-              </Button>
-            </Link>
+            <div className="flex items-center gap-2">
+              <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}&isNew=true` : "/inventory?isNew=true"}>
+                <Button variant="outline" size="sm" data-testid={`button-view-new-${dealer.slug}`}>
+                  View New
+                </Button>
+              </Link>
+              <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}&isUsed=true` : "/inventory?isUsed=true"}>
+                <Button variant="outline" size="sm" data-testid={`button-view-used-${dealer.slug}`}>
+                  View Used
+                </Button>
+              </Link>
+              <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}` : "/inventory"}>
+                <Button variant="outline" size="sm" data-testid={`button-view-all-${dealer.slug}`}>
+                  View All
+                  <ChevronRight className="h-4 w-4 ml-1" />
+                </Button>
+              </Link>
+            </div>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
             {isLoading
