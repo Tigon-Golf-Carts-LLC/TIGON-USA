@@ -36,25 +36,26 @@ export default function DealershipPage() {
   );
   const storeId = matchedStore?.storeId;
 
-  const locationCartsKey = storeId
-    ? `/api/carts?pageNumber=0&pageSize=8&storeIds=${storeId}`
-    : null;
+  const newKey = storeId
+    ? `/api/carts?pageNumber=0&pageSize=4&storeIds=${storeId}&isNew=true`
+    : `/api/carts?pageNumber=0&pageSize=4&isNew=true`;
 
-  const { data: locationCarts, isLoading: locationLoading } = useQuery<CartsResponse>({
-    queryKey: [locationCartsKey!],
-    enabled: !!storeId,
+  const usedKey = storeId
+    ? `/api/carts?pageNumber=0&pageSize=4&storeIds=${storeId}&isUsed=true`
+    : `/api/carts?pageNumber=0&pageSize=4&isUsed=true`;
+
+  const { data: newCarts, isLoading: newLoading } = useQuery<CartsResponse>({
+    queryKey: [newKey],
+    enabled: !!dealer && (!!storeId || !!stores),
   });
 
-  const fallbackEnabled = !!dealer && (!!stores && !storeId || (!!locationCarts && locationCarts.carts.length === 0));
-
-  const { data: allCarts, isLoading: allLoading } = useQuery<CartsResponse>({
-    queryKey: ["/api/carts?pageNumber=0&pageSize=8"],
-    enabled: fallbackEnabled,
+  const { data: usedCarts, isLoading: usedLoading } = useQuery<CartsResponse>({
+    queryKey: [usedKey],
+    enabled: !!dealer && (!!storeId || !!stores),
   });
 
-  const carts = (locationCarts && locationCarts.carts.length > 0) ? locationCarts : allCarts;
-  const isLoading = storeId ? locationLoading : allLoading;
-  const isLocationFiltered = !!(locationCarts && locationCarts.carts.length > 0);
+  const isLocationFiltered = !!storeId;
+  const totalCarts = (newCarts?.totalCarts ?? 0) + (usedCarts?.totalCarts ?? 0);
 
   const { data: slugMap } = useQuery<SlugMap>({
     queryKey: ["/api/slug-map"],
@@ -186,10 +187,8 @@ export default function DealershipPage() {
               </h2>
               <p className="text-sm text-muted-foreground mt-1">
                 {isLocationFiltered
-                  ? `${carts?.totalCarts?.toLocaleString() ?? ""} golf carts at this location`
-                  : carts?.totalCarts
-                    ? `${carts.totalCarts.toLocaleString()} golf carts available`
-                    : "Browse our selection"}
+                  ? `${totalCarts.toLocaleString()} golf carts at this location`
+                  : "Browse our selection"}
               </p>
             </div>
             <div className="flex items-center gap-2">
@@ -211,12 +210,49 @@ export default function DealershipPage() {
               </Link>
             </div>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-            {isLoading
-              ? Array.from({ length: 8 }).map((_, i) => <CartCardSkeleton key={i} />)
-              : carts?.carts.slice(0, 8).map((cart) => (
-                  <CartCard key={cart._id} cart={cart} slug={slugMap?.idToSlug[cart._id]} />
-                ))}
+
+          {/* New vehicles row */}
+          <div className="mb-8">
+            <div className="flex items-center justify-between mb-4">
+              <h3 className="text-lg font-semibold">New Golf Carts</h3>
+              <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}&isNew=true` : "/inventory?isNew=true"}>
+                <Button variant="ghost" size="sm" className="text-primary" data-testid={`button-all-new-${dealer.slug}`}>
+                  See All New <ChevronRight className="h-4 w-4 ml-1" />
+                </Button>
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+              {newLoading
+                ? Array.from({ length: 4 }).map((_, i) => <CartCardSkeleton key={i} />)
+                : newCarts?.carts.length
+                  ? newCarts.carts.slice(0, 4).map((cart) => (
+                      <CartCard key={cart._id} cart={cart} slug={slugMap?.idToSlug[cart._id]} />
+                    ))
+                  : <p className="text-sm text-muted-foreground col-span-4">No new inventory available at this location.</p>
+              }
+            </div>
+          </div>
+
+          {/* Used vehicles row */}
+          <div>
+            <div className="flex items-center justify-between mb-4">
+              <h3 className="text-lg font-semibold">Used Golf Carts</h3>
+              <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}&isUsed=true` : "/inventory?isUsed=true"}>
+                <Button variant="ghost" size="sm" className="text-primary" data-testid={`button-all-used-${dealer.slug}`}>
+                  See All Used <ChevronRight className="h-4 w-4 ml-1" />
+                </Button>
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+              {usedLoading
+                ? Array.from({ length: 4 }).map((_, i) => <CartCardSkeleton key={i} />)
+                : usedCarts?.carts.length
+                  ? usedCarts.carts.slice(0, 4).map((cart) => (
+                      <CartCard key={cart._id} cart={cart} slug={slugMap?.idToSlug[cart._id]} />
+                    ))
+                  : <p className="text-sm text-muted-foreground col-span-4">No used inventory available at this location.</p>
+              }
+            </div>
           </div>
         </div>
       </section>
