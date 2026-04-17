@@ -174,6 +174,41 @@ export default function DealershipPage() {
         </div>
       </section>
 
+      {/* ── INVENTORY ── */}
+      <section className="py-12" data-testid={`section-inventory-${dealer.slug}`}>
+        <div className="mx-auto max-w-7xl px-4">
+          <div className="flex items-center justify-between mb-8">
+            <div>
+              <h2 className="text-2xl font-bold">
+                {isLocationFiltered
+                  ? `Inventory at Our ${dealer.city} Location`
+                  : "Latest Inventory"}
+              </h2>
+              <p className="text-sm text-muted-foreground mt-1">
+                {isLocationFiltered
+                  ? `${carts?.totalCarts?.toLocaleString() ?? ""} golf carts at this location`
+                  : carts?.totalCarts
+                    ? `${carts.totalCarts.toLocaleString()} golf carts available`
+                    : "Browse our selection"}
+              </p>
+            </div>
+            <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}` : "/inventory"}>
+              <Button variant="outline" data-testid={`button-view-all-${dealer.slug}`}>
+                View All
+                <ChevronRight className="h-4 w-4 ml-1" />
+              </Button>
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+            {isLoading
+              ? Array.from({ length: 8 }).map((_, i) => <CartCardSkeleton key={i} />)
+              : carts?.carts.slice(0, 8).map((cart) => (
+                  <CartCard key={cart._id} cart={cart} slug={slugMap?.idToSlug[cart._id]} />
+                ))}
+          </div>
+        </div>
+      </section>
+
       {/* ── LOCATION INFO + MAP ── */}
       <section className="py-12 border-b">
         <div className="mx-auto max-w-7xl px-4">
@@ -316,41 +351,6 @@ export default function DealershipPage() {
               </div>
             </div>
 
-          </div>
-        </div>
-      </section>
-
-      {/* ── INVENTORY ── */}
-      <section className="py-12" data-testid={`section-inventory-${dealer.slug}`}>
-        <div className="mx-auto max-w-7xl px-4">
-          <div className="flex items-center justify-between mb-8">
-            <div>
-              <h2 className="text-2xl font-bold">
-                {isLocationFiltered
-                  ? `Inventory at Our ${dealer.city} Location`
-                  : "Latest Inventory"}
-              </h2>
-              <p className="text-sm text-muted-foreground mt-1">
-                {isLocationFiltered
-                  ? `${carts?.totalCarts?.toLocaleString() ?? ""} golf carts at this location`
-                  : carts?.totalCarts
-                    ? `${carts.totalCarts.toLocaleString()} golf carts available`
-                    : "Browse our selection"}
-              </p>
-            </div>
-            <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}` : "/inventory"}>
-              <Button variant="outline" data-testid={`button-view-all-${dealer.slug}`}>
-                View All
-                <ChevronRight className="h-4 w-4 ml-1" />
-              </Button>
-            </Link>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-            {isLoading
-              ? Array.from({ length: 8 }).map((_, i) => <CartCardSkeleton key={i} />)
-              : carts?.carts.slice(0, 8).map((cart) => (
-                  <CartCard key={cart._id} cart={cart} slug={slugMap?.idToSlug[cart._id]} />
-                ))}
           </div>
         </div>
       </section>
