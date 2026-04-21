@@ -20,6 +20,7 @@ A vehicle dealership website for TIGON USA that pulls inventory from the Tigon D
 - Daily inventory refresh at 11 PM EST (scheduled), startup refresh on boot, background image fetch for carts missing photos
 - 14 dealership location pages with store-specific inventory, map, phone, social links
 - 50 state landing pages with SEO, maps, H1-H6 headings, live inventory
+- 3,235 county/equivalent landing pages with unique SEO copy, embedded maps, live inventory, 8 deterministic copy variants
 
 ## Condition Logic — AUTHORITATIVE RULE
 Condition is determined by TWO signals (either one → USED):
@@ -130,6 +131,7 @@ Base URL: `https://api.tigondms.com/wp-website`
 - `/tara-ev` - TARA EV brand landing
 - `/tara-ev/:model` - TARA EV model detail page
 - `/hatfield`, `/ocean-view`, `/long-pond`, `/pocono`, `/dover`, `/scranton-wilkes-barre`, `/raleigh`, `/south-bend`, `/gloucester-point`, `/bayville`, `/waretown`, `/orangeburg`, `/swanton`, `/lecanto`, `/rio-grande` - Dealership pages
+- `/county/:state/:county` - County/equivalent landing page (3,235 US counties, parishes, boroughs, municipalities)
 - `/:state` - State landing page (50 US states)
 
 ## Inventory Sort Order
@@ -171,6 +173,8 @@ WooCommerce-like taxonomy/term system stored in PostgreSQL, linking DMS cart IDs
 - `client/src/components/related-products.tsx` — Scored related products grid on cart detail pages
 - `client/src/pages/catalog/taxonomy-archive.tsx` — Paginated archive page with breadcrumbs, child terms, SEO meta
 - `client/src/pages/admin/catalog-admin.tsx` — Admin CRUD panel for taxonomies, terms, and product-term assignments
+- `client/src/pages/county-page.tsx` — Shared template for all 3,235 county/equivalent pages
+- `client/src/data/counties.ts` — 3,235 county records (name, state, population, area, slug) with COUNTY_MAP lookup
 
 ### Routes
 - `/catalog/:taxonomySlug/:termSlug` — full taxonomy archive
