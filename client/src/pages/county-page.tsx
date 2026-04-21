@@ -8,6 +8,7 @@ import { CartCard, CartCardSkeleton } from "@/components/cart-card";
 import { COUNTY_MAP, STATE_NAMES, SLUG_TO_ABBR, type CountyData } from "@/data/counties";
 import { PA_MUN_MAP } from "@/data/pa-municipalities";
 import { NJ_MUN_MAP } from "@/data/nj-municipalities";
+import { DE_MUN_MAP } from "@/data/de-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -383,11 +384,12 @@ export default function CountyPage() {
         </div>
       </section>
 
-      {/* Municipalities Section — PA + NJ */}
+      {/* Municipalities Section — PA + NJ + DE */}
       {(() => {
         const STATE_MUN_MAPS: Record<string, Record<string, Record<string, { name: string; slug: string; countySlug: string }>>> = {
           pennsylvania: PA_MUN_MAP,
           "new-jersey": NJ_MUN_MAP,
+          delaware: DE_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];
