@@ -10,6 +10,7 @@ import { NJ_MUN_MAP } from "@/data/nj-municipalities";
 import { DE_MUN_MAP } from "@/data/de-municipalities";
 import { VA_MUN_MAP } from "@/data/va-municipalities";
 import { NC_MUN_MAP } from "@/data/nc-municipalities";
+import { SC_MUN_MAP } from "@/data/sc-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -31,6 +32,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   delaware: DE_MUN_MAP,
   virginia: VA_MUN_MAP,
   "north-carolina": NC_MUN_MAP,
+  "south-carolina": SC_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
