@@ -386,19 +386,20 @@ export default function CountyPage() {
       {stateParam === "pennsylvania" && PA_MUN_MAP[countyParam ?? ""] && (() => {
         const muns = Object.values(PA_MUN_MAP[countyParam ?? ""]).sort((a, b) => a.name.localeCompare(b.name));
         return (
-          <section className="py-12 px-4 bg-muted/20 border-y" id="municipalities">
+          <section className="py-12 px-4 bg-muted/20 border-t" id="municipalities">
             <div className="max-w-7xl mx-auto">
-              <h3 className="text-xl font-bold mb-2">Browse Municipalities in {displayName}</h3>
-              <p className="text-sm text-muted-foreground mb-6">Find golf carts available in every borough, township, and city in {displayName}.</p>
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2">
+              <h3 className="text-xl font-bold mb-1">Browse Boroughs, Townships & Cities in {displayName}</h3>
+              <p className="text-sm text-muted-foreground mb-6">Find golf carts available in every municipality in {displayName} — select your town to see local inventory.</p>
+              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-2">
                 {muns.map((m) => (
                   <Link
                     key={m.slug}
                     href={`/pennsylvania/${m.countySlug}/${m.slug}`}
-                    className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors py-1.5 px-2 rounded hover:bg-primary/5"
+                    rel="follow"
                     data-testid={`link-municipality-${m.slug}`}
+                    className="group flex items-center gap-1.5 rounded-lg border bg-card px-3 py-2 text-sm font-medium transition-colors hover:bg-primary hover:text-primary-foreground hover:border-primary"
                   >
-                    <MapPin className="h-3 w-3 shrink-0 text-primary" />
+                    <MapPin className="h-3 w-3 shrink-0 text-primary group-hover:text-primary-foreground transition-colors" />
                     <span className="truncate">{m.name}</span>
                   </Link>
                 ))}
