@@ -5,30 +5,51 @@ import { Phone, MapPin, ChevronRight, Zap, Shield, Users, Star, Truck, Award, Ch
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { CartCard, CartCardSkeleton } from "@/components/cart-card";
-import { PA_MUN_MAP, type PAMunicipality } from "@/data/pa-municipalities";
+import { PA_MUN_MAP } from "@/data/pa-municipalities";
+import { NJ_MUN_MAP } from "@/data/nj-municipalities";
+import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
 
 const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
 
-function getMunType(m: PAMunicipality): string {
-  if (m.cls === "Borough") return "Borough";
-  if (m.cls.includes("City")) return "City";
-  if (m.cls.includes("Town") && !m.cls.includes("Township")) return "Town";
-  if (m.cls.includes("Township")) return "Township";
-  return "Municipality";
+interface MunData {
+  county: string;
+  countySlug: string;
+  name: string;
+  slug: string;
+  cls: string;
 }
 
-function getDisplayName(m: PAMunicipality): string {
-  return m.name;
+const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = {
+  pennsylvania: PA_MUN_MAP,
+  "new-jersey": NJ_MUN_MAP,
+};
+
+function getMunType(m: MunData): string {
+  if (m.cls === "Borough") return "Borough";
+  if (m.cls.includes("City")) return "City";
+  if (m.cls === "Town") return "Town";
+  if (m.cls === "Village") return "Village";
+  if (m.cls.includes("Township")) return "Township";
+  return "Municipality";
 }
 
 function getCountyDisplayName(countySlug: string): string {
   return countySlug.split("-").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ") + " County";
 }
 
-function hashVariant(m: PAMunicipality): number {
+function getStateAbbr(stateSlug: string): string {
+  return SLUG_TO_ABBR[stateSlug] ?? stateSlug.slice(0, 2).toUpperCase();
+}
+
+function getStateName(stateSlug: string): string {
+  const abbr = SLUG_TO_ABBR[stateSlug];
+  return abbr ? (STATE_NAMES[abbr] ?? stateSlug) : stateSlug;
+}
+
+function hashVariant(m: MunData): number {
   const str = m.name + m.county;
   let h = 0;
   for (let i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) >>> 0;
@@ -130,15 +151,15 @@ const COPY_VARIANTS: CopyVariant[] = [
   {
     badge: "Utility & Work Golf Carts",
     h2: (n, co, s) => `Farm, Ranch & Utility Golf Carts for ${n}, ${co}`,
-    intro: (n, co, s, t) => `${n} is a ${t} in ${co}, ${s} with a proud agricultural and working community. TIGON USA supplies ${n} residents with heavy-duty utility golf carts built to haul, tow, and tackle tough terrain day after day. Call us to find your work cart.`,
+    intro: (n, co, s, t) => `${n} is a ${t} in ${co}, ${s} with a proud working community. TIGON USA supplies ${n} residents with heavy-duty utility golf carts built to haul, tow, and tackle tough terrain day after day. Call us to find your work cart.`,
     h3: (n, co, s) => `Heavy-Duty Utility Golf Carts for ${n} Properties`,
-    h3body: (n, co, s) => `TIGON USA's utility lineup for ${n} includes cargo beds, high-clearance suspensions, powerful motors, and towing capacity designed for farm and ranch work. Whether you're moving feed, tools, or personnel across your ${n} property, we have the right workhorse cart.`,
+    h3body: (n, co, s) => `TIGON USA's utility lineup for ${n} includes cargo beds, high-clearance suspensions, powerful motors, and towing capacity designed for work. Whether you're moving equipment or personnel across your ${n} property, we have the right workhorse cart.`,
     h4: (n, co, s) => `Gas & Electric Work Carts Available in ${n}`,
-    h4body: (n, co, s) => `For ${n} landowners who need maximum flexibility, TIGON USA carries both gas and electric utility carts. Gas models offer unlimited range and easy fueling in remote areas. Electric models deliver silent, low-maintenance power perfect for indoor facilities and sensitive livestock areas near ${n}.`,
-    h5: (n, co, s) => `Fleet Pricing for ${n} Agricultural Operations`,
+    h4body: (n, co, s) => `For ${n} property owners who need maximum flexibility, TIGON USA carries both gas and electric utility carts. Gas models offer unlimited range and easy fueling in remote areas. Electric models deliver silent, low-maintenance power perfect for indoor facilities near ${n}.`,
+    h5: (n, co, s) => `Fleet Pricing for ${n} Operations`,
     h5body: (n, co, s) => `Running multiple carts on your ${n} operation? TIGON USA offers competitive fleet pricing for farms, ranches, commercial properties, and industrial facilities in ${n}, ${co}. Contact our team to discuss volume discounts and 0% financing options for multi-unit purchases.`,
     h6: (n, co, s) => `TIGON USA — Serving ${n}'s Working Community`,
-    h6body: (n, co, s) => `From the fields of ${n} to its commercial zones, TIGON USA understands what working Pennsylvania residents need in a utility vehicle. Call ${PHONE_NUMBER} to speak with our team about the best work cart options for your ${n}, ${co} property.`,
+    h6body: (n, co, s) => `From the properties of ${n} to its commercial zones, TIGON USA understands what ${s} residents need in a utility vehicle. Call ${PHONE_NUMBER} to speak with our team about the best work cart options for your ${n}, ${co} property.`,
     features: (n, co, s) => [`Utility carts for ${n} farms & properties`, "High cargo capacity & towing options", "Gas and electric work models", `Fleet pricing for ${n} operations`],
   },
   // 6 — Urban / Street Legal
@@ -176,9 +197,11 @@ const COPY_VARIANTS: CopyVariant[] = [
 export default function TownPage() {
   const { state: stateParam, county: countyParam, town: townParam } = useParams<{ state: string; county: string; town: string }>();
 
-  const mun = stateParam === "pennsylvania"
-    ? PA_MUN_MAP[countyParam ?? ""]?.[townParam ?? ""]
-    : undefined;
+  const munMap = STATE_MUN_MAPS[stateParam ?? ""];
+  const mun: MunData | undefined = munMap?.[countyParam ?? ""]?.[townParam ?? ""];
+
+  const stateFullName = getStateName(stateParam ?? "");
+  const stateAbbr = getStateAbbr(stateParam ?? "");
 
   const { data: carts, isLoading } = useQuery<CartsResponse>({
     queryKey: ["/api/carts?pageNumber=0&pageSize=8"],
@@ -192,30 +215,30 @@ export default function TownPage() {
 
   useEffect(() => {
     if (!mun) return;
-    const displayName = getDisplayName(mun);
+    const displayName = mun.name;
     const countyDisplay = getCountyDisplayName(mun.countySlug);
-    document.title = `Golf Carts in ${displayName}, ${countyDisplay}, PA | TIGON USA`;
-    const desc = `Buy new and used golf carts in ${displayName}, ${countyDisplay}, Pennsylvania. TIGON USA offers 0% financing, top brands, and fast delivery. Call 1-844-844-6638 today.`;
+    document.title = `Golf Carts in ${displayName}, ${countyDisplay}, ${stateAbbr} | TIGON USA`;
+    const desc = `Buy new and used golf carts in ${displayName}, ${countyDisplay}, ${stateFullName}. TIGON USA offers 0% financing, top brands, and fast delivery. Call 1-844-844-6638 today.`;
     [
       ["meta[name='description']", "content", desc],
-      ["meta[property='og:title']", "content", `Golf Carts in ${displayName}, PA | TIGON USA`],
+      ["meta[property='og:title']", "content", `Golf Carts in ${displayName}, ${stateAbbr} | TIGON USA`],
       ["meta[property='og:description']", "content", desc],
     ].forEach(([sel, attr, val]) => {
       let el = document.querySelector(sel as string);
       if (!el) { el = document.createElement("meta"); document.head.appendChild(el); }
       el.setAttribute(attr as string, val as string);
     });
-  }, [mun]);
+  }, [mun, stateAbbr, stateFullName]);
 
   if (!mun) return <NotFound />;
 
-  const displayName = getDisplayName(mun);
+  const displayName = mun.name;
   const countyDisplay = getCountyDisplayName(mun.countySlug);
   const munType = getMunType(mun);
   const variant = COPY_VARIANTS[hashVariant(mun)];
   const cartList = carts?.carts ?? [];
-  const mapQuery = encodeURIComponent(`${displayName}, ${mun.county} County, Pennsylvania`);
-  const countyLink = `/pennsylvania/${mun.countySlug}`;
+  const mapQuery = encodeURIComponent(`${displayName}, ${mun.county} County, ${stateFullName}`);
+  const countyLink = `/${stateParam}/${mun.countySlug}`;
 
   return (
     <div className="min-h-screen bg-background">
@@ -228,7 +251,7 @@ export default function TownPage() {
             <ChevronRight className="h-3 w-3 shrink-0" />
             <Link href="/location" className="hover:text-foreground transition-colors">Locations</Link>
             <ChevronRight className="h-3 w-3 shrink-0" />
-            <Link href="/pennsylvania" className="hover:text-foreground transition-colors">Pennsylvania</Link>
+            <Link href={`/${stateParam}`} className="hover:text-foreground transition-colors">{stateFullName}</Link>
             <ChevronRight className="h-3 w-3 shrink-0" />
             <Link href={countyLink} className="hover:text-foreground transition-colors">{countyDisplay}</Link>
             <ChevronRight className="h-3 w-3 shrink-0" />
@@ -247,11 +270,11 @@ export default function TownPage() {
                 {variant.badge}
               </Badge>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight mb-3" data-testid="text-town-h1">
-                Golf Carts in {displayName}, PA
+                Golf Carts in {displayName}, {stateAbbr}
               </h1>
-              <p className="text-lg text-white/80 mb-2 font-semibold">{variant.h2(displayName, countyDisplay, "Pennsylvania")}</p>
+              <p className="text-lg text-white/80 mb-2 font-semibold">{variant.h2(displayName, countyDisplay, stateFullName)}</p>
               <p className="text-white/70 max-w-xl mb-6 text-sm leading-relaxed">
-                {variant.intro(displayName, countyDisplay, "Pennsylvania", munType)}
+                {variant.intro(displayName, countyDisplay, stateFullName, munType)}
               </p>
               <div className="flex flex-wrap gap-3">
                 <a href={PHONE_TEL} data-testid="button-hero-call">
@@ -269,7 +292,7 @@ export default function TownPage() {
             </div>
             <div className="w-full lg:w-80 shrink-0 rounded-xl overflow-hidden border-2 border-white/20 shadow-2xl">
               <iframe
-                title={`Map of ${displayName}, Pennsylvania`}
+                title={`Map of ${displayName}, ${stateFullName}`}
                 src={`https://maps.google.com/maps?q=${mapQuery}&t=&z=12&ie=UTF8&iwloc=B&output=embed`}
                 className="w-full h-56 lg:h-64"
                 loading="lazy"
@@ -309,13 +332,13 @@ export default function TownPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
             <div>
               <h2 className="text-2xl font-bold mb-4 text-primary" data-testid="text-town-h2">
-                {variant.h3(displayName, countyDisplay, "Pennsylvania")}
+                {variant.h3(displayName, countyDisplay, stateFullName)}
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                {variant.h3body(displayName, countyDisplay, "Pennsylvania")}
+                {variant.h3body(displayName, countyDisplay, stateFullName)}
               </p>
               <ul className="space-y-2">
-                {variant.features(displayName, countyDisplay, "Pennsylvania").map((f, i) => (
+                {variant.features(displayName, countyDisplay, stateFullName).map((f, i) => (
                   <li key={i} className="flex items-start gap-2 text-sm">
                     <CheckCircle className="h-4 w-4 text-primary mt-0.5 shrink-0" />
                     <span>{f}</span>
@@ -347,10 +370,10 @@ export default function TownPage() {
       <section className="py-10 px-4 bg-muted/20 border-y">
         <div className="max-w-7xl mx-auto">
           <h3 className="text-xl font-bold mb-3 text-primary" data-testid="text-town-h3">
-            {variant.h4(displayName, countyDisplay, "Pennsylvania")}
+            {variant.h4(displayName, countyDisplay, stateFullName)}
           </h3>
           <p className="text-muted-foreground leading-relaxed max-w-3xl">
-            {variant.h4body(displayName, countyDisplay, "Pennsylvania")}
+            {variant.h4body(displayName, countyDisplay, stateFullName)}
           </p>
         </div>
       </section>
@@ -401,10 +424,10 @@ export default function TownPage() {
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="rounded-xl border bg-card p-6">
             <h5 className="font-bold text-lg mb-3 text-primary" data-testid="text-town-h5">
-              {variant.h5(displayName, countyDisplay, "Pennsylvania")}
+              {variant.h5(displayName, countyDisplay, stateFullName)}
             </h5>
             <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-              {variant.h5body(displayName, countyDisplay, "Pennsylvania")}
+              {variant.h5body(displayName, countyDisplay, stateFullName)}
             </p>
             <div className="flex flex-wrap gap-3">
               <a href={APPLY_URL} target="_blank" rel="noopener noreferrer">
@@ -421,10 +444,10 @@ export default function TownPage() {
           </div>
           <div className="rounded-xl border bg-card p-6">
             <h6 className="font-bold text-lg mb-3 text-primary" data-testid="text-town-h6">
-              {variant.h6(displayName, countyDisplay, "Pennsylvania")}
+              {variant.h6(displayName, countyDisplay, stateFullName)}
             </h6>
             <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-              {variant.h6body(displayName, countyDisplay, "Pennsylvania")}
+              {variant.h6body(displayName, countyDisplay, stateFullName)}
             </p>
             <div className="flex flex-wrap gap-3">
               <a href={PHONE_TEL}>

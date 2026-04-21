@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { CartCard, CartCardSkeleton } from "@/components/cart-card";
 import { COUNTY_MAP, STATE_NAMES, SLUG_TO_ABBR, type CountyData } from "@/data/counties";
 import { PA_MUN_MAP } from "@/data/pa-municipalities";
+import { NJ_MUN_MAP } from "@/data/nj-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -382,9 +383,16 @@ export default function CountyPage() {
         </div>
       </section>
 
-      {/* Municipalities Section — PA only */}
-      {stateParam === "pennsylvania" && PA_MUN_MAP[countyParam ?? ""] && (() => {
-        const muns = Object.values(PA_MUN_MAP[countyParam ?? ""]).sort((a, b) => a.name.localeCompare(b.name));
+      {/* Municipalities Section — PA + NJ */}
+      {(() => {
+        const STATE_MUN_MAPS: Record<string, Record<string, Record<string, { name: string; slug: string; countySlug: string }>>> = {
+          pennsylvania: PA_MUN_MAP,
+          "new-jersey": NJ_MUN_MAP,
+        };
+        const munMap = STATE_MUN_MAPS[stateParam ?? ""];
+        const countyMuns = munMap?.[countyParam ?? ""];
+        if (!countyMuns) return null;
+        const muns = Object.values(countyMuns).sort((a, b) => a.name.localeCompare(b.name));
         return (
           <section className="py-12 px-4 bg-muted/20 border-t" id="municipalities">
             <div className="max-w-7xl mx-auto">
@@ -394,7 +402,7 @@ export default function CountyPage() {
                 {muns.map((m) => (
                   <Link
                     key={m.slug}
-                    href={`/pennsylvania/${m.countySlug}/${m.slug}`}
+                    href={`/${stateParam}/${m.countySlug}/${m.slug}`}
                     rel="follow"
                     data-testid={`link-municipality-${m.slug}`}
                     className="group flex items-center gap-1.5 rounded-lg border bg-card px-3 py-2 text-sm font-medium transition-colors hover:bg-primary hover:text-primary-foreground hover:border-primary"
