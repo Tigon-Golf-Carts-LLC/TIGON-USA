@@ -24,6 +24,7 @@ import TaraEvModelPage from "@/pages/brands/tara-ev-model";
 import StateLandingPage from "@/pages/states/state-landing";
 import Locations from "@/pages/locations";
 import DealershipPage from "@/pages/dealerships/dealership-page";
+import PolicyPage from "@/pages/policy";
 import TaxonomyArchive from "@/pages/catalog/taxonomy-archive";
 import CatalogAdmin from "@/pages/admin/catalog-admin";
 import NotFound from "@/pages/not-found";
@@ -81,6 +82,7 @@ function Router() {
       <Route path="/swanton" component={DealershipPage} />
       <Route path="/lecanto" component={DealershipPage} />
       <Route path="/rio-grande" component={DealershipPage} />
+      <Route path="/policy/:slug" component={PolicyPage} />
       <Route path="/:state" component={StateLandingPage} />
       <Route component={NotFound} />
     </Switch>

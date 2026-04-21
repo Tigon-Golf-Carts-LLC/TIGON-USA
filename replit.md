@@ -184,6 +184,19 @@ Candidates are carts sharing at least one term with the current cart. Score brea
 - Same power type (electric/gas): +1
 - Per shared term: +2 (weighted by taxonomy, category > tag > custom)
 
+## Policy Pages
+12 policy pages at `/policy/:slug`, all sharing a single `client/src/pages/policy.tsx` template with a sticky sidebar nav.
+Data lives in `client/src/data/policies.ts` (POLICIES array + POLICY_GROUPS).
+
+| Category | Pages |
+|----------|-------|
+| POLICES | terms-and-conditions, return-policy, privacy-policy |
+| SERVICE POLICES | delivery-policy, rental-policy, storage-policy |
+| CONTENT POLICES | publishing-policy, feedback-policy, corrections-policy |
+| WORK POLICES | diversity-policy, ethics-policy, staffing-report |
+
+Footer redesigned to always-dark (#272b2f) with 4 policy columns, social icons (Facebook, X, Google, Pinterest, YouTube, Instagram, TikTok), payment icons (Visa, Discover, PayPal, Mastercard, eBay), bottom quick links, and copyright.
+
 ## Theme
 Green primary (#22c55e range), dark mode default, Plus Jakarta Sans font
 
