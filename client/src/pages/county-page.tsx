@@ -10,6 +10,7 @@ import { PA_MUN_MAP } from "@/data/pa-municipalities";
 import { NJ_MUN_MAP } from "@/data/nj-municipalities";
 import { DE_MUN_MAP } from "@/data/de-municipalities";
 import { VA_MUN_MAP } from "@/data/va-municipalities";
+import { NC_MUN_MAP } from "@/data/nc-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -392,6 +393,7 @@ export default function CountyPage() {
           "new-jersey": NJ_MUN_MAP,
           delaware: DE_MUN_MAP,
           virginia: VA_MUN_MAP,
+          "north-carolina": NC_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];

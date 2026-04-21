@@ -21,7 +21,7 @@ A vehicle dealership website for TIGON USA that pulls inventory from the Tigon D
 - 14 dealership location pages with store-specific inventory, map, phone, social links
 - 50 state landing pages with SEO, maps, H1-H6 headings, live inventory
 - 3,235 county/equivalent landing pages with unique SEO copy, embedded maps, live inventory, 8 deterministic copy variants
-- 2,555 Pennsylvania + 567 New Jersey + 77 Delaware + 189 Virginia municipality pages at `/:state/:county/:town` with SEO, maps, live inventory, 8 copy variants; PA, NJ, DE, and VA county pages include a browseable municipalities grid
+- 2,555 Pennsylvania + 567 New Jersey + 77 Delaware + 189 Virginia + 548 North Carolina municipality pages at `/:state/:county/:town` with SEO, maps, live inventory, 8 copy variants; PA, NJ, DE, VA, and NC county pages include a browseable municipalities grid
 
 ## Condition Logic — AUTHORITATIVE RULE
 Condition is determined by TWO signals (either one → USED):
@@ -71,7 +71,7 @@ Base URL: `https://api.tigondms.com/wp-website`
 - `client/src/pages/dealerships/dealership-page.tsx` - shared template for all 14 dealership pages
 - `client/src/pages/locations.tsx` - `/location` grid of all 50 state cards
 - `client/src/components/` - Header, Footer, CartCard, InventoryFilters, ThemeProvider, StaticVehiclePage, PdfSticker
-- `client/src/data/` - denago-models.ts, evolution-models.ts, swift-ev-models.ts, teko-ev-models.ts, tara-ev-models.ts, states.ts, dealerships.ts, pa-municipalities.ts (2,555 PA), nj-municipalities.ts (567 NJ), de-municipalities.ts (77 DE), va-municipalities.ts (189 VA)
+- `client/src/data/` - denago-models.ts, evolution-models.ts, swift-ev-models.ts, teko-ev-models.ts, tara-ev-models.ts, states.ts, dealerships.ts, pa-municipalities.ts (2,555 PA), nj-municipalities.ts (567 NJ), de-municipalities.ts (77 DE), va-municipalities.ts (189 VA), nc-municipalities.ts (548 NC)
 - `client/src/lib/constants.ts` - shared constants, helpers (PHONE_NUMBER, PHONE_TEL, APPLY_URL, etc.)
 - `server/routes.ts` - API proxy routes with caching, scheduled refresh at 11 PM EST
 - `shared/schema.ts` - TypeScript types/Zod schemas for DMS data
