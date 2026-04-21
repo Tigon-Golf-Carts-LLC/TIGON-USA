@@ -1,0 +1,497 @@
+import { useParams, Link } from "wouter";
+import { useEffect } from "react";
+import { useQuery } from "@tanstack/react-query";
+import { Phone, MapPin, ChevronRight, Zap, Shield, Users, Star, Truck, Award, CheckCircle, Battery, Building2 } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
+import { CartCard, CartCardSkeleton } from "@/components/cart-card";
+import { PA_MUN_MAP, type PAMunicipality } from "@/data/pa-municipalities";
+import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
+import type { CartsResponse } from "@shared/schema";
+import NotFound from "@/pages/not-found";
+
+const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
+
+function getMunType(m: PAMunicipality): string {
+  if (m.cls === "Borough") return "Borough";
+  if (m.cls.includes("City")) return "City";
+  if (m.cls.includes("Town") && !m.cls.includes("Township")) return "Town";
+  if (m.cls.includes("Township")) return "Township";
+  return "Municipality";
+}
+
+function getDisplayName(m: PAMunicipality): string {
+  return m.name;
+}
+
+function getCountyDisplayName(countySlug: string): string {
+  return countySlug.split("-").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ") + " County";
+}
+
+function hashVariant(m: PAMunicipality): number {
+  const str = m.name + m.county;
+  let h = 0;
+  for (let i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) >>> 0;
+  return h % 8;
+}
+
+interface CopyVariant {
+  badge: string;
+  h2: (name: string, county: string, state: string) => string;
+  intro: (name: string, county: string, state: string, type: string) => string;
+  h3: (name: string, county: string, state: string) => string;
+  h3body: (name: string, county: string, state: string) => string;
+  h4: (name: string, county: string, state: string) => string;
+  h4body: (name: string, county: string, state: string) => string;
+  h5: (name: string, county: string, state: string) => string;
+  h5body: (name: string, county: string, state: string) => string;
+  h6: (name: string, county: string, state: string) => string;
+  h6body: (name: string, county: string, state: string) => string;
+  features: (name: string, county: string, state: string) => string[];
+}
+
+const COPY_VARIANTS: CopyVariant[] = [
+  // 0 — Outdoor / Adventure
+  {
+    badge: "Golf Carts for Every Adventure",
+    h2: (n, co, s) => `Golf Carts Built for ${n}'s Outdoor Lifestyle`,
+    intro: (n, co, s, t) => `${n} is a ${t} in ${co}, ${s} where residents embrace the outdoors. TIGON USA brings the best selection of new and used golf carts directly to ${n} — perfect for trails, parks, neighborhoods, and off-road fun. Explore our inventory and call us today.`,
+    h3: (n, co, s) => `Explore ${n}'s Terrain in a TIGON Golf Cart`,
+    h3body: (n, co, s) => `From rugged utility to smooth neighborhood cruising, TIGON USA has a golf cart to match every landscape in ${n}, ${co}. Whether you're navigating wooded paths or paved community roads, our lineup includes lifted models, all-terrain tires, and powerful electric drives that handle it all.`,
+    h4: (n, co, s) => `New & Used Golf Carts Available Near ${n}`,
+    h4body: (n, co, s) => `TIGON USA carries a wide selection of new and certified pre-owned golf carts for ${n} residents. Every vehicle is inspected, serviced, and priced fairly — with 0% financing available on qualifying models. Browse our current inventory and find the perfect cart for your lifestyle.`,
+    h5: (n, co, s) => `0% Financing for ${n} Golf Cart Buyers`,
+    h5body: (n, co, s) => `Qualified ${n} buyers can take advantage of TIGON USA's 0% APR financing program — no interest for up to 36 months. Drive home the golf cart you want today without the financial stress. Apply online in minutes or call our team to get started.`,
+    h6: (n, co, s) => `Call TIGON USA — Serving ${n}, ${co} and Beyond`,
+    h6body: (n, co, s) => `TIGON USA's experienced team is ready to help ${n} residents find the right golf cart. Whether you're buying your first cart or upgrading to a premium model, we make the process easy. Call ${PHONE_NUMBER} or browse our full inventory online.`,
+    features: (n, co, s) => [`Golf carts for every terrain in ${n}`, "Lifted and all-terrain models available", "Electric and gas-powered options", "0% financing for qualified buyers"],
+  },
+  // 1 — Community / Neighborhood
+  {
+    badge: "Neighborhood Electric Vehicles",
+    h2: (n, co, s) => `Serving ${n} Neighborhoods with Premium Golf Carts`,
+    intro: (n, co, s, t) => `${n} is a thriving ${t} in ${co}, ${s}. TIGON USA is proud to serve ${n} with a full lineup of street-legal and neighborhood electric vehicles — ideal for gated communities, HOAs, retirement villages, and campus transportation.`,
+    h3: (n, co, s) => `Street-Legal Golf Carts for ${n}'s Roads`,
+    h3body: (n, co, s) => `Many ${n} neighborhoods and communities allow street-legal Neighborhood Electric Vehicles (NEVs) on local roads. TIGON USA carries DOT-certified NEVs that meet all requirements — equipped with seat belts, lights, mirrors, and safety equipment for legal road use in ${n}, ${co}.`,
+    h4: (n, co, s) => `HOA & Gated Community Golf Carts in ${n}`,
+    h4body: (n, co, s) => `From private communities to retirement villages, ${n} residents trust TIGON USA for reliable, comfortable golf carts. Our community-friendly models feature quiet electric motors, smooth rides, and stylish designs that complement any neighborhood. Ask about multi-cart fleet pricing for HOAs.`,
+    h5: (n, co, s) => `Easy Financing for ${n} Golf Cart Buyers`,
+    h5body: (n, co, s) => `Owning a golf cart in ${n} is more affordable than ever with TIGON USA's 0% APR financing. Pay no interest for up to 36 months and choose from dozens of new and used golf carts that fit your budget and lifestyle in ${n}, ${co}.`,
+    h6: (n, co, s) => `TIGON USA — ${n}'s Trusted Golf Cart Dealer`,
+    h6body: (n, co, s) => `TIGON USA has built a reputation as a trusted golf cart source for communities like ${n}, ${co}. Our knowledgeable staff will help you choose the right vehicle, arrange delivery, and answer any questions. Reach us at ${PHONE_NUMBER} — we're here for you.`,
+    features: (n, co, s) => [`DOT-certified NEVs for ${n} roads`, "Quiet electric motors for community use", "Gated community & HOA-friendly models", "Fleet pricing for multiple carts"],
+  },
+  // 2 — Electric / Clean Energy
+  {
+    badge: "Zero-Emission Electric Golf Carts",
+    h2: (n, co, s) => `Clean Electric Golf Carts for ${n}, ${co}`,
+    intro: (n, co, s, t) => `${n}, a ${t} in ${co}, ${s}, is embracing clean transportation. TIGON USA delivers zero-emission electric golf carts that reduce noise, cut fuel costs, and help keep ${n}'s air clean. Explore our full electric lineup today.`,
+    h3: (n, co, s) => `Why ${n} Residents Choose Electric Golf Carts`,
+    h3body: (n, co, s) => `Electric golf carts are the smart choice for ${n}, ${co}. With zero tailpipe emissions, virtually silent operation, and drastically lower running costs than gas models, EV golf carts are ideal for residential use, errands, and recreational riding throughout ${n}.`,
+    h4: (n, co, s) => `Lithium & Lead-Acid Battery Options for ${n} Buyers`,
+    h4body: (n, co, s) => `TIGON USA offers both lithium-ion and lead-acid battery systems for ${n} golf cart buyers. Lithium batteries provide longer range, faster charging, and longer lifespan — perfect for heavy daily use in ${n}. Lead-acid options offer a lower upfront cost while still delivering reliable electric performance.`,
+    h5: (n, co, s) => `Finance Your Electric Golf Cart in ${n} at 0%`,
+    h5body: (n, co, s) => `Going electric in ${n} has never been more affordable. TIGON USA's 0% APR financing means you can drive home a brand-new electric golf cart today and pay nothing in interest for up to 36 months. Apply online or call ${PHONE_NUMBER} to get pre-qualified.`,
+    h6: (n, co, s) => `Browse Electric Golf Carts Serving ${n}, ${co}`,
+    h6body: (n, co, s) => `TIGON USA's electric inventory is updated daily with the latest models from top EV golf cart brands. Whether you're in the heart of ${n} or the surrounding areas, we can arrange delivery and setup. Browse online or call our team at ${PHONE_NUMBER} to learn more.`,
+    features: (n, co, s) => [`Zero-emission electric models for ${n}`, "Lithium-ion and lead-acid battery options", "Low running costs vs. gas carts", "Quiet operation for neighborhoods"],
+  },
+  // 3 — Luxury / Premium
+  {
+    badge: "Premium & Luxury Golf Carts",
+    h2: (n, co, s) => `Premium Golf Carts Delivered to ${n}, ${co}`,
+    intro: (n, co, s, t) => `${n} is a ${t} in ${co}, ${s} where residents appreciate quality. TIGON USA stocks luxury golf carts with premium interiors, custom paint, lifted suspensions, and advanced tech features — built for those who want the best. Serving ${n} and surrounding ${co} communities.`,
+    h3: (n, co, s) => `Luxury Features Available for ${n} Golf Cart Buyers`,
+    h3body: (n, co, s) => `TIGON USA's premium selection for ${n} buyers includes custom leather seating, digital dashboards, LED light packages, lifted suspensions, and high-performance motors. If you want a golf cart that turns heads in ${n}, ${co}, we have the builds you're looking for.`,
+    h4: (n, co, s) => `Custom Builds & Upgrades for ${n} Residents`,
+    h4body: (n, co, s) => `Already own a golf cart in ${n} and want to upgrade? TIGON USA offers a wide range of customization options — from lift kits and custom wheels to stereo systems and LED packages. Talk to our team about building your ideal golf cart for ${n}'s roads and trails.`,
+    h5: (n, co, s) => `Financing Premium Golf Carts in ${n} — 0% APR`,
+    h5body: (n, co, s) => `Your dream golf cart in ${n} is within reach. TIGON USA's 0% financing program makes it easy to get into a premium model without a large upfront investment. Spread your payments over 36 months with zero interest — apply today and drive home in style.`,
+    h6: (n, co, s) => `TIGON USA — Premium Golf Cart Sales for ${n}`,
+    h6body: (n, co, s) => `For ${n} residents seeking a premium golf cart experience, TIGON USA is your destination. Our team is ready to help you find the perfect luxury build, arrange financing, and get your new cart delivered to ${n}, ${co}. Call ${PHONE_NUMBER} to get started.`,
+    features: (n, co, s) => [`Luxury builds available for ${n} buyers`, "Custom interiors, lift kits & LED packages", "Premium brands in stock", "0% financing on luxury models"],
+  },
+  // 4 — Value / Affordability
+  {
+    badge: "Affordable Golf Carts — Best Value",
+    h2: (n, co, s) => `Affordable Golf Carts for ${n}, ${co} Residents`,
+    intro: (n, co, s, t) => `${n} is a ${t} in ${co}, ${s} where residents know the value of a dollar. TIGON USA offers the best selection of affordable new and used golf carts in the region — backed by 0% financing, transparent pricing, and no-pressure sales. Serving all of ${n} and surrounding areas.`,
+    h3: (n, co, s) => `Used Golf Carts at Unbeatable Prices Near ${n}`,
+    h3body: (n, co, s) => `Looking for a deal in ${n}, ${co}? TIGON USA's used golf cart inventory is stocked with reliable, inspected pre-owned carts at prices that fit any budget. Each used cart is serviced and ready to ride — a smart buy for ${n} residents who want more for less.`,
+    h4: (n, co, s) => `New Golf Carts With 0% Financing in ${n}`,
+    h4body: (n, co, s) => `Even brand-new golf carts in ${n} are affordable with TIGON USA's 0% APR offer. Choose from dozens of new models, lock in your price, and pay zero interest for up to 36 months. It's the easiest way to get a new cart in ${n}, ${co} without overpaying.`,
+    h5: (n, co, s) => `Price Match Guarantee for ${n} Golf Cart Buyers`,
+    h5body: (n, co, s) => `TIGON USA is committed to offering the best prices for ${n} residents. If you find a lower price on a comparable golf cart elsewhere, call us — we'll work to match or beat it. Honest pricing and transparent deals are how we earn trust in ${n}, ${co}.`,
+    h6: (n, co, s) => `Call TIGON USA for Golf Cart Deals in ${n}`,
+    h6body: (n, co, s) => `The best deal on a golf cart in ${n}, ${co} starts with a phone call to TIGON USA. Our team will walk you through every available option — new, used, gas, electric — and find the right fit for your budget. Call ${PHONE_NUMBER} today and let's find your cart.`,
+    features: (n, co, s) => [`Affordable new & used options for ${n}`, "Transparent no-pressure pricing", "0% APR financing available", "Wide inventory to fit any budget"],
+  },
+  // 5 — Farm / Ranch / Utility
+  {
+    badge: "Utility & Work Golf Carts",
+    h2: (n, co, s) => `Farm, Ranch & Utility Golf Carts for ${n}, ${co}`,
+    intro: (n, co, s, t) => `${n} is a ${t} in ${co}, ${s} with a proud agricultural and working community. TIGON USA supplies ${n} residents with heavy-duty utility golf carts built to haul, tow, and tackle tough terrain day after day. Call us to find your work cart.`,
+    h3: (n, co, s) => `Heavy-Duty Utility Golf Carts for ${n} Properties`,
+    h3body: (n, co, s) => `TIGON USA's utility lineup for ${n} includes cargo beds, high-clearance suspensions, powerful motors, and towing capacity designed for farm and ranch work. Whether you're moving feed, tools, or personnel across your ${n} property, we have the right workhorse cart.`,
+    h4: (n, co, s) => `Gas & Electric Work Carts Available in ${n}`,
+    h4body: (n, co, s) => `For ${n} landowners who need maximum flexibility, TIGON USA carries both gas and electric utility carts. Gas models offer unlimited range and easy fueling in remote areas. Electric models deliver silent, low-maintenance power perfect for indoor facilities and sensitive livestock areas near ${n}.`,
+    h5: (n, co, s) => `Fleet Pricing for ${n} Agricultural Operations`,
+    h5body: (n, co, s) => `Running multiple carts on your ${n} operation? TIGON USA offers competitive fleet pricing for farms, ranches, commercial properties, and industrial facilities in ${n}, ${co}. Contact our team to discuss volume discounts and 0% financing options for multi-unit purchases.`,
+    h6: (n, co, s) => `TIGON USA — Serving ${n}'s Working Community`,
+    h6body: (n, co, s) => `From the fields of ${n} to its commercial zones, TIGON USA understands what working Pennsylvania residents need in a utility vehicle. Call ${PHONE_NUMBER} to speak with our team about the best work cart options for your ${n}, ${co} property.`,
+    features: (n, co, s) => [`Utility carts for ${n} farms & properties`, "High cargo capacity & towing options", "Gas and electric work models", `Fleet pricing for ${n} operations`],
+  },
+  // 6 — Urban / Street Legal
+  {
+    badge: "Street Legal NEVs — Road Ready",
+    h2: (n, co, s) => `Street Legal Golf Carts for ${n}, ${co} Roads`,
+    intro: (n, co, s, t) => `${n}, a ${t} in ${co}, ${s}, is embracing street-legal Neighborhood Electric Vehicles as a smart, low-cost transportation alternative. TIGON USA offers DOT-certified, road-legal golf carts ideal for short commutes, errands, and recreation throughout ${n}.`,
+    h3: (n, co, s) => `DOT-Certified NEVs Legal on ${n} Roads`,
+    h3body: (n, co, s) => `Street-legal NEVs from TIGON USA meet all federal safety requirements — complete with seat belts, headlights, tail lights, turn signals, and mirrors. In many areas of ${n}, ${co}, these vehicles are permitted on roads posted up to 35 mph, making them ideal for local transportation.`,
+    h4: (n, co, s) => `Save on Gas with a Golf Cart in ${n}`,
+    h4body: (n, co, s) => `${n} residents are cutting fuel costs by switching short trips to golf carts. With gas prices fluctuating, an electric golf cart in ${n} can save thousands of dollars annually on transportation costs. TIGON USA's electric NEVs charge overnight for just cents per mile.`,
+    h5: (n, co, s) => `Apply for 0% Financing in ${n} — Instant Decision`,
+    h5body: (n, co, s) => `Getting into a street-legal golf cart in ${n} is easy with TIGON USA's fast financing. Apply online or by phone, get a decision in minutes, and drive home your new NEV for $0 down and 0% interest for up to 36 months. Now serving ${n}, ${co} and surrounding areas.`,
+    h6: (n, co, s) => `TIGON USA — Your ${n} Street Legal Golf Cart Source`,
+    h6body: (n, co, s) => `For street-legal, road-ready golf carts serving ${n}, ${co}, TIGON USA has the widest selection and most knowledgeable staff. Our team will help you find an NEV that fits your budget and lifestyle in ${n}. Call ${PHONE_NUMBER} or browse our full inventory online today.`,
+    features: (n, co, s) => [`Street-legal NEVs for ${n} roads`, "DOT-certified with all safety equipment", "Save on fuel vs. traditional vehicles", "0% financing — apply online now"],
+  },
+  // 7 — Resort / Retirement / Tourism
+  {
+    badge: "Golf Carts for Resort & Recreation",
+    h2: (n, co, s) => `Golf Cart Sales & Service Serving ${n}, ${co}`,
+    intro: (n, co, s, t) => `${n}, a ${t} in ${co}, ${s}, is a wonderful community where golf carts are the perfect way to enjoy the local lifestyle. TIGON USA sells new and used golf carts to resorts, retirement communities, vacation properties, and year-round residents throughout ${n}.`,
+    h3: (n, co, s) => `Golf Carts for ${n}'s Resort & Vacation Community`,
+    h3body: (n, co, s) => `Whether you're running a resort, managing a vacation rental, or living the retirement lifestyle in ${n}, ${co}, a TIGON USA golf cart adds convenience and fun to every day. Our resort-ready models feature comfortable seating, smooth rides, and easy maintenance.`,
+    h4: (n, co, s) => `Retirement & Active Adult Golf Carts for ${n}`,
+    h4body: (n, co, s) => `${n}'s active adult communities and retirement villages are a perfect fit for TIGON USA golf carts. Smooth, quiet, and easy to operate, our electric models are favored by retirees throughout ${n}, ${co} for errands, social calls, and recreation. Choose from dozens of models with comfort upgrades.`,
+    h5: (n, co, s) => `Buy or Finance a Golf Cart in ${n} at 0% APR`,
+    h5body: (n, co, s) => `Owning a golf cart in ${n}, ${co} is more affordable than ever. TIGON USA's 0% APR financing means no interest for up to 36 months on qualifying models. Whether you're buying one cart for personal use or several for a resort operation, our financing team will find the right plan.`,
+    h6: (n, co, s) => `TIGON USA — Proud to Serve ${n}, ${co}`,
+    h6body: (n, co, s) => `TIGON USA is proud to serve the golf cart needs of ${n}, ${co} — from first-time buyers to seasoned enthusiasts. Our team is easy to reach, our prices are transparent, and our inventory is always fresh. Call ${PHONE_NUMBER} or apply for financing at tigongolfcarts.com/apply.`,
+    features: (n, co, s) => [`Resort & vacation property golf carts`, `Retirement community favorites in ${n}`, "Comfortable, quiet electric models", "0% financing on select models"],
+  },
+];
+
+export default function TownPage() {
+  const { state: stateParam, county: countyParam, town: townParam } = useParams<{ state: string; county: string; town: string }>();
+
+  const mun = stateParam === "pennsylvania"
+    ? PA_MUN_MAP[countyParam ?? ""]?.[townParam ?? ""]
+    : undefined;
+
+  const { data: carts, isLoading } = useQuery<CartsResponse>({
+    queryKey: ["/api/carts?pageNumber=0&pageSize=8"],
+    enabled: !!mun,
+  });
+
+  const { data: slugMap } = useQuery<{ slugToId: Record<string, string>; idToSlug: Record<string, string> }>({
+    queryKey: ["/api/slug-map"],
+    enabled: !!mun,
+  });
+
+  useEffect(() => {
+    if (!mun) return;
+    const displayName = getDisplayName(mun);
+    const countyDisplay = getCountyDisplayName(mun.countySlug);
+    document.title = `Golf Carts in ${displayName}, ${countyDisplay}, PA | TIGON USA`;
+    const desc = `Buy new and used golf carts in ${displayName}, ${countyDisplay}, Pennsylvania. TIGON USA offers 0% financing, top brands, and fast delivery. Call 1-844-844-6638 today.`;
+    [
+      ["meta[name='description']", "content", desc],
+      ["meta[property='og:title']", "content", `Golf Carts in ${displayName}, PA | TIGON USA`],
+      ["meta[property='og:description']", "content", desc],
+    ].forEach(([sel, attr, val]) => {
+      let el = document.querySelector(sel as string);
+      if (!el) { el = document.createElement("meta"); document.head.appendChild(el); }
+      el.setAttribute(attr as string, val as string);
+    });
+  }, [mun]);
+
+  if (!mun) return <NotFound />;
+
+  const displayName = getDisplayName(mun);
+  const countyDisplay = getCountyDisplayName(mun.countySlug);
+  const munType = getMunType(mun);
+  const variant = COPY_VARIANTS[hashVariant(mun)];
+  const cartList = carts?.carts ?? [];
+  const mapQuery = encodeURIComponent(`${displayName}, ${mun.county} County, Pennsylvania`);
+  const countyLink = `/pennsylvania/${mun.countySlug}`;
+
+  return (
+    <div className="min-h-screen bg-background">
+
+      {/* Breadcrumb */}
+      <nav className="border-b bg-muted/30">
+        <div className="max-w-7xl mx-auto px-4 py-3">
+          <div className="flex items-center gap-2 text-sm text-muted-foreground flex-wrap">
+            <Link href="/" className="hover:text-foreground transition-colors">Home</Link>
+            <ChevronRight className="h-3 w-3 shrink-0" />
+            <Link href="/location" className="hover:text-foreground transition-colors">Locations</Link>
+            <ChevronRight className="h-3 w-3 shrink-0" />
+            <Link href="/pennsylvania" className="hover:text-foreground transition-colors">Pennsylvania</Link>
+            <ChevronRight className="h-3 w-3 shrink-0" />
+            <Link href={countyLink} className="hover:text-foreground transition-colors">{countyDisplay}</Link>
+            <ChevronRight className="h-3 w-3 shrink-0" />
+            <span className="text-foreground font-medium">{displayName}</span>
+          </div>
+        </div>
+      </nav>
+
+      {/* Hero */}
+      <section className="bg-primary py-14 px-4 text-primary-foreground">
+        <div className="max-w-7xl mx-auto">
+          <div className="flex flex-col lg:flex-row gap-8 items-start lg:items-center">
+            <div className="flex-1">
+              <Badge className="mb-4 bg-white/20 text-white border-white/30 text-xs px-3 py-1">
+                <MapPin className="h-3 w-3 mr-1 inline" />
+                {variant.badge}
+              </Badge>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight mb-3" data-testid="text-town-h1">
+                Golf Carts in {displayName}, PA
+              </h1>
+              <p className="text-lg text-white/80 mb-2 font-semibold">{variant.h2(displayName, countyDisplay, "Pennsylvania")}</p>
+              <p className="text-white/70 max-w-xl mb-6 text-sm leading-relaxed">
+                {variant.intro(displayName, countyDisplay, "Pennsylvania", munType)}
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <a href={PHONE_TEL} data-testid="button-hero-call">
+                  <Button size="lg" className="bg-white text-gray-900 hover:bg-gray-100 font-bold">
+                    <Phone className="h-4 w-4 mr-2" />
+                    Call Now — {PHONE_NUMBER}
+                  </Button>
+                </a>
+                <a href={APPLY_URL} target="_blank" rel="noopener noreferrer" data-testid="button-hero-apply">
+                  <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+                    Apply Now — 0% Financing
+                  </Button>
+                </a>
+              </div>
+            </div>
+            <div className="w-full lg:w-80 shrink-0 rounded-xl overflow-hidden border-2 border-white/20 shadow-2xl">
+              <iframe
+                title={`Map of ${displayName}, Pennsylvania`}
+                src={`https://maps.google.com/maps?q=${mapQuery}&t=&z=12&ie=UTF8&iwloc=B&output=embed`}
+                className="w-full h-56 lg:h-64"
+                loading="lazy"
+                allowFullScreen
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Stats strip */}
+      <section className="bg-muted/30 border-b py-6 px-4">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+            {[
+              { icon: Building2, label: "Municipality Type", value: munType },
+              { icon: MapPin, label: "County", value: `${mun.county} County` },
+              { icon: Zap, label: "Electric Models", value: "50+" },
+              { icon: Battery, label: "0% APR Financing", value: "Available" },
+            ].map((item) => (
+              <div key={item.label} className="flex flex-col items-center gap-1">
+                <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center">
+                  <item.icon className="h-4 w-4 text-primary" />
+                </div>
+                <div className="text-xs text-muted-foreground">{item.label}</div>
+                <div className="font-bold text-sm">{item.value}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* H3 Content Section */}
+      <section className="py-12 px-4">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+            <div>
+              <h2 className="text-2xl font-bold mb-4 text-primary" data-testid="text-town-h2">
+                {variant.h3(displayName, countyDisplay, "Pennsylvania")}
+              </h2>
+              <p className="text-muted-foreground leading-relaxed mb-6">
+                {variant.h3body(displayName, countyDisplay, "Pennsylvania")}
+              </p>
+              <ul className="space-y-2">
+                {variant.features(displayName, countyDisplay, "Pennsylvania").map((f, i) => (
+                  <li key={i} className="flex items-start gap-2 text-sm">
+                    <CheckCircle className="h-4 w-4 text-primary mt-0.5 shrink-0" />
+                    <span>{f}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {[
+                { icon: Zap, title: "Electric & Gas", body: `New and used electric and gas golf carts available for ${displayName} buyers.` },
+                { icon: Shield, title: "DOT Certified", body: `Street-legal NEVs certified for ${munType} roads in ${displayName}.` },
+                { icon: Award, title: "Top Brands", body: "DENAGO, EVOLUTION, SWIFT EV, TEKO EV, and more in stock." },
+                { icon: Truck, title: "Delivery Available", body: `We deliver to ${displayName} and all of ${countyDisplay}.` },
+              ].map((card) => (
+                <div key={card.title} className="rounded-xl border bg-card p-4">
+                  <div className="w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center mb-3">
+                    <card.icon className="h-4 w-4 text-primary" />
+                  </div>
+                  <h3 className="font-semibold text-sm mb-1">{card.title}</h3>
+                  <p className="text-xs text-muted-foreground">{card.body}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* H4 Content Section */}
+      <section className="py-10 px-4 bg-muted/20 border-y">
+        <div className="max-w-7xl mx-auto">
+          <h3 className="text-xl font-bold mb-3 text-primary" data-testid="text-town-h3">
+            {variant.h4(displayName, countyDisplay, "Pennsylvania")}
+          </h3>
+          <p className="text-muted-foreground leading-relaxed max-w-3xl">
+            {variant.h4body(displayName, countyDisplay, "Pennsylvania")}
+          </p>
+        </div>
+      </section>
+
+      {/* Live Inventory */}
+      <section className="py-12 px-4">
+        <div className="max-w-7xl mx-auto">
+          <div className="flex items-center justify-between mb-6 flex-wrap gap-3">
+            <div>
+              <h4 className="text-xl font-bold" data-testid="text-town-h4">
+                Golf Carts Available Near {displayName}
+              </h4>
+              <p className="text-sm text-muted-foreground mt-1">Live inventory — updated daily</p>
+            </div>
+            <Link href="/inventory" data-testid="link-view-all-inventory">
+              <Button variant="outline" size="sm">View All Inventory</Button>
+            </Link>
+          </div>
+          {isLoading ? (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {Array.from({ length: 8 }).map((_, i) => <CartCardSkeleton key={i} />)}
+            </div>
+          ) : cartList.length > 0 ? (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {cartList.map((cart) => (
+                <CartCard
+                  key={cart._id}
+                  cart={cart}
+                  slug={slugMap?.idToSlug?.[cart._id]}
+                />
+              ))}
+            </div>
+          ) : (
+            <div className="text-center py-12 text-muted-foreground">
+              <p className="mb-4">Inventory loading — call us for current availability.</p>
+              <a href={PHONE_TEL}>
+                <Button className="bg-primary hover:bg-primary/90 text-primary-foreground">
+                  <Phone className="h-4 w-4 mr-2" /> Call {PHONE_NUMBER}
+                </Button>
+              </a>
+            </div>
+          )}
+        </div>
+      </section>
+
+      {/* H5 / H6 Section */}
+      <section className="py-12 px-4">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="rounded-xl border bg-card p-6">
+            <h5 className="font-bold text-lg mb-3 text-primary" data-testid="text-town-h5">
+              {variant.h5(displayName, countyDisplay, "Pennsylvania")}
+            </h5>
+            <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+              {variant.h5body(displayName, countyDisplay, "Pennsylvania")}
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <a href={APPLY_URL} target="_blank" rel="noopener noreferrer">
+                <Button size="sm" className="bg-primary hover:bg-primary/90 text-primary-foreground">
+                  Apply Now — 0% Financing
+                </Button>
+              </a>
+              <a href={PHONE_TEL}>
+                <Button size="sm" variant="outline">
+                  <Phone className="h-3.5 w-3.5 mr-1.5" /> Call Now
+                </Button>
+              </a>
+            </div>
+          </div>
+          <div className="rounded-xl border bg-card p-6">
+            <h6 className="font-bold text-lg mb-3 text-primary" data-testid="text-town-h6">
+              {variant.h6(displayName, countyDisplay, "Pennsylvania")}
+            </h6>
+            <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+              {variant.h6body(displayName, countyDisplay, "Pennsylvania")}
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <a href={PHONE_TEL}>
+                <Button size="sm" className="bg-primary hover:bg-primary/90 text-primary-foreground">
+                  <Phone className="h-3.5 w-3.5 mr-1.5" /> Call Now
+                </Button>
+              </a>
+              <Link href="/inventory">
+                <Button size="sm" variant="outline">Browse Inventory</Button>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Why TIGON USA section */}
+      <section className="py-10 px-4 bg-muted/20 border-y">
+        <div className="max-w-7xl mx-auto">
+          <h4 className="text-xl font-bold mb-6 text-center">Why {displayName} Residents Choose TIGON USA</h4>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+            {[
+              { icon: Star, label: "Top Brands" },
+              { icon: Zap, label: "Electric & Gas" },
+              { icon: Shield, label: "DOT Certified" },
+              { icon: Award, label: "Best Prices" },
+              { icon: Truck, label: "Fast Delivery" },
+              { icon: Users, label: "5-Star Service" },
+            ].map((item) => (
+              <div key={item.label} className="flex flex-col items-center gap-2 text-center">
+                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+                  <item.icon className="h-5 w-5 text-primary" />
+                </div>
+                <span className="text-xs font-medium">{item.label}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Final CTA */}
+      <section className="py-14 px-4 bg-primary text-primary-foreground">
+        <div className="max-w-4xl mx-auto text-center">
+          <Shield className="h-10 w-10 mx-auto mb-4 text-primary-foreground/60" />
+          <h2 className="text-3xl font-bold mb-3">Ready to Buy a Golf Cart in {displayName}?</h2>
+          <p className="text-primary-foreground/80 mb-8 max-w-xl mx-auto text-lg">
+            Call TIGON USA now — we have new and used golf carts ready for {displayName}, {countyDisplay} with 0% financing available.
+          </p>
+          <div className="flex flex-wrap gap-4 justify-center">
+            <a href={PHONE_TEL} data-testid="button-cta-call">
+              <Button size="lg" className="bg-white hover:bg-gray-100 text-gray-900 font-bold">
+                <Phone className="h-5 w-5 mr-2" />
+                Call Now — {PHONE_NUMBER}
+              </Button>
+            </a>
+            <a href={APPLY_URL} target="_blank" rel="noopener noreferrer" data-testid="button-cta-apply">
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+                Apply Now — 0% Financing
+              </Button>
+            </a>
+            <Link href="/inventory" data-testid="link-cta-inventory">
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+                Browse Full Inventory
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}

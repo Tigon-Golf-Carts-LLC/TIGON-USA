@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { CartCard, CartCardSkeleton } from "@/components/cart-card";
 import { COUNTY_MAP, STATE_NAMES, SLUG_TO_ABBR, type CountyData } from "@/data/counties";
+import { PA_MUN_MAP } from "@/data/pa-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -364,8 +365,7 @@ export default function CountyPage() {
                 <CartCard
                   key={cart._id}
                   cart={cart}
-                  slugMap={slugMap}
-                  data-testid={`card-cart-${cart._id}`}
+                  slug={slugMap?.idToSlug?.[cart._id]}
                 />
               ))}
             </div>
@@ -381,6 +381,32 @@ export default function CountyPage() {
           )}
         </div>
       </section>
+
+      {/* Municipalities Section — PA only */}
+      {stateParam === "pennsylvania" && PA_MUN_MAP[countyParam ?? ""] && (() => {
+        const muns = Object.values(PA_MUN_MAP[countyParam ?? ""]).sort((a, b) => a.name.localeCompare(b.name));
+        return (
+          <section className="py-12 px-4 bg-muted/20 border-y" id="municipalities">
+            <div className="max-w-7xl mx-auto">
+              <h3 className="text-xl font-bold mb-2">Browse Municipalities in {displayName}</h3>
+              <p className="text-sm text-muted-foreground mb-6">Find golf carts available in every borough, township, and city in {displayName}.</p>
+              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2">
+                {muns.map((m) => (
+                  <Link
+                    key={m.slug}
+                    href={`/pennsylvania/${m.countySlug}/${m.slug}`}
+                    className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors py-1.5 px-2 rounded hover:bg-primary/5"
+                    data-testid={`link-municipality-${m.slug}`}
+                  >
+                    <MapPin className="h-3 w-3 shrink-0 text-primary" />
+                    <span className="truncate">{m.name}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      })()}
 
       {/* H5 / H6 Section */}
       <section className="py-12 px-4">

@@ -55,6 +55,7 @@ import DealershipPage from "@/pages/dealerships/dealership-page";
 import PolicyPage from "@/pages/policy";
 import TaxonomyArchive from "@/pages/catalog/taxonomy-archive";
 import CountyPage from "@/pages/county-page";
+import TownPage from "@/pages/town-page";
 import CatalogAdmin from "@/pages/admin/catalog-admin";
 import NotFound from "@/pages/not-found";
 
@@ -140,6 +141,7 @@ function Router() {
       <Route path="/lecanto" component={DealershipPage} />
       <Route path="/rio-grande" component={DealershipPage} />
       <Route path="/policy/:slug" component={PolicyPage} />
+      <Route path="/:state/:county/:town" component={TownPage} />
       <Route path="/:state/:county" component={CountyPage} />
       <Route path="/:state" component={StateLandingPage} />
       <Route component={NotFound} />
