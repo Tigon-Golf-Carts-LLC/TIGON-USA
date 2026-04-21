@@ -8,6 +8,7 @@ import { CartCard, CartCardSkeleton } from "@/components/cart-card";
 import { PA_MUN_MAP } from "@/data/pa-municipalities";
 import { NJ_MUN_MAP } from "@/data/nj-municipalities";
 import { DE_MUN_MAP } from "@/data/de-municipalities";
+import { VA_MUN_MAP } from "@/data/va-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -27,6 +28,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   pennsylvania: PA_MUN_MAP,
   "new-jersey": NJ_MUN_MAP,
   delaware: DE_MUN_MAP,
+  virginia: VA_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
