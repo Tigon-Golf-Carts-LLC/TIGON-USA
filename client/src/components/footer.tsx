@@ -45,7 +45,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 pt-10 pb-6">
 
         {/* ── TOP ROW: Brand / Quick Links / Locations / Contact ── */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-white/10">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 pb-10 border-b border-white/10">
 
           {/* Brand */}
           <div>
