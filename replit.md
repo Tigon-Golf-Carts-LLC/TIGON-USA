@@ -16,6 +16,7 @@ A vehicle dealership website for TIGON USA that pulls inventory from the Tigon D
 - Dark/light theme toggle
 - Responsive design
 - Static brand pages for DENAGO (6 models), EVOLUTION (31 models), SWIFT EV (4 models), TEKO EV (5 models), and TARA EV (5 models) — never fetched from DMS
+- 14 additional brand pages (models ready to add): ICON, EPIC, ATLAS, CLUB CAR, ROYAL, CUSHMAN, COLEMAN, COLUMBIA, STAR, EZGO, TOMBERLINE, YAMAHA, BINTELLI, CRICKET
 - Daily inventory refresh at 11 PM EST (scheduled), startup refresh on boot, background image fetch for carts missing photos
 - 14 dealership location pages with store-specific inventory, map, phone, social links
 - 50 state landing pages with SEO, maps, H1-H6 headings, live inventory

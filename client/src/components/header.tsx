@@ -11,6 +11,20 @@ const brandLinks = [
   { href: "/swift-ev", label: "SWIFT EV" },
   { href: "/teko-ev", label: "TEKO EV" },
   { href: "/tara-ev", label: "TARA EV" },
+  { href: "/icon", label: "ICON" },
+  { href: "/epic", label: "EPIC" },
+  { href: "/atlas", label: "ATLAS" },
+  { href: "/club-car", label: "CLUB CAR" },
+  { href: "/royal", label: "ROYAL" },
+  { href: "/cushman", label: "CUSHMAN" },
+  { href: "/coleman", label: "COLEMAN" },
+  { href: "/columbia", label: "COLUMBIA" },
+  { href: "/star", label: "STAR" },
+  { href: "/ezgo", label: "EZGO" },
+  { href: "/tomberline", label: "TOMBERLINE" },
+  { href: "/yamaha", label: "YAMAHA" },
+  { href: "/bintelli", label: "BINTELLI" },
+  { href: "/cricket", label: "CRICKET" },
 ];
 
 const navLinks = [

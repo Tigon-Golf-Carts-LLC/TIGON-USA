@@ -21,6 +21,34 @@ import TekoEvPage from "@/pages/brands/teko-ev";
 import TekoEvModelPage from "@/pages/brands/teko-ev-model";
 import TaraEvPage from "@/pages/brands/tara-ev";
 import TaraEvModelPage from "@/pages/brands/tara-ev-model";
+import IconPage from "@/pages/brands/icon";
+import IconModelPage from "@/pages/brands/icon-model";
+import EpicPage from "@/pages/brands/epic";
+import EpicModelPage from "@/pages/brands/epic-model";
+import AtlasPage from "@/pages/brands/atlas";
+import AtlasModelPage from "@/pages/brands/atlas-model";
+import ClubCarPage from "@/pages/brands/club-car";
+import ClubCarModelPage from "@/pages/brands/club-car-model";
+import RoyalPage from "@/pages/brands/royal";
+import RoyalModelPage from "@/pages/brands/royal-model";
+import CushmanPage from "@/pages/brands/cushman";
+import CushmanModelPage from "@/pages/brands/cushman-model";
+import ColemanPage from "@/pages/brands/coleman";
+import ColemanModelPage from "@/pages/brands/coleman-model";
+import ColumbiaPage from "@/pages/brands/columbia";
+import ColumbiaModelPage from "@/pages/brands/columbia-model";
+import StarPage from "@/pages/brands/star";
+import StarModelPage from "@/pages/brands/star-model";
+import EzgoPage from "@/pages/brands/ezgo";
+import EzgoModelPage from "@/pages/brands/ezgo-model";
+import TomberlinePage from "@/pages/brands/tomberline";
+import TomberlineModelPage from "@/pages/brands/tomberline-model";
+import YamahaPage from "@/pages/brands/yamaha";
+import YamahaModelPage from "@/pages/brands/yamaha-model";
+import BintelliPage from "@/pages/brands/bintelli";
+import BintelliModelPage from "@/pages/brands/bintelli-model";
+import CricketPage from "@/pages/brands/cricket";
+import CricketModelPage from "@/pages/brands/cricket-model";
 import StateLandingPage from "@/pages/states/state-landing";
 import Locations from "@/pages/locations";
 import DealershipPage from "@/pages/dealerships/dealership-page";
@@ -56,6 +84,34 @@ function Router() {
       <Route path="/teko-ev/:model" component={TekoEvModelPage} />
       <Route path="/tara-ev" component={TaraEvPage} />
       <Route path="/tara-ev/:model" component={TaraEvModelPage} />
+      <Route path="/icon" component={IconPage} />
+      <Route path="/icon/:model" component={IconModelPage} />
+      <Route path="/epic" component={EpicPage} />
+      <Route path="/epic/:model" component={EpicModelPage} />
+      <Route path="/atlas" component={AtlasPage} />
+      <Route path="/atlas/:model" component={AtlasModelPage} />
+      <Route path="/club-car" component={ClubCarPage} />
+      <Route path="/club-car/:model" component={ClubCarModelPage} />
+      <Route path="/royal" component={RoyalPage} />
+      <Route path="/royal/:model" component={RoyalModelPage} />
+      <Route path="/cushman" component={CushmanPage} />
+      <Route path="/cushman/:model" component={CushmanModelPage} />
+      <Route path="/coleman" component={ColemanPage} />
+      <Route path="/coleman/:model" component={ColemanModelPage} />
+      <Route path="/columbia" component={ColumbiaPage} />
+      <Route path="/columbia/:model" component={ColumbiaModelPage} />
+      <Route path="/star" component={StarPage} />
+      <Route path="/star/:model" component={StarModelPage} />
+      <Route path="/ezgo" component={EzgoPage} />
+      <Route path="/ezgo/:model" component={EzgoModelPage} />
+      <Route path="/tomberline" component={TomberlinePage} />
+      <Route path="/tomberline/:model" component={TomberlineModelPage} />
+      <Route path="/yamaha" component={YamahaPage} />
+      <Route path="/yamaha/:model" component={YamahaModelPage} />
+      <Route path="/bintelli" component={BintelliPage} />
+      <Route path="/bintelli/:model" component={BintelliModelPage} />
+      <Route path="/cricket" component={CricketPage} />
+      <Route path="/cricket/:model" component={CricketModelPage} />
       <Route path="/location" component={Locations} />
       <Route path="/admin/catalog" component={CatalogAdmin} />
       <Route path="/catalog/:taxonomySlug/:termSlug">
