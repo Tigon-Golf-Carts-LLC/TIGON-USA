@@ -10,6 +10,7 @@ import { Badge } from "@/components/ui/badge";
 import { CartCard, CartCardSkeleton } from "@/components/cart-card";
 import { getStateBySlug } from "@/data/states";
 import { DEALERSHIPS } from "@/data/dealerships";
+import { COUNTY_MAP } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse, Store } from "@shared/schema";
 
@@ -364,6 +365,52 @@ export default function StateLandingPage() {
           </div>
         </div>
       </section>
+
+      {/* ── COUNTIES ── */}
+      {(() => {
+        const abbr = stateData.abbreviation.toLowerCase();
+        const countyMap = COUNTY_MAP[abbr] ?? {};
+        const stateCounties = Object.values(countyMap).sort((a, b) => a.n.localeCompare(b.n));
+        if (stateCounties.length === 0) return null;
+        const suffix =
+          stateData.abbreviation === "LA" ? "Parish"
+          : stateData.abbreviation === "AK" ? "Borough"
+          : stateData.abbreviation === "PR" ? "Municipality"
+          : "County";
+        function countyLabel(name: string): string {
+          if (name.endsWith(", City of")) return name.replace(", City of", " City");
+          if (name.endsWith(", City")) return name.replace(", City", " City");
+          return name;
+        }
+        return (
+          <section id="counties" className="py-12 border-t bg-muted/20">
+            <div className="mx-auto max-w-7xl px-4">
+              <div className="mb-6">
+                <h2 className="text-xl font-bold mb-1">
+                  Browse Golf Carts by {suffix} in {stateData.name}
+                </h2>
+                <p className="text-sm text-muted-foreground">
+                  Find new and used golf carts near you — select your {suffix.toLowerCase()} to see local inventory and dealers.
+                </p>
+              </div>
+              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-2">
+                {stateCounties.map((county) => (
+                  <Link
+                    key={county.sl}
+                    href={`/${stateSlug}/${county.sl}`}
+                    rel="follow"
+                    className="group flex items-center gap-1.5 rounded-lg border bg-card px-3 py-2 text-sm font-medium transition-colors hover:bg-primary hover:text-primary-foreground hover:border-primary"
+                    data-testid={`link-county-${county.sl}`}
+                  >
+                    <MapPin className="h-3 w-3 shrink-0 text-primary group-hover:text-primary-foreground transition-colors" />
+                    <span className="truncate">{countyLabel(county.n)}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      })()}
 
       {/* ── CTA — matches home page ── */}
       <section className="py-16 bg-primary text-primary-foreground">
