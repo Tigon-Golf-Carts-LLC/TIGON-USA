@@ -6,25 +6,25 @@ import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import { useState, useRef, useEffect } from "react";
 
 const brandLinks = [
-  { href: "/denago", label: "DENAGO" },
-  { href: "/evolution", label: "EVOLUTION" },
-  { href: "/swift-ev", label: "SWIFT EV" },
-  { href: "/teko-ev", label: "TEKO EV" },
-  { href: "/tara-ev", label: "TARA EV" },
-  { href: "/icon", label: "ICON" },
-  { href: "/epic", label: "EPIC" },
   { href: "/atlas", label: "ATLAS" },
+  { href: "/bintelli", label: "BINTELLI" },
   { href: "/club-car", label: "CLUB CAR" },
-  { href: "/royal", label: "ROYAL" },
-  { href: "/cushman", label: "CUSHMAN" },
   { href: "/coleman", label: "COLEMAN" },
   { href: "/columbia", label: "COLUMBIA" },
-  { href: "/star", label: "STAR" },
+  { href: "/cricket", label: "CRICKET" },
+  { href: "/cushman", label: "CUSHMAN" },
+  { href: "/denago", label: "DENAGO" },
+  { href: "/epic", label: "EPIC" },
+  { href: "/evolution", label: "EVOLUTION" },
   { href: "/ezgo", label: "EZGO" },
+  { href: "/icon", label: "ICON" },
+  { href: "/royal", label: "ROYAL" },
+  { href: "/star", label: "STAR" },
+  { href: "/swift-ev", label: "SWIFT EV" },
+  { href: "/tara-ev", label: "TARA EV" },
+  { href: "/teko-ev", label: "TEKO EV" },
   { href: "/tomberline", label: "TOMBERLINE" },
   { href: "/yamaha", label: "YAMAHA" },
-  { href: "/bintelli", label: "BINTELLI" },
-  { href: "/cricket", label: "CRICKET" },
 ];
 
 const navLinks = [
