@@ -237,7 +237,7 @@ export default function CountyPage() {
       </nav>
 
       {/* Hero */}
-      <section className="bg-gradient-to-br from-green-900 via-green-800 to-green-700 py-14 px-4 text-white">
+      <section className="bg-primary py-14 px-4 text-primary-foreground">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col lg:flex-row gap-8 items-start lg:items-center">
             <div className="flex-1">
@@ -291,8 +291,8 @@ export default function CountyPage() {
               { icon: Battery, label: "0% APR Financing", value: "Available" },
             ].map((item) => (
               <div key={item.label} className="flex flex-col items-center gap-1">
-                <div className="w-8 h-8 rounded-full bg-green-100 dark:bg-green-900/30 flex items-center justify-center">
-                  <item.icon className="h-4 w-4 text-green-600" />
+                <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center">
+                  <item.icon className="h-4 w-4 text-primary" />
                 </div>
                 <div className="text-xs text-muted-foreground">{item.label}</div>
                 <div className="font-bold text-sm">{item.value}</div>
@@ -307,14 +307,14 @@ export default function CountyPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
             <div>
-              <h2 className="text-2xl font-bold mb-4 text-green-600" data-testid="text-county-h2">
+              <h2 className="text-2xl font-bold mb-4 text-primary" data-testid="text-county-h2">
                 {variant.h3(displayName, stateName)}
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-6">{variant.h3body(displayName, stateName)}</p>
               <ul className="space-y-2">
                 {variant.features(displayName, stateName).map((f) => (
                   <li key={f} className="flex items-start gap-2 text-sm">
-                    <CheckCircle className="h-4 w-4 text-green-500 mt-0.5 shrink-0" />
+                    <CheckCircle className="h-4 w-4 text-primary mt-0.5 shrink-0" />
                     <span>{f}</span>
                   </li>
                 ))}
@@ -323,14 +323,14 @@ export default function CountyPage() {
             <div className="space-y-5">
               <div className="rounded-xl border bg-card p-5">
                 <h3 className="font-bold text-base mb-2 flex items-center gap-2">
-                  <Truck className="h-4 w-4 text-green-500" />
+                  <Truck className="h-4 w-4 text-primary" />
                   {variant.h4(displayName, stateName)}
                 </h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{variant.h4body(displayName, stateName)}</p>
               </div>
               <div className="rounded-xl border bg-card p-5">
                 <h4 className="font-bold text-base mb-2 flex items-center gap-2">
-                  <Award className="h-4 w-4 text-green-500" />
+                  <Award className="h-4 w-4 text-primary" />
                   {variant.h5(displayName, stateName)}
                 </h4>
                 <p className="text-sm text-muted-foreground leading-relaxed">{variant.h5body(displayName, stateName)}</p>
@@ -373,7 +373,7 @@ export default function CountyPage() {
             <div className="text-center py-12 text-muted-foreground">
               <p className="mb-4">Inventory loading — call us for current availability.</p>
               <a href={PHONE_TEL}>
-                <Button className="bg-green-600 hover:bg-green-700 text-white">
+                <Button className="bg-primary hover:bg-primary/90 text-primary-foreground">
                   <Phone className="h-4 w-4 mr-2" /> Call {PHONE_NUMBER}
                 </Button>
               </a>
@@ -386,11 +386,11 @@ export default function CountyPage() {
       <section className="py-12 px-4">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="rounded-xl border bg-card p-6">
-            <h5 className="font-bold text-lg mb-3 text-green-600">{variant.h6(displayName, stateName)}</h5>
+            <h5 className="font-bold text-lg mb-3 text-primary">{variant.h6(displayName, stateName)}</h5>
             <p className="text-sm text-muted-foreground leading-relaxed mb-4">{variant.h6body(displayName, stateName)}</p>
             <div className="flex flex-wrap gap-3">
               <a href={PHONE_TEL}>
-                <Button size="sm" className="bg-green-600 hover:bg-green-700 text-white">
+                <Button size="sm" className="bg-primary hover:bg-primary/90 text-primary-foreground">
                   <Phone className="h-3.5 w-3.5 mr-1.5" /> Call Now
                 </Button>
               </a>
@@ -420,11 +420,11 @@ export default function CountyPage() {
       </section>
 
       {/* Final CTA */}
-      <section className="py-14 px-4 bg-gradient-to-br from-green-900 to-green-700 text-white">
+      <section className="py-14 px-4 bg-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto text-center">
-          <Shield className="h-10 w-10 mx-auto mb-4 text-green-300" />
+          <Shield className="h-10 w-10 mx-auto mb-4 text-primary-foreground/60" />
           <h2 className="text-3xl font-bold mb-3">Ready to Buy a Golf Cart in {displayName}?</h2>
-          <p className="text-white/80 mb-8 max-w-xl mx-auto text-lg">
+          <p className="text-primary-foreground/80 mb-8 max-w-xl mx-auto text-lg">
             Call TIGON USA now — we have new and used golf carts ready for {displayName}, {stateName} with 0% financing available.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
