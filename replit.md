@@ -131,7 +131,7 @@ Base URL: `https://api.tigondms.com/wp-website`
 - `/tara-ev` - TARA EV brand landing
 - `/tara-ev/:model` - TARA EV model detail page
 - `/hatfield`, `/ocean-view`, `/long-pond`, `/pocono`, `/dover`, `/scranton-wilkes-barre`, `/raleigh`, `/south-bend`, `/gloucester-point`, `/bayville`, `/waretown`, `/orangeburg`, `/swanton`, `/lecanto`, `/rio-grande` - Dealership pages
-- `/county/:state/:county` - County/equivalent landing page (3,235 US counties, parishes, boroughs, municipalities)
+- `/:state/:county` - County/equivalent landing page (3,235 US counties, parishes, boroughs, municipalities) e.g. `/south-carolina/abbeville`, `/louisiana/acadia`
 - `/:state` - State landing page (50 US states)
 
 ## Inventory Sort Order

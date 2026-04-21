@@ -5,7 +5,7 @@ import { Phone, MapPin, ChevronRight, Zap, Shield, Users, Star, Truck, Award, Ch
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { CartCard, CartCardSkeleton } from "@/components/cart-card";
-import { COUNTY_MAP, STATE_NAMES, type CountyData } from "@/data/counties";
+import { COUNTY_MAP, STATE_NAMES, SLUG_TO_ABBR, type CountyData } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -178,7 +178,8 @@ const COPY_VARIANTS: CopyVariant[] = [
 
 export default function CountyPage() {
   const { state: stateParam, county: countyParam } = useParams<{ state: string; county: string }>();
-  const county = COUNTY_MAP[stateParam ?? ""]?.[countyParam ?? ""];
+  const stateAbbr = (SLUG_TO_ABBR[stateParam ?? ""] ?? "").toLowerCase();
+  const county = COUNTY_MAP[stateAbbr]?.[countyParam ?? ""];
 
   const { data: carts, isLoading } = useQuery<CartsResponse>({
     queryKey: ["/api/carts?pageNumber=0&pageSize=8"],

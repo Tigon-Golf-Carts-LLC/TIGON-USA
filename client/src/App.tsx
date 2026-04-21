@@ -139,8 +139,8 @@ function Router() {
       <Route path="/swanton" component={DealershipPage} />
       <Route path="/lecanto" component={DealershipPage} />
       <Route path="/rio-grande" component={DealershipPage} />
-      <Route path="/county/:state/:county" component={CountyPage} />
       <Route path="/policy/:slug" component={PolicyPage} />
+      <Route path="/:state/:county" component={CountyPage} />
       <Route path="/:state" component={StateLandingPage} />
       <Route component={NotFound} />
     </Switch>
