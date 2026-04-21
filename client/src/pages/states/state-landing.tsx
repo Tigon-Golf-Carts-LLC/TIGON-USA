@@ -383,15 +383,25 @@ export default function StateLandingPage() {
           return name;
         }
         return (
-          <section id="counties" className="py-12 border-t bg-muted/20">
+          <section id="counties" className="py-14 border-t bg-muted/30">
             <div className="mx-auto max-w-7xl px-4">
-              <div className="mb-6">
-                <h2 className="text-xl font-bold mb-1">
-                  Browse Golf Carts by {suffix} in {stateData.name}
-                </h2>
-                <p className="text-sm text-muted-foreground">
-                  Find new and used golf carts near you — select your {suffix.toLowerCase()} to see local inventory and dealers.
-                </p>
+              <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-8">
+                <div>
+                  <div className="flex items-center gap-2 mb-2">
+                    <span className="block w-1 h-6 rounded bg-primary" />
+                    <span className="text-xs font-semibold uppercase tracking-widest text-primary">All {suffix}s</span>
+                  </div>
+                  <h2 className="text-2xl font-bold">
+                    Browse Golf Carts by {suffix} in {stateData.name}
+                  </h2>
+                  <p className="text-muted-foreground mt-1 text-sm">
+                    Select your {suffix.toLowerCase()} to see new and used golf cart inventory and local dealers near you.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-1.5 bg-primary/10 text-primary font-semibold text-sm px-4 py-2 rounded-full shrink-0">
+                  <MapPin className="h-4 w-4" />
+                  {stateCounties.length} {suffix}s
+                </span>
               </div>
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-2">
                 {stateCounties.map((county) => (
@@ -399,7 +409,7 @@ export default function StateLandingPage() {
                     key={county.sl}
                     href={`/${stateSlug}/${county.sl}`}
                     rel="follow"
-                    className="group flex items-center gap-1.5 rounded-lg border bg-card px-3 py-2 text-sm font-medium transition-colors hover:bg-primary hover:text-primary-foreground hover:border-primary"
+                    className="group flex items-center gap-1.5 rounded-lg border bg-card px-3 py-2.5 text-sm font-medium transition-all hover:bg-primary hover:text-primary-foreground hover:border-primary hover:shadow-sm"
                     data-testid={`link-county-${county.sl}`}
                   >
                     <MapPin className="h-3 w-3 shrink-0 text-primary group-hover:text-primary-foreground transition-colors" />
