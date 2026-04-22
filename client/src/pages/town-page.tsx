@@ -16,6 +16,7 @@ import { FL_MUN_MAP } from "@/data/fl-municipalities";
 import { MD_MUN_MAP } from "@/data/md-municipalities";
 import { NY_MUN_MAP } from "@/data/ny-municipalities";
 import { RI_MUN_MAP } from "@/data/ri-municipalities";
+import { MA_MUN_MAP } from "@/data/ma-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -43,6 +44,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   maryland: MD_MUN_MAP,
   "new-york": NY_MUN_MAP,
   "rhode-island": RI_MUN_MAP,
+  massachusetts: MA_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
