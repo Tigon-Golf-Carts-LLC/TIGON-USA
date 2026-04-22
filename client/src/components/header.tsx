@@ -1,6 +1,7 @@
 import { Link, useLocation } from "wouter";
-import { Phone, Menu, X, Sun, Moon, ChevronDown, CreditCard } from "lucide-react";
+import { Phone, Menu, X, Sun, Moon, ChevronDown, CreditCard, Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { useTheme } from "@/components/theme-provider";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import { useState, useRef, useEffect } from "react";
@@ -38,12 +39,22 @@ const navLinks = [
 ];
 
 export function Header() {
-  const [location] = useLocation();
+  const [location, navigate] = useLocation();
   const { theme, toggleTheme } = useTheme();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [brandsOpen, setBrandsOpen] = useState(false);
   const [mobileBrandsOpen, setMobileBrandsOpen] = useState(false);
+  const [mobileSearch, setMobileSearch] = useState("");
   const dropdownRef = useRef<HTMLDivElement>(null);
+
+  function handleMobileSearch(e: React.FormEvent) {
+    e.preventDefault();
+    const q = mobileSearch.trim();
+    if (!q) return;
+    setMobileMenuOpen(false);
+    setMobileSearch("");
+    navigate(`/inventory?search=${encodeURIComponent(q)}`);
+  }
 
   const isBrandActive = brandLinks.some((b) => location.startsWith(b.href));
 
@@ -154,6 +165,24 @@ export function Header() {
       {mobileMenuOpen && (
         <div className="md:hidden border-t bg-background" data-testid="nav-mobile">
           <div className="px-4 py-3 space-y-1">
+            {/* Search bar — mobile only */}
+            <form onSubmit={handleMobileSearch} className="flex gap-2 mb-2">
+              <div className="relative flex-1">
+                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground pointer-events-none" />
+                <Input
+                  type="search"
+                  placeholder="Search inventory..."
+                  value={mobileSearch}
+                  onChange={(e) => setMobileSearch(e.target.value)}
+                  className="pl-9"
+                  data-testid="input-mobile-search"
+                />
+              </div>
+              <Button type="submit" size="icon" data-testid="button-mobile-search-submit" aria-label="Search">
+                <Search className="h-4 w-4" />
+              </Button>
+            </form>
+
             {navLinks.map((link) => (
               <Link key={link.href} href={link.href}>
                 <Button
