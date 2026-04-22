@@ -38,6 +38,7 @@ import { MI_MUN_MAP } from "@/data/mi-municipalities";
 import { MN_MUN_MAP } from "@/data/mn-municipalities";
 import { MS_MUN_MAP } from "@/data/ms-municipalities";
 import { MO_MUN_MAP } from "@/data/mo-municipalities";
+import { MT_MUN_MAP } from "@/data/mt-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -492,6 +493,7 @@ export default function CountyPage() {
           minnesota: MN_MUN_MAP,
           mississippi: MS_MUN_MAP,
           missouri: MO_MUN_MAP,
+          montana: MT_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];
