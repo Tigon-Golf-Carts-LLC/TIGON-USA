@@ -28,7 +28,7 @@ export default function Locations() {
           Golf Carts for Sale — Browse by State
         </h1>
         <p className="text-muted-foreground max-w-2xl">
-          TIGON USA serves customers across all 50 states. Select your state below to explore inventory, local golf cart communities, regulations, and financing options available near you.
+          TIGON USA serves customers across all 50 states, Washington DC, and Puerto Rico. Select your location below to explore inventory, local golf cart communities, regulations, and financing options available near you.
         </p>
       </div>
 
