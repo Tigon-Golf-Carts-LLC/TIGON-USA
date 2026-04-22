@@ -51,6 +51,7 @@ import { TN_MUN_MAP } from "@/data/tn-municipalities";
 import { TX_MUN_MAP } from "@/data/tx-municipalities";
 import { UT_MUN_MAP } from "@/data/ut-municipalities";
 import { WA_MUN_MAP } from "@/data/wa-municipalities";
+import { WV_MUN_MAP } from "@/data/wv-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -113,6 +114,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   texas: TX_MUN_MAP,
   utah: UT_MUN_MAP,
   washington: WA_MUN_MAP,
+  "west-virginia": WV_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
