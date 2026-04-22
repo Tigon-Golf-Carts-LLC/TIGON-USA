@@ -50,6 +50,7 @@ import { OR_MUN_MAP } from "@/data/or-municipalities";
 import { SD_MUN_MAP } from "@/data/sd-municipalities";
 import { TN_MUN_MAP } from "@/data/tn-municipalities";
 import { TX_MUN_MAP } from "@/data/tx-municipalities";
+import { UT_MUN_MAP } from "@/data/ut-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -516,6 +517,7 @@ export default function CountyPage() {
           "south-dakota": SD_MUN_MAP,
           tennessee: TN_MUN_MAP,
           texas: TX_MUN_MAP,
+          utah: UT_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];
