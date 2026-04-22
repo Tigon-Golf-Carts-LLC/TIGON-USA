@@ -35,6 +35,7 @@ import { IA_MUN_MAP } from "@/data/ia-municipalities";
 import { KS_MUN_MAP } from "@/data/ks-municipalities";
 import { LA_MUN_MAP } from "@/data/la-municipalities";
 import { MI_MUN_MAP } from "@/data/mi-municipalities";
+import { MN_MUN_MAP } from "@/data/mn-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -486,6 +487,7 @@ export default function CountyPage() {
           kansas: KS_MUN_MAP,
           louisiana: LA_MUN_MAP,
           michigan: MI_MUN_MAP,
+          minnesota: MN_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];
