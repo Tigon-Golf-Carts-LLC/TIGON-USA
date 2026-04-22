@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TIGON USA — You're Offline</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0a0a0a;
+      color: #f5f5f5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      text-align: center;
+    }
+    .logo { font-size: 1.5rem; font-weight: 800; margin-bottom: 2rem; }
+    .logo span { color: #ae1832; }
+    .icon {
+      width: 80px; height: 80px;
+      border-radius: 16px;
+      background: #1a1a1a;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 1.5rem;
+      font-size: 2.5rem;
+    }
+    h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 0.75rem; }
+    p { color: #888; line-height: 1.6; max-width: 360px; margin-bottom: 2rem; }
+    .btn {
+      display: inline-block;
+      background: #ae1832;
+      color: #fff;
+      text-decoration: none;
+      padding: 0.75rem 2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .phone { color: #ae1832; font-size: 1.125rem; font-weight: 700; text-decoration: none; display: block; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="logo">TIGON <span>USA</span></div>
+  <div class="icon">📡</div>
+  <h1>You're Offline</h1>
+  <p>It looks like you've lost your internet connection. Check your signal and try again — or call us directly to browse inventory.</p>
+  <a class="btn" href="/" onclick="location.reload()">Try Again</a>
+  <a class="phone" href="tel:18448446638">1-844-844-6638</a>
+</body>
+</html>

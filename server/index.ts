@@ -41,7 +41,7 @@ app.use((_req, res, next) => {
       "font-src 'self' https://fonts.gstatic.com",
       "img-src 'self' data: blob: https://s3.amazonaws.com https://tigongolfcarts.com https://www.googletagmanager.com",
       "connect-src 'self' https://api.tigondms.com https://www.google-analytics.com https://region1.google-analytics.com https://static.cloudflareinsights.com https://s3.amazonaws.com https://unpkg.com",
-      "worker-src blob: https://unpkg.com",
+      "worker-src 'self' blob: https://unpkg.com",
       "frame-src https://www.google.com https://maps.google.com https://www.googletagmanager.com",
       "frame-ancestors 'self'",
     ].join("; "),
