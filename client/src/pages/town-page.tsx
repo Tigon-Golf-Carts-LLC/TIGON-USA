@@ -48,6 +48,7 @@ import { OK_MUN_MAP } from "@/data/ok-municipalities";
 import { OR_MUN_MAP } from "@/data/or-municipalities";
 import { SD_MUN_MAP } from "@/data/sd-municipalities";
 import { TN_MUN_MAP } from "@/data/tn-municipalities";
+import { TX_MUN_MAP } from "@/data/tx-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -107,6 +108,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   oregon: OR_MUN_MAP,
   "south-dakota": SD_MUN_MAP,
   tennessee: TN_MUN_MAP,
+  texas: TX_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
