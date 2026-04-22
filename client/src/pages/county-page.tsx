@@ -30,6 +30,7 @@ import { CO_MUN_MAP } from "@/data/co-municipalities";
 import { HI_MUN_MAP } from "@/data/hi-municipalities";
 import { ID_MUN_MAP } from "@/data/id-municipalities";
 import { IL_MUN_MAP } from "@/data/il-municipalities";
+import { IN_MUN_MAP } from "@/data/in-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -476,6 +477,7 @@ export default function CountyPage() {
           hawaii: HI_MUN_MAP,
           idaho: ID_MUN_MAP,
           illinois: IL_MUN_MAP,
+          indiana: IN_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];

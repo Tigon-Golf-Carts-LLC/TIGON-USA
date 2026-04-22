@@ -29,6 +29,7 @@ import { CO_MUN_MAP } from "@/data/co-municipalities";
 import { HI_MUN_MAP } from "@/data/hi-municipalities";
 import { ID_MUN_MAP } from "@/data/id-municipalities";
 import { IL_MUN_MAP } from "@/data/il-municipalities";
+import { IN_MUN_MAP } from "@/data/in-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -69,6 +70,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   hawaii: HI_MUN_MAP,
   idaho: ID_MUN_MAP,
   illinois: IL_MUN_MAP,
+  indiana: IN_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
