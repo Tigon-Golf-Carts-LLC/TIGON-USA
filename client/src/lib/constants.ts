@@ -59,6 +59,17 @@ export function getCartImageUrl(imageUrls: string[] | null | undefined): string 
   return COMING_SOON_IMAGE;
 }
 
+export function getProxiedImageUrl(
+  imageUrls: string[] | null | undefined,
+  width = 900
+): string {
+  if (imageUrls && imageUrls.length > 0) {
+    const s3Url = S3_CARTS_URL + imageUrls[0];
+    return `/api/img?url=${encodeURIComponent(s3Url)}&w=${width}`;
+  }
+  return COMING_SOON_IMAGE;
+}
+
 export function getAllCartImages(imageUrls: string[] | null | undefined): string[] {
   if (imageUrls && imageUrls.length > 0) {
     return imageUrls.map((url) => S3_CARTS_URL + url);

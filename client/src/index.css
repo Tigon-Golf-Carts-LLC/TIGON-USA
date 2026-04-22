@@ -102,15 +102,15 @@
   --sidebar: 220 12% 11%;
   --sidebar-foreground: 220 10% 96%;
   --sidebar-border: 220 10% 16%;
-  --sidebar-primary: 350 76% 60%;
+  --sidebar-primary: 350 76% 50%;
   --sidebar-primary-foreground: 0 0% 100%;
   --sidebar-accent: 220 10% 15%;
   --sidebar-accent-foreground: 220 10% 96%;
-  --sidebar-ring: 350 76% 60%;
+  --sidebar-ring: 350 76% 50%;
   --popover: 220 12% 13%;
   --popover-foreground: 220 10% 96%;
   --popover-border: 220 10% 18%;
-  --primary: 350 76% 60%;
+  --primary: 350 76% 50%;
   --primary-foreground: 0 0% 100%;
   --secondary: 220 10% 16%;
   --secondary-foreground: 220 10% 96%;

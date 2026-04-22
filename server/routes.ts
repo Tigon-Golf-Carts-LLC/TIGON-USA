@@ -1,5 +1,6 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
+import { spawn } from "child_process";
 import { registerCatalogRoutes } from "./catalog-routes";
 import { catalogStorage } from "./catalog-storage";
 import {
@@ -235,6 +236,66 @@ export async function registerRoutes(
 
   // Kick off the nightly refresh scheduler
   scheduleNextRefresh();
+
+  // ── Image proxy: resize S3 cart images to WebP for performance ──
+  const imgCache = new Map<string, { buf: Buffer; ts: number }>();
+  const IMG_CACHE_MAX = 300;
+  const ALLOWED_HOST = "s3.amazonaws.com";
+
+  app.get("/api/img", async (req, res) => {
+    const rawUrl = req.query.url as string;
+    const width = Math.min(Number(req.query.w) || 900, 1600);
+    if (!rawUrl) return res.status(400).send("missing url");
+    let parsed: URL;
+    try { parsed = new URL(rawUrl); } catch { return res.status(400).send("invalid url"); }
+    if (parsed.hostname !== ALLOWED_HOST) return res.status(403).send("disallowed host");
+
+    const cacheKey = `${rawUrl}:${width}`;
+    const cached = imgCache.get(cacheKey);
+    if (cached) {
+      res.setHeader("Content-Type", "image/webp");
+      res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+      res.setHeader("X-Cache", "HIT");
+      return res.send(cached.buf);
+    }
+
+    try {
+      const upstream = await fetch(rawUrl);
+      if (!upstream.ok) return res.status(502).send("upstream error");
+      const inputBuf = Buffer.from(await upstream.arrayBuffer());
+
+      const webpBuf = await new Promise<Buffer>((resolve, reject) => {
+        const ff = spawn("ffmpeg", [
+          "-y", "-i", "pipe:0",
+          "-vf", `scale=${width}:-2`,
+          "-f", "webp", "-compression_level", "5", "-quality", "82",
+          "pipe:1",
+        ]);
+        const chunks: Buffer[] = [];
+        ff.stdout.on("data", (c: Buffer) => chunks.push(c));
+        ff.on("close", (code) => {
+          if (code === 0) resolve(Buffer.concat(chunks));
+          else reject(new Error(`ffmpeg exit ${code}`));
+        });
+        ff.stdin.end(inputBuf);
+      });
+
+      // LRU eviction: drop oldest when full
+      if (imgCache.size >= IMG_CACHE_MAX) {
+        const oldest = imgCache.keys().next().value;
+        if (oldest) imgCache.delete(oldest);
+      }
+      imgCache.set(cacheKey, { buf: webpBuf, ts: Date.now() });
+
+      res.setHeader("Content-Type", "image/webp");
+      res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+      res.setHeader("X-Cache", "MISS");
+      res.send(webpBuf);
+    } catch (err) {
+      console.error("[img-proxy]", err);
+      res.redirect(302, rawUrl);
+    }
+  });
 
   app.get("/api/stores", async (_req, res) => {
     try {

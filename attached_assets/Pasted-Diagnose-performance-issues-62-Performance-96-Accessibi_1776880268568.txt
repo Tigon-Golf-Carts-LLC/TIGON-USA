@@ -1,0 +1,400 @@
+Diagnose performance issues
+62
+Performance
+96
+Accessibility
+88
+Best Practices
+100
+SEO
+62
+FCP
++1
+LCP
++2
+TBT
++30
+CLS
++25
+SI
++5
+Performance
+Values are estimated and may vary. The performance score is calculated directly from these metrics.See calculator.
+0–49
+50–89
+90–100
+Final Screenshot
+
+Metrics
+Expand view
+First Contentful Paint
+5.4 s
+Largest Contentful Paint
+7.0 s
+Total Blocking Time
+70 ms
+Cumulative Layout Shift
+0
+Speed Index
+5.8 s
+Captured at Apr 22, 2026, 1:49 PM EDT
+Emulated Moto G Power with Lighthouse 13.0.1
+Single page session
+Initial page load
+Slow 4G throttling
+Using HeadlessChromium 146.0.7680.177 with lr
+View Treemap
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Show audits relevant to:
+
+All
+
+FCP
+
+LCP
+
+TBT
+Insights
+Improve image delivery Est savings of 2,257 KiB
+Reducing the download time of images can improve the perceived load time of the page and LCP. Learn more about optimizing image sizeLCPFCPUnscored
+URL
+Resource Size
+Est Savings
+Amazon Web Services other 
+2,716.0 KiB	2,241.2 KiB
+Denago Nomad XL Scarlet
+<img src="https://s3.amazonaws.com/prod.docs.s3/carts/94d8f438-40f1-703d-fb2b-fc8171…" alt="Denago Nomad XL Scarlet" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-h…" loading="lazy" decoding="async" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" data-testid="img-cart-69e7e001997462982733e999">
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+558.0 KiB
+463.0 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+107.2 KiB
+This image file is larger than it needs to be (1920x1443) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.
+440.4 KiB
+Denago Nomad XL Matte Black
+<img src="https://s3.amazonaws.com/prod.docs.s3/carts/94d8f438-40f1-703d-fb2b-fc8171…" alt="Denago Nomad XL Matte Black" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-h…" loading="lazy" decoding="async" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" data-testid="img-cart-69e8d8a89974629827376c8b">
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+553.6 KiB
+458.6 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+102.8 KiB
+This image file is larger than it needs to be (1920x1443) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.
+437.0 KiB
+Denago Nomad XL White
+<img src="https://s3.amazonaws.com/prod.docs.s3/carts/94d8f438-40f1-703d-fb2b-fc8171…" alt="Denago Nomad XL White" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-h…" loading="lazy" decoding="async" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" data-testid="img-cart-69e7a66b99746298272c7024">
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+551.9 KiB
+456.9 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+101.1 KiB
+This image file is larger than it needs to be (1920x1443) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.
+435.6 KiB
+Denago Nomad XL Scarlet
+<img src="https://s3.amazonaws.com/prod.docs.s3/carts/94d8f438-40f1-703d-fb2b-fc8171…" alt="Denago Nomad XL Scarlet" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-h…" loading="lazy" decoding="async" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" data-testid="img-cart-69e8d9c89974629827379d60">
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+526.8 KiB
+431.8 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+76.0 KiB
+This image file is larger than it needs to be (1920x1443) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.
+415.8 KiB
+Denago Nomad XL Gray
+<img src="https://s3.amazonaws.com/prod.docs.s3/carts/94d8f438-40f1-703d-fb2b-fc8171…" alt="Denago Nomad XL Gray" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-h…" loading="lazy" decoding="async" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" data-testid="img-cart-69e67e52997462982703e03b">
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+525.8 KiB
+430.8 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+75.0 KiB
+This image file is larger than it needs to be (1920x1443) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.
+415.0 KiB
+tigonusa.com 1st party
+75.6 KiB	15.3 KiB
+TIGON USA Golf Cart Showroom
+<img src="/assets/TIGON_USA_hero-BZDfF13x.webp" alt="TIGON USA Golf Cart Showroom" class="w-full h-full object-cover" fetchpriority="high" decoding="sync">
+/assets/TIGON_USA….webp(tigonusa.com)
+75.6 KiB
+15.3 KiB
+Increasing the image compression factor could improve this image's download size.
+15.3 KiB
+Render blocking requests Est savings of 170 ms
+Requests are blocking the page's initial render, which may delay LCP. Deferring or inlining can move these network requests out of the critical path.LCPFCPUnscored
+URL
+Transfer Size
+Duration
+tigonusa.com 1st party
+15.4 KiB	340 ms
+/assets/index-D5eCYFKz.css(tigonusa.com)
+15.4 KiB
+340 ms
+LCP request discovery
+Optimize LCP by making the LCP image discoverable from the HTML immediately, and avoiding lazy-loadingLCPUnscored
+lazy load not applied
+fetchpriority=high applied
+Request is discoverable in initial document
+TIGON USA Golf Cart Showroom
+<img src="/assets/TIGON_USA_hero-BZDfF13x.webp" alt="TIGON USA Golf Cart Showroom" class="w-full h-full object-cover" fetchpriority="high" decoding="sync">
+Network dependency tree
+Avoid chaining critical requests by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load.LCPUnscored
+Maximum critical path latency: 1,674 ms
+Initial Navigation
+https://tigonusa.com - 209 ms, 3.33 KiB
+/assets/index-6QQGdEGm.js(tigonusa.com) - 792 ms, 519.10 KiB
+/api/carts?pageNumber=0&pageSize=16&isNew=true(tigonusa.com) - 1,674 ms, 4.45 KiB
+/api/stores(tigonusa.com) - 1,201 ms, 2.60 KiB
+/api/brands(tigonusa.com) - 1,420 ms, 1.77 KiB
+/api/slug-map(tigonusa.com) - 1,609 ms, 11.63 KiB
+/assets/index-D5eCYFKz.css(tigonusa.com) - 441 ms, 15.41 KiB
+Preconnected origins
+preconnect hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.
+Origin
+Source
+https://fonts.googleapis.com/
+head > link
+<link rel="preconnect" href="https://fonts.googleapis.com">
+https://fonts.gstatic.com/
+head > link
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+https://s3.amazonaws.com/
+head > link
+<link rel="preconnect" href="https://s3.amazonaws.com">
+https://www.googletagmanager.com/
+head > link
+<link rel="preconnect" href="https://www.googletagmanager.com">
+Preconnect candidates
+Add preconnect hints to your most important origins, but try to use no more than 4.
+No additional origins are good candidates for preconnecting
+Use efficient cache lifetimes Est savings of 2,721 KiB
+A long cache lifetime can speed up repeat visits to your page. Learn more about caching.LCPFCPUnscored
+Request
+Cache TTL
+Transfer Size
+Amazon Web Services other 
+2,718 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+None
+558 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+None
+554 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+None
+552 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+None
+527 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+None
+526 KiB
+tigonusa.com 1st party
+3 KiB
+/logo-icon.ico(tigonusa.com)
+4h
+3 KiB
+Optimize DOM size
+LCP breakdown
+3rd parties
+These insights are also available in the Chrome DevTools Performance Panel - record a trace to view more detailed information.
+Diagnostics
+Reduce unused JavaScript Est savings of 192 KiB
+Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. Learn how to reduce unused JavaScript.LCPFCPUnscored
+URL
+Transfer Size
+Est Savings
+Google Tag Manager tag-manager 
+269.4 KiB	123.6 KiB
+/gtm.js?id=GTM-PN5DW55N(www.googletagmanager.com)
+116.3 KiB
+61.8 KiB
+/gtag/js?id=G-2D6M6M9P0L(www.googletagmanager.com)
+153.1 KiB
+61.8 KiB
+tigonusa.com 1st party
+517.2 KiB	68.6 KiB
+/assets/index-6QQGdEGm.js(tigonusa.com)
+517.2 KiB
+68.6 KiB
+Reduce unused CSS Est savings of 11 KiB
+Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. Learn how to reduce unused CSS.LCPFCPUnscored
+URL
+Transfer Size
+Est Savings
+tigonusa.com 1st party
+13.7 KiB	10.6 KiB
+/assets/index-D5eCYFKz.css(tigonusa.com)
+13.7 KiB
+10.6 KiB
+Avoid enormous network payloads Total size was 3,659 KiB
+Large network payloads cost users real money and are highly correlated with long load times. Learn how to reduce payload sizes.Unscored
+URL
+Transfer Size
+Amazon Web Services other 
+2,718.3 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+558.4 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+554.0 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+552.3 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+527.2 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+526.3 KiB
+tigonusa.com 1st party
+596.4 KiB
+/assets/index-6QQGdEGm.js(tigonusa.com)
+519.1 KiB
+/assets/TIGON_USA….webp(tigonusa.com)
+77.3 KiB
+Google Tag Manager tag-manager 
+270.8 KiB
+/gtag/js?id=G-2D6M6M9P0L(www.googletagmanager.com)
+153.8 KiB
+/gtm.js?id=GTM-PN5DW55N(www.googletagmanager.com)
+117.0 KiB
+Google Fonts cdn 
+27.4 KiB
+…v12/LDIoaomQN….woff2(fonts.gstatic.com)
+27.4 KiB
+Avoid long main-thread tasks 8 long tasks found
+User Timing marks and measures 7 user timings
+More information about the performance of your application. These numbers don't directly affect the Performance score.
+Passed audits (14)
+Show
+96
+Accessibility
+These checks highlight opportunities to improve the accessibility of your web app. Automatic detection can only detect a subset of issues and does not guarantee the accessibility of your web app, so manual testing is also encouraged.
+Contrast
+Background and foreground colors do not have a sufficient contrast ratio.
+Low-contrast text is difficult or impossible for many users to read. Learn how to provide sufficient color contrast.
+Failing Elements
+Browse Inventory
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm fo…" data-testid="button-browse-inventory">
+New
+<div class="whitespace-nowrap inline-flex items-center rounded-md border px-2.5 py-0.5…" data-testid="badge-condition-69e8d9c89974629827379d60">
+Call Now
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-mediu…" data-testid="button-call-69e8d9c89974629827379d60">
+New
+<div class="whitespace-nowrap inline-flex items-center rounded-md border px-2.5 py-0.5…" data-testid="badge-condition-69e8d8a89974629827376c8b">
+Call Now
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-mediu…" data-testid="button-call-69e8d8a89974629827376c8b">
+New
+<div class="whitespace-nowrap inline-flex items-center rounded-md border px-2.5 py-0.5…" data-testid="badge-condition-69e7e001997462982733e999">
+Call Now
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-mediu…" data-testid="button-call-69e7e001997462982733e999">
+New
+<div class="whitespace-nowrap inline-flex items-center rounded-md border px-2.5 py-0.5…" data-testid="badge-condition-69e7a66b99746298272c7024">
+Call Now
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-mediu…" data-testid="button-call-69e7a66b99746298272c7024">
+New
+<div class="whitespace-nowrap inline-flex items-center rounded-md border px-2.5 py-0.5…" data-testid="badge-condition-69e67e52997462982703e03b">
+Call Now
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-mediu…" data-testid="button-call-69e67e52997462982703e03b">
+New
+<div class="whitespace-nowrap inline-flex items-center rounded-md border px-2.5 py-0.5…" data-testid="badge-condition-69e676f89974629827015e72">
+Call Now
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-mediu…" data-testid="button-call-69e676f89974629827015e72">
+New
+<div class="whitespace-nowrap inline-flex items-center rounded-md border px-2.5 py-0.5…" data-testid="badge-condition-69e673c99974629827011e4c">
+Call Now
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-mediu…" data-testid="button-call-69e673c99974629827011e4c">
+New
+<div class="whitespace-nowrap inline-flex items-center rounded-md border px-2.5 py-0.5…" data-testid="badge-condition-69e65c7f9974629827fac497">
+Call Now
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-mediu…" data-testid="button-call-69e65c7f9974629827fac497">
+Our experts are standing by to help you find the perfect cart. Call now to lear…
+<p class="text-primary-foreground/80 max-w-xl mx-auto mb-8">
+Ready to Find Your Golf Cart? Our experts are standing by to help you find the…
+<section class="py-16 bg-primary text-primary-foreground">
+USA
+<span class="text-primary">
+TIGON USA Your premier destination for new and used golf carts. Top brands, co…
+<footer class="border-t border-white/10" data-testid="footer" style="background-color: rgb(39, 43, 47);">
+1-844-844-6638
+<a href="tel:1-844-844-6638" class="inline-flex items-center gap-2 text-primary font-semibold text-lg hover:op…" data-testid="link-footer-phone">
+TIGON USA Your premier destination for new and used golf carts. Top brands, co…
+<footer class="border-t border-white/10" data-testid="footer" style="background-color: rgb(39, 43, 47);">
+Apply for 0% Financing →
+<a href="https://tigongolfcarts.com/apply-for-financing/" target="_blank" rel="noopener noreferrer" class="inline-block mt-4 text-sm text-primary hover:underline" data-testid="link-footer-apply-cta">
+TIGON USA Your premier destination for new and used golf carts. Top brands, co…
+<footer class="border-t border-white/10" data-testid="footer" style="background-color: rgb(39, 43, 47);">
+These are opportunities to improve the legibility of your content.
+Best practices
+Identical links have the same purpose.
+These items highlight common accessibility best practices.
+Additional items to manually check (10)
+Show
+These items address areas which an automated testing tool cannot cover. Learn more in our guide on conducting an accessibility review.
+Passed audits (23)
+Show
+Not applicable (35)
+Show
+88
+Best Practices
+User Experience
+Serves images with low resolution
+Image natural dimensions should be proportional to the display size and the pixel ratio to maximize image clarity. Learn how to provide responsive images.
+URL
+Displayed size
+Actual size
+Expected size
+tigonusa.com 1st party
+div.flex > a > div.flex > img.h-7
+<img src="/logo-icon.ico" alt="" class="h-7 w-7" role="presentation">
+/logo-icon.ico(tigonusa.com)
+28 x 28
+32 x 32
+42 x 42
+General
+Browser errors were logged to the console
+Errors logged to the console indicate unresolved problems. They can come from network request failures and other browser concerns. Learn more about this errors in console diagnostic audit
+Source
+Description
+tigonusa.com 1st party
+https://tigonusa.com:1:0
+Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516' violates the following Content Security Policy directive: "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked.
+Issues were logged in the Issues panel in Chrome Devtools
+Issues logged to the Issues panel in Chrome Devtools indicate unresolved problems. They can come from network request failures, insufficient security controls, and other browser concerns. Open up the Issues panel in Chrome DevTools for more details on each issue.
+Issue type
+Content security policy
+/beacon.min.js/v8c78df7…(static.cloudflareinsights.com)
+Missing source maps for large first-party JavaScript
+Source maps translate minified code to the original source code. This helps developers debug in production. In addition, Lighthouse is able to provide further insights. Consider deploying source maps to take advantage of these benefits. Learn more about source maps.Unscored
+URL
+Map URL
+tigonusa.com 1st party
+/assets/index-6QQGdEGm.js(tigonusa.com)
+Large JavaScript file is missing a source map
+Trust and Safety
+Ensure CSP is effective against XSS attacks
+Use a strong HSTS policy
+Ensure proper origin isolation with COOP
+Mitigate DOM-based XSS with Trusted Types
+Passed audits (9)
+Show
+Not applicable (3)
+Hide
+Redirects HTTP traffic to HTTPS
+Make sure that you redirect all HTTP traffic to HTTPS in order to enable secure web features for all your users. Learn more.Unscored
+Mitigate clickjacking with XFO or CSP
+The X-Frame-Options (XFO) header or the frame-ancestors directive in the Content-Security-Policy (CSP) header control where a page can be embedded. These can mitigate clickjacking attacks by blocking some or all sites from embedding the page. Learn more about mitigating clickjacking.Unscored
+Detected JavaScript libraries
+All front-end JavaScript libraries detected on the page. Learn more about this JavaScript library detection diagnostic audit.Unscored
+100
+SEO
+These checks ensure that your page is following basic search engine optimization advice. There are many additional factors Lighthouse does not score here that may affect your search ranking, including performance on Core Web Vitals. Learn more about Google Search Essentials.
+Additional items to manually check (1)
+Hide
+Structured data is valid
+Run these additional validators on your site to check additional SEO best practices.
+Passed audits (9)
+Show
+Not applicable (1)
+Hide
+Document has a valid rel=canonical
