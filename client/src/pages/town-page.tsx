@@ -27,6 +27,7 @@ import { AR_MUN_MAP } from "@/data/ar-municipalities";
 import { CA_MUN_MAP } from "@/data/ca-municipalities";
 import { CO_MUN_MAP } from "@/data/co-municipalities";
 import { HI_MUN_MAP } from "@/data/hi-municipalities";
+import { ID_MUN_MAP } from "@/data/id-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -65,6 +66,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   california: CA_MUN_MAP,
   colorado: CO_MUN_MAP,
   hawaii: HI_MUN_MAP,
+  idaho: ID_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
