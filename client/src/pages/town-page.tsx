@@ -131,6 +131,7 @@ function getMunType(m: MunData): string {
   if (m.cls === "Town") return "Town";
   if (m.cls === "Village") return "Village";
   if (m.cls.includes("Township")) return "Township";
+  if (m.cls === "Neighborhood") return "Neighborhood";
   return "Municipality";
 }
 
