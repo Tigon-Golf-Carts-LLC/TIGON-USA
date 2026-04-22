@@ -45,6 +45,7 @@ import { NM_MUN_MAP } from "@/data/nm-municipalities";
 import { ND_MUN_MAP } from "@/data/nd-municipalities";
 import { OH_MUN_MAP } from "@/data/oh-municipalities";
 import { OK_MUN_MAP } from "@/data/ok-municipalities";
+import { OR_MUN_MAP } from "@/data/or-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -101,6 +102,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   "north-dakota": ND_MUN_MAP,
   ohio: OH_MUN_MAP,
   oklahoma: OK_MUN_MAP,
+  oregon: OR_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
