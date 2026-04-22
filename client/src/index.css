@@ -197,6 +197,14 @@
  */
 @layer utilities {
 
+  /* Dark mode: text-primary must be lighter than --primary (50% L) to achieve
+   * 4.5:1 contrast on dark card bg (~L 0.009) and dark footer bg (~L 0.024).
+   * 68% L gives 6.07:1 on card and 4.87:1 on footer while leaving
+   * bg-primary (buttons) and text-primary-foreground unchanged. */
+  .dark .text-primary {
+    color: hsl(350 76% 68%);
+  }
+
   /* Hide ugly search cancel button in Chrome until we can style it properly */
   input[type="search"]::-webkit-search-cancel-button {
     @apply hidden;

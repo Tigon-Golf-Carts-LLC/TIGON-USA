@@ -53,9 +53,7 @@ export function Footer() {
               <img src="/logo-icon.ico" alt="" className="h-6 w-6" role="presentation" />
               <span className="text-lg font-bold text-white">TIGON <span className="text-primary">USA</span></span>
             </div>
-            <p className="text-sm text-white/50 leading-relaxed">
-              Your premier destination for new and used golf carts. Top brands, competitive pricing, and locations across the East Coast.
-            </p>
+            <p className="text-sm text-white/50 leading-relaxed">Your premier destination for new and used golf carts. Top brands, competitive pricing, and locations across the United States Of America.</p>
           </div>
 
           {/* Quick Links */}

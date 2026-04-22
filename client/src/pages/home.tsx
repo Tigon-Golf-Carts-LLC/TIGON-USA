@@ -205,7 +205,7 @@ export default function Home() {
       <section className="py-16 bg-primary text-primary-foreground">
         <div className="mx-auto max-w-7xl px-4 text-center">
           <h2 className="text-3xl font-bold mb-4">Ready to Find Your Golf Cart?</h2>
-          <p className="text-primary-foreground/80 max-w-xl mx-auto mb-8">
+          <p className="text-primary-foreground/95 max-w-xl mx-auto mb-8">
             Our experts are standing by to help you find the perfect cart. Call now to learn about
             our current inventory, pricing, and financing options.
           </p>
