@@ -1,6 +1,7 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { registerCatalogRoutes } from "./catalog-routes";
+import { catalogStorage } from "./catalog-storage";
 import {
   getAllStateSitemapInfo,
   getStateSitemapBatch,
@@ -548,112 +549,172 @@ export async function registerRoutes(
     return result;
   }
 
+  // ── SITEMAP HELPERS ──────────────────────────────────────────────────────
+  const xmlSend = (res: any, xml: string) => {
+    res.set("Content-Type", "application/xml; charset=utf-8");
+    res.send(xml);
+  };
+  const xmlHeader = `<?xml version="1.0" encoding="UTF-8"?>`;
+  const urlsetNS = `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`;
+  const urlsetClose = `</urlset>`;
+  const makeUrl = (loc: string, mod: string, freq: string, pri: string) =>
+    `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${mod}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${pri}</priority>\n  </url>`;
+
   // ── SITEMAP INDEX ────────────────────────────────────────────────────────
   app.get("/sitemap.xml", (req, res) => {
     const cached = getCached("sitemapIndex");
-    if (cached) {
-      res.set("Content-Type", "application/xml; charset=utf-8");
-      return res.send(cached);
-    }
+    if (cached) return xmlSend(res, cached);
 
     const baseUrl = req.protocol + "://" + req.get("host");
     const today = new Date().toISOString().split("T")[0];
 
-    const subSitemaps: string[] = ["/core-sitemap.xml", "/inventory-sitemap.xml"];
+    const namedSitemaps = [
+      "/pages-sitemap.xml",
+      "/brand-sitemap.xml",
+      "/models-sitemap.xml",
+      "/inventory-sitemap.xml",
+      "/images-sitemap.xml",
+      "/states-sitemap.xml",
+      "/organization-sitemap.xml",
+      "/categories-sitemap.xml",
+      "/tags-sitemap.xml",
+      "/author-sitemap.xml",
+    ];
 
+    const stateSitemaps: string[] = [];
     const stateInfo = getAllStateSitemapInfo();
     for (const { stateSlug, batches } of stateInfo) {
       for (let i = 0; i < batches.length; i++) {
-        subSitemaps.push(`/${stateSlug}-sitemap${i + 1}.xml`);
+        stateSitemaps.push(`/${stateSlug}-sitemap${i + 1}.xml`);
       }
     }
 
-    const xml = buildSitemapIndexXml(baseUrl, subSitemaps, today);
+    const xml = buildSitemapIndexXml(baseUrl, [...namedSitemaps, ...stateSitemaps], today);
     setCache("sitemapIndex", xml);
-    res.set("Content-Type", "application/xml; charset=utf-8");
-    res.send(xml);
+    xmlSend(res, xml);
   });
 
-  // ── CORE PAGES SITEMAP ───────────────────────────────────────────────────
-  app.get("/core-sitemap.xml", (req, res) => {
-    const cached = getCached("sitemapCore");
-    if (cached) {
-      res.set("Content-Type", "application/xml; charset=utf-8");
-      return res.send(cached);
-    }
+  // ── PAGES SITEMAP (core static pages + policies) ──────────────────────────
+  app.get("/pages-sitemap.xml", (req, res) => {
+    const cached = getCached("sitemapPages");
+    if (cached) return xmlSend(res, cached);
 
     const baseUrl = req.protocol + "://" + req.get("host");
     const today = new Date().toISOString().split("T")[0];
 
-    const coreUrls = [
-      "/",
-      "/inventory",
-      "/new-carts",
-      "/used-carts",
-      "/financing",
-      "/location",
-      "/brands",
-      "/brands/denago",
-      "/brands/evolution",
-      "/brands/swift-ev",
-      "/brands/teko-ev",
-      "/brands/tara-ev",
-      "/brands/club-car",
-      "/brands/yamaha",
-      "/brands/ez-go",
-      "/brands/tomberlin",
-      "/brands/icon-ev",
-      "/brands/advanced-ev",
-      "/brands/bintelli",
-      "/brands/jabberwocky",
-      "/brands/deka",
-      "/brands/star-ev",
-      "/brands/epic",
-      "/brands/bennche",
-      "/brands/columbia",
-      "/brands/cushman",
-      "/brands/polaris",
-      "/brands/fairplay",
-      "/policy/terms-of-service",
-      "/policy/privacy-policy",
-      "/policy/return-policy",
-      "/policy/warranty-policy",
-      "/policy/shipping-policy",
-      "/policy/cookie-policy",
-      "/policy/accessibility",
-      "/policy/data-deletion",
-      "/policy/dmca",
-      "/policy/disclaimer",
-      "/policy/anti-spam",
-      "/policy/eeo",
+    const pages: { path: string; freq: string; pri: string }[] = [
+      { path: "/", freq: "daily", pri: "1.0" },
+      { path: "/inventory", freq: "daily", pri: "0.9" },
+      { path: "/new-carts", freq: "daily", pri: "0.9" },
+      { path: "/used-carts", freq: "daily", pri: "0.9" },
+      { path: "/financing", freq: "monthly", pri: "0.8" },
+      { path: "/location", freq: "monthly", pri: "0.8" },
+      { path: "/policy/terms-and-conditions", freq: "yearly", pri: "0.4" },
+      { path: "/policy/return-policy", freq: "yearly", pri: "0.4" },
+      { path: "/policy/privacy-policy", freq: "yearly", pri: "0.4" },
+      { path: "/policy/delivery-policy", freq: "yearly", pri: "0.4" },
+      { path: "/policy/rental-policy", freq: "yearly", pri: "0.4" },
+      { path: "/policy/storage-policy", freq: "yearly", pri: "0.4" },
+      { path: "/policy/publishing-policy", freq: "yearly", pri: "0.4" },
+      { path: "/policy/feedback-policy", freq: "yearly", pri: "0.4" },
+      { path: "/policy/corrections-policy", freq: "yearly", pri: "0.4" },
+      { path: "/policy/diversity-policy", freq: "yearly", pri: "0.4" },
+      { path: "/policy/ethics-policy", freq: "yearly", pri: "0.4" },
+      { path: "/policy/staffing-report", freq: "yearly", pri: "0.4" },
     ];
 
-    let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
-    xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
-    for (const url of coreUrls) {
-      const isHome = url === "/";
-      xml += `  <url>\n`;
-      xml += `    <loc>${baseUrl}${url}</loc>\n`;
-      xml += `    <lastmod>${today}</lastmod>\n`;
-      xml += `    <changefreq>${isHome ? "daily" : "monthly"}</changefreq>\n`;
-      xml += `    <priority>${isHome ? "1.0" : url.startsWith("/brands") ? "0.7" : "0.8"}</priority>\n`;
-      xml += `  </url>\n`;
+    let xml = `${xmlHeader}\n${urlsetNS}\n`;
+    for (const { path, freq, pri } of pages) {
+      xml += makeUrl(`${baseUrl}${path}`, today, freq, pri) + "\n";
     }
-    xml += `</urlset>`;
+    xml += urlsetClose;
 
-    setCache("sitemapCore", xml);
-    res.set("Content-Type", "application/xml; charset=utf-8");
-    res.send(xml);
+    setCache("sitemapPages", xml);
+    xmlSend(res, xml);
+  });
+
+  // Backward-compat redirect for old core-sitemap.xml URL
+  app.get("/core-sitemap.xml", (_req, res) => res.redirect(301, "/pages-sitemap.xml"));
+
+  // ── BRAND SITEMAP (all brand landing pages) ───────────────────────────────
+  app.get("/brand-sitemap.xml", (req, res) => {
+    const cached = getCached("sitemapBrand");
+    if (cached) return xmlSend(res, cached);
+
+    const baseUrl = req.protocol + "://" + req.get("host");
+    const today = new Date().toISOString().split("T")[0];
+
+    const brandPaths = [
+      "/denago", "/evolution", "/swift-ev", "/teko-ev", "/tara-ev",
+      "/icon", "/epic", "/atlas", "/club-car", "/royal", "/cushman",
+      "/coleman", "/columbia", "/star", "/ezgo", "/tomberline",
+      "/yamaha", "/bintelli", "/cricket",
+    ];
+
+    let xml = `${xmlHeader}\n${urlsetNS}\n`;
+    for (const path of brandPaths) {
+      xml += makeUrl(`${baseUrl}${path}`, today, "weekly", "0.8") + "\n";
+    }
+    xml += urlsetClose;
+
+    setCache("sitemapBrand", xml);
+    xmlSend(res, xml);
+  });
+
+  // ── MODELS SITEMAP (brand model detail pages) ─────────────────────────────
+  app.get("/models-sitemap.xml", (req, res) => {
+    const cached = getCached("sitemapModels");
+    if (cached) return xmlSend(res, cached);
+
+    const baseUrl = req.protocol + "://" + req.get("host");
+    const today = new Date().toISOString().split("T")[0];
+
+    const modelPages = [
+      // DENAGO
+      "/denago/ev-city", "/denago/ev-nomad", "/denago/ev-nomad-xl",
+      "/denago/ev-rover-xl", "/denago/ev-rover-xl6", "/denago/ev-rover-xxl",
+      // EVOLUTION
+      "/evolution/classic-2-plus", "/evolution/classic-2-pro",
+      "/evolution/classic-4-plus", "/evolution/classic-4-pro",
+      "/evolution/d3", "/evolution/d3-lifted",
+      "/evolution/d5-maverick-22", "/evolution/d5-maverick-22-plus",
+      "/evolution/d5-maverick-4", "/evolution/d5-maverick-4-plus",
+      "/evolution/d5-maverick-42-plus", "/evolution/d5-maverick-6",
+      "/evolution/d5-maverick-6-plus", "/evolution/d5-ranger-22",
+      "/evolution/d5-ranger-22-plus", "/evolution/d5-ranger-4",
+      "/evolution/d5-ranger-4-plus", "/evolution/d5-ranger-42-plus",
+      "/evolution/d5-ranger-6", "/evolution/d5-ranger-6-plus",
+      "/evolution/carrier-6-plus", "/evolution/carrier-8-plus",
+      "/evolution/d6-max-gt4", "/evolution/d6-max-gt6",
+      "/evolution/d6-max-xt4", "/evolution/d6-max-xt6",
+      "/evolution/forester-4-plus", "/evolution/forester-6-plus",
+      "/evolution/turfman-200", "/evolution/turfman-800", "/evolution/turfman-1000",
+      // SWIFT EV
+      "/swift-ev/mach-4", "/swift-ev/mach-4e",
+      "/swift-ev/mach-6", "/swift-ev/mach-6e",
+      // TEKO EV
+      "/teko-ev/turbolite", "/teko-ev/turbo", "/teko-ev/trophy",
+      "/teko-ev/trophy-plus", "/teko-ev/triumph",
+      // TARA EV
+      "/tara-ev/spirit-air", "/tara-ev/spirit-plus", "/tara-ev/roadster-2",
+      "/tara-ev/roadster-2-plus-2", "/tara-ev/explorer-2-plus-2",
+    ];
+
+    let xml = `${xmlHeader}\n${urlsetNS}\n`;
+    for (const path of modelPages) {
+      xml += makeUrl(`${baseUrl}${path}`, today, "weekly", "0.7") + "\n";
+    }
+    xml += urlsetClose;
+
+    setCache("sitemapModels", xml);
+    xmlSend(res, xml);
   });
 
   // ── INVENTORY SITEMAP (cart detail pages + images) ────────────────────────
   app.get("/inventory-sitemap.xml", async (req, res) => {
     try {
       const cached = getCached("sitemapInventory");
-      if (cached) {
-        res.set("Content-Type", "application/xml; charset=utf-8");
-        return res.send(cached);
-      }
+      if (cached) return xmlSend(res, cached);
 
       const slugMap = await getSlugMap();
       const baseUrl = req.protocol + "://" + req.get("host");
@@ -673,7 +734,7 @@ export async function registerRoutes(
       const escapeXml = (s: string) =>
         s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
 
-      let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
+      let xml = `${xmlHeader}\n`;
       xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n`;
       xml += `        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n`;
 
@@ -705,14 +766,222 @@ export async function registerRoutes(
         xml += `  </url>\n`;
       }
 
-      xml += `</urlset>`;
+      xml += urlsetClose;
       setCache("sitemapInventory", xml);
-      res.set("Content-Type", "application/xml; charset=utf-8");
-      res.send(xml);
+      xmlSend(res, xml);
     } catch (error: any) {
       console.error("Error generating inventory sitemap:", error.message);
       res.status(500).send("Failed to generate sitemap");
     }
+  });
+
+  // ── IMAGES SITEMAP (image attachment sitemap — all cart photos) ───────────
+  app.get("/images-sitemap.xml", async (req, res) => {
+    try {
+      const cached = getCached("sitemapImages");
+      if (cached) return xmlSend(res, cached);
+
+      const slugMap = await getSlugMap();
+      const baseUrl = req.protocol + "://" + req.get("host");
+      const today = new Date().toISOString().split("T")[0];
+
+      const cartsData = await (async () => {
+        const c = getCached("sitemapCarts");
+        if (c) return c;
+        const d = await fetchDMS("/get-carts", { pageNumber: 0, pageSize: 500 });
+        setCache("sitemapCarts", d);
+        return d;
+      })();
+      const carts: any[] = cartsData?.carts || [];
+      const cartById = new Map<string, any>();
+      for (const cart of carts) cartById.set(cart._id, cart);
+
+      const escapeXml = (s: string) =>
+        s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+
+      let xml = `${xmlHeader}\n`;
+      xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n`;
+      xml += `        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n`;
+
+      for (const [slug, cartId] of Object.entries(slugMap.slugToId)) {
+        const cart = cartById.get(cartId as string);
+        const make = cart?.cartType?.make || "";
+        const model = cart?.cartType?.model || "";
+        const color = cart?.cartAttributes?.cartColor || "";
+        const title = [make, model, color].filter(Boolean).join(" ") || "Golf Cart";
+
+        const storedEntry = inventoryStore.get(cartId as string);
+        const images: string[] =
+          storedEntry && storedEntry.imageUrls.length > 0
+            ? storedEntry.imageUrls
+            : cart?.imageUrls || [];
+
+        if (images.length === 0) continue;
+
+        xml += `  <url>\n`;
+        xml += `    <loc>${baseUrl}/golfcart/${slug}</loc>\n`;
+        xml += `    <lastmod>${today}</lastmod>\n`;
+        for (const img of images) {
+          xml += `    <image:image>\n`;
+          xml += `      <image:loc>${escapeXml(S3_BASE + img)}</image:loc>\n`;
+          xml += `      <image:title>${escapeXml(title)}</image:title>\n`;
+          xml += `      <image:caption>${escapeXml(`${title} - TIGON USA Golf Cart Dealership`)}</image:caption>\n`;
+          xml += `    </image:image>\n`;
+        }
+        xml += `  </url>\n`;
+      }
+
+      xml += urlsetClose;
+      setCache("sitemapImages", xml);
+      xmlSend(res, xml);
+    } catch (error: any) {
+      console.error("Error generating images sitemap:", error.message);
+      res.status(500).send("Failed to generate sitemap");
+    }
+  });
+
+  // ── STATES SITEMAP (all 52 state landing pages) ───────────────────────────
+  app.get("/states-sitemap.xml", (req, res) => {
+    const cached = getCached("sitemapStates");
+    if (cached) return xmlSend(res, cached);
+
+    const baseUrl = req.protocol + "://" + req.get("host");
+    const today = new Date().toISOString().split("T")[0];
+
+    const stateSlugs = [
+      "alabama", "alaska", "arizona", "arkansas", "california", "colorado",
+      "connecticut", "delaware", "florida", "georgia", "hawaii", "idaho",
+      "illinois", "indiana", "iowa", "kansas", "kentucky", "louisiana",
+      "maine", "maryland", "massachusetts", "michigan", "minnesota",
+      "mississippi", "missouri", "montana", "nebraska", "nevada",
+      "new-hampshire", "new-jersey", "new-mexico", "new-york",
+      "north-carolina", "north-dakota", "ohio", "oklahoma", "oregon",
+      "pennsylvania", "rhode-island", "south-carolina", "south-dakota",
+      "tennessee", "texas", "utah", "vermont", "virginia", "washington",
+      "west-virginia", "wisconsin", "wyoming",
+      "district-of-columbia", "puerto-rico",
+    ];
+
+    let xml = `${xmlHeader}\n${urlsetNS}\n`;
+    for (const slug of stateSlugs) {
+      xml += makeUrl(`${baseUrl}/${slug}`, today, "monthly", "0.6") + "\n";
+    }
+    xml += urlsetClose;
+
+    setCache("sitemapStates", xml);
+    xmlSend(res, xml);
+  });
+
+  // ── ORGANIZATION SITEMAP (dealership location pages) ──────────────────────
+  app.get("/organization-sitemap.xml", (req, res) => {
+    const cached = getCached("sitemapOrganization");
+    if (cached) return xmlSend(res, cached);
+
+    const baseUrl = req.protocol + "://" + req.get("host");
+    const today = new Date().toISOString().split("T")[0];
+
+    const dealershipSlugs = [
+      "hatfield", "ocean-view", "long-pond", "pocono", "dover",
+      "scranton-wilkes-barre", "raleigh", "south-bend", "gloucester-point",
+      "bayville", "waretown", "orangeburg", "swanton", "lecanto", "rio-grande",
+    ];
+
+    let xml = `${xmlHeader}\n${urlsetNS}\n`;
+    xml += makeUrl(`${baseUrl}/location`, today, "monthly", "0.8") + "\n";
+    for (const slug of dealershipSlugs) {
+      xml += makeUrl(`${baseUrl}/${slug}`, today, "monthly", "0.7") + "\n";
+    }
+    xml += urlsetClose;
+
+    setCache("sitemapOrganization", xml);
+    xmlSend(res, xml);
+  });
+
+  // ── CATEGORIES SITEMAP (catalog category taxonomy pages) ──────────────────
+  app.get("/categories-sitemap.xml", async (req, res) => {
+    try {
+      const cached = getCached("sitemapCategories");
+      if (cached) return xmlSend(res, cached);
+
+      const baseUrl = req.protocol + "://" + req.get("host");
+      const today = new Date().toISOString().split("T")[0];
+
+      let categoryTerms: any[] = [];
+      try {
+        const taxonomy = await catalogStorage.getTaxonomyBySlug("category");
+        if (taxonomy) {
+          categoryTerms = await catalogStorage.getTermsWithCounts(taxonomy.id);
+        }
+      } catch { /* no category taxonomy yet */ }
+
+      let xml = `${xmlHeader}\n${urlsetNS}\n`;
+      xml += makeUrl(`${baseUrl}/new-carts`, today, "daily", "0.9") + "\n";
+      xml += makeUrl(`${baseUrl}/used-carts`, today, "daily", "0.9") + "\n";
+      for (const term of categoryTerms) {
+        if (term.slug) {
+          xml += makeUrl(`${baseUrl}/category/${term.slug}`, today, "weekly", "0.6") + "\n";
+        }
+      }
+      xml += urlsetClose;
+
+      setCache("sitemapCategories", xml);
+      xmlSend(res, xml);
+    } catch (error: any) {
+      console.error("Error generating categories sitemap:", error.message);
+      res.status(500).send("Failed to generate sitemap");
+    }
+  });
+
+  // ── TAGS SITEMAP (catalog tag taxonomy pages) ─────────────────────────────
+  app.get("/tags-sitemap.xml", async (req, res) => {
+    try {
+      const cached = getCached("sitemapTags");
+      if (cached) return xmlSend(res, cached);
+
+      const baseUrl = req.protocol + "://" + req.get("host");
+      const today = new Date().toISOString().split("T")[0];
+
+      let tagTerms: any[] = [];
+      try {
+        const taxonomy = await catalogStorage.getTaxonomyBySlug("post_tag");
+        if (taxonomy) {
+          tagTerms = await catalogStorage.getTermsWithCounts(taxonomy.id);
+        }
+      } catch { /* no tag taxonomy yet */ }
+
+      let xml = `${xmlHeader}\n${urlsetNS}\n`;
+      for (const term of tagTerms) {
+        if (term.slug) {
+          xml += makeUrl(`${baseUrl}/tag/${term.slug}`, today, "weekly", "0.5") + "\n";
+        }
+      }
+      if (tagTerms.length === 0) {
+        xml += makeUrl(`${baseUrl}/inventory`, today, "daily", "0.9") + "\n";
+      }
+      xml += urlsetClose;
+
+      setCache("sitemapTags", xml);
+      xmlSend(res, xml);
+    } catch (error: any) {
+      console.error("Error generating tags sitemap:", error.message);
+      res.status(500).send("Failed to generate sitemap");
+    }
+  });
+
+  // ── AUTHOR SITEMAP (company/brand author page) ────────────────────────────
+  app.get("/author-sitemap.xml", (req, res) => {
+    const cached = getCached("sitemapAuthor");
+    if (cached) return xmlSend(res, cached);
+
+    const baseUrl = req.protocol + "://" + req.get("host");
+    const today = new Date().toISOString().split("T")[0];
+
+    let xml = `${xmlHeader}\n${urlsetNS}\n`;
+    xml += makeUrl(`${baseUrl}/`, today, "daily", "1.0") + "\n";
+    xml += urlsetClose;
+
+    setCache("sitemapAuthor", xml);
+    xmlSend(res, xml);
   });
 
   // ── PER-STATE LOCATION SITEMAPS ──────────────────────────────────────────
