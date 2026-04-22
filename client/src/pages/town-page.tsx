@@ -22,6 +22,7 @@ import { ME_MUN_MAP } from "@/data/me-municipalities";
 import { CT_MUN_MAP } from "@/data/ct-municipalities";
 import { AL_MUN_MAP } from "@/data/al-municipalities";
 import { AK_MUN_MAP } from "@/data/ak-municipalities";
+import { AZ_MUN_MAP } from "@/data/az-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -55,6 +56,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   connecticut: CT_MUN_MAP,
   alabama: AL_MUN_MAP,
   alaska: AK_MUN_MAP,
+  arizona: AZ_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
