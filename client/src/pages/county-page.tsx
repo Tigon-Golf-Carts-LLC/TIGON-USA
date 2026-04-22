@@ -519,63 +519,6 @@ export default function CountyPage() {
         );
       })()}
 
-      {/* All Counties in This State — cross-navigation */}
-      {(() => {
-        const allCounties = Object.values(COUNTY_MAP[stateAbbr] ?? {}).sort((a, b) => a.n.localeCompare(b.n));
-        if (allCounties.length === 0) return null;
-        const countyLabel = (n: string) =>
-          n.endsWith(", City of") ? n.replace(", City of", " City")
-          : n.endsWith(", City") ? n.replace(", City", " City")
-          : n;
-        const suffix =
-          county.s === "LA" ? "Parish"
-          : county.s === "AK" ? "Borough"
-          : county.s === "PR" ? "Municipality"
-          : "County";
-        return (
-          <section className="py-14 px-4 border-t bg-muted/30" id="counties">
-            <div className="max-w-7xl mx-auto">
-              <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-8">
-                <div>
-                  <div className="flex items-center gap-2 mb-2">
-                    <span className="block w-1 h-6 rounded bg-primary" />
-                    <span className="text-xs font-semibold uppercase tracking-widest text-primary">All {suffix}s in {stateName}</span>
-                  </div>
-                  <h2 className="text-2xl font-bold">Browse Other {suffix}s in {stateName}</h2>
-                  <p className="text-muted-foreground mt-1 text-sm">
-                    Select any {suffix.toLowerCase()} to see new and used golf cart inventory near you.
-                  </p>
-                </div>
-                <span className="inline-flex items-center gap-1.5 bg-primary/10 text-primary font-semibold text-sm px-4 py-2 rounded-full shrink-0">
-                  <MapPin className="h-4 w-4" />
-                  {allCounties.length} {suffix}s
-                </span>
-              </div>
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-2">
-                {allCounties.map((c) => {
-                  const isCurrent = c.sl === countyParam;
-                  return (
-                    <a
-                      key={c.sl}
-                      href={`/${stateParam}/${c.sl}`}
-                      rel="follow"
-                      data-testid={`link-county-${c.sl}`}
-                      className={`group flex items-center gap-1.5 rounded-lg border px-3 py-2.5 text-sm font-medium transition-all hover:shadow-sm ${
-                        isCurrent
-                          ? "bg-primary text-primary-foreground border-primary shadow-sm"
-                          : "bg-card hover:bg-primary hover:text-primary-foreground hover:border-primary"
-                      }`}
-                    >
-                      <MapPin className={`h-3 w-3 shrink-0 transition-colors ${isCurrent ? "text-primary-foreground" : "text-primary group-hover:text-primary-foreground"}`} />
-                      <span className="truncate">{countyLabel(c.n)}</span>
-                    </a>
-                  );
-                })}
-              </div>
-            </div>
-          </section>
-        );
-      })()}
 
       {/* Final CTA */}
       <section className="py-14 px-4 bg-primary text-primary-foreground">
