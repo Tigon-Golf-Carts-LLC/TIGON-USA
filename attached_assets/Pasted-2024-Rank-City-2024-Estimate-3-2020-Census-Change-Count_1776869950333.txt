@@ -1,0 +1,905 @@
+2024 Rank	City	2024 Estimate[3]	2020 Census	Change	County
+1	Minneapolis †	428,579	429,954	−0.32%	Hennepin
+2	Saint Paul ††	307,465	311,527	−1.30%	Ramsey
+3	Rochester †	123,624	121,395	+1.84%	Olmsted
+4	Bloomington	88,344	89,987	−1.83%	Hennepin
+5	Duluth †	87,986	86,697	+1.49%	St. Louis
+6	Brooklyn Park	82,893	86,478	−4.15%	Hennepin
+7	Woodbury	80,596	75,102	+7.32%	Washington
+8	Plymouth	78,551	81,026	−3.05%	Hennepin
+9	Lakeville	77,971	69,490	+12.20%	Dakota
+10	Blaine	75,172	70,222	+7.05%	Anoka
+Ramsey
+11	Maple Grove	72,739	70,253	+3.54%	Hennepin
+12	St. Cloud †	72,145	68,881	+4.74%	Stearns
+Benton
+Sherburne
+13	Eagan	67,240	68,855	−2.35%	Dakota
+14	Burnsville	64,864	64,317	+0.85%	Dakota
+15	Coon Rapids	63,807	63,599	+0.33%	Anoka
+16	Eden Prairie	62,905	64,198	−2.01%	Hennepin
+17	Apple Valley	55,272	56,374	−1.95%	Dakota
+18	Edina	53,564	53,494	+0.13%	Hennepin
+19	Minnetonka	52,651	53,781	−2.10%	Hennepin
+20	St. Louis Park	49,899	50,010	−0.22%	Hennepin
+21	Shakopee †	48,401	43,698	+10.76%	Scott
+22	Mankato †	46,459	44,488	+4.43%	Blue Earth
+Nicollet
+Le Sueur
+23	Moorhead †	45,726	44,505	+2.74%	Clay
+24	Cottage Grove	42,760	38,839	+10.10%	Washington
+25	Maplewood	40,142	42,088	−4.62%	Ramsey
+26	Richfield	36,491	36,994	−1.36%	Hennepin
+27	Inver Grove Heights	36,226	35,801	+1.19%	Dakota
+28	Roseville	35,637	36,254	−1.70%	Ramsey
+29	Andover	33,426	32,601	+2.53%	Anoka
+30	Savage	32,896	32,465	+1.33%	Scott
+31	Brooklyn Center	31,755	33,782	−6.00%	Hennepin
+32	Fridley	30,679	29,590	+3.68%	Anoka
+33	Rosemount	30,581	25,650	+19.22%	Dakota
+34	Oakdale	30,441	28,303	+7.55%	Washington
+35	Chaska †	30,167	27,810	+8.48%	Carver
+36	Ramsey	28,999	27,646	+4.89%	Anoka
+37	Prior Lake	28,018	27,617	+1.45%	Scott
+38	Elk River †	27,606	25,835	+6.86%	Sherburne
+39	Shoreview	26,939	26,921	+0.07%	Ramsey
+40	Austin †	26,690	26,174	+1.97%	Mower
+41	Owatonna †	26,626	26,420	+0.78%	Steele
+42	Winona †	26,173	25,948	+0.87%	Winona
+43	Chanhassen	25,746	25,947	−0.77%	Carver
+Hennepin
+44	Faribault †	24,983	24,453	+2.17%	Rice
+45	Farmington	24,464	23,632	+3.52%	Dakota
+46	Otsego	23,875	19,966	+19.58%	Wright
+47	White Bear Lake	23,479	24,883	−5.64%	Ramsey
+Washington
+48	Champlin	23,045	23,919	−3.65%	Hennepin
+49	Lino Lakes	22,774	21,399	+6.43%	Anoka
+50	Hastings †	22,502	22,154	+1.57%	Dakota
+Washington
+51	New Brighton	22,374	23,454	−4.60%	Ramsey
+52	Columbia Heights	22,358	21,973	+1.75%	Anoka
+53	Crystal	22,082	23,330	−5.35%	Hennepin
+54	West St. Paul	21,920	20,615	+6.33%	Dakota
+55	Willmar †	21,892	21,015	+4.17%	Kandiyohi
+56	St. Michael	21,681	18,235	+18.90%	Wright
+57	Northfield	21,316	20,790	+2.53%	Rice
+Dakota
+58	Golden Valley	21,263	22,552	−5.72%	Hennepin
+59	New Hope	20,745	21,986	−5.64%	Hennepin
+60	Forest Lake	20,700	20,611	+0.43%	Washington
+61	South St. Paul	20,590	20,759	−0.81%	Dakota
+62	Sartell	19,979	19,351	+3.25%	Stearns
+Benton
+63	Hopkins	19,462	19,079	+2.01%	Hennepin
+64	Stillwater †	19,386	19,394	−0.04%	Washington
+65	Albert Lea †	18,159	18,492	−1.80%	Freeborn
+66	Anoka †	18,068	17,921	+0.82%	Anoka
+67	Ham Lake	16,905	16,464	+2.68%	Anoka
+68	Red Wing †	16,788	16,547	+1.46%	Goodhue
+69	Hugo	16,765	15,766	+6.34%	Washington
+70	Buffalo †	16,736	16,168	+3.51%	Wright
+71	Hibbing	15,940	16,214	−1.69%	St. Louis
+72	Bemidji †	15,733	14,574	+7.95%	Beltrami
+73	Monticello	15,482	14,455	+7.10%	Wright
+74	Alexandria †	14,914	14,335	+4.04%	Douglas
+75	Hutchinson	14,708	14,599	+0.75%	McLeod
+76	Rogers	14,493	13,295	+9.01%	Hennepin
+77	Brainerd †	14,400	14,395	+0.03%	Crow Wing
+78	Fergus Falls †	14,258	14,119	+0.98%	Otter Tail
+79	Lake Elmo	14,161	11,335	+24.93%	Washington
+80	North Mankato	14,241	14,275	−0.24%	Nicollet
+Blue Earth
+81	Marshall †	13,996	13,628	+2.70%	Lyon
+82	Robbinsdale	13,993	14,646	−4.46%	Hennepin
+83	New Ulm †	13,970	14,120	−1.06%	Brown
+84	Sauk Rapids	13,832	13,862	−0.22%	Benton
+85	Waconia	13,831	13,033	+6.12%	Carver
+86	Worthington †	13,754	13,947	−1.38%	Nobles
+87	Vadnais Heights	13,108	12,912	+1.52%	Ramsey
+88	Big Lake	12,855	11,686	+10.00%	Sherburne
+89	Mounds View	12,841	13,249	−3.08%	Ramsey
+90	North St. Paul	12,644	12,364	+2.26%	Ramsey
+91	Cloquet	12,475	12,568	−0.74%	Carlton
+92	St. Peter †	12,456	12,066	+3.23%	Nicollet
+93	East Bethel	12,288	11,786	+4.26%	Anoka
+94	North Branch	12,258	10,787	+13.64%	Chisago
+95	Victoria	11,937	10,546	+13.19%	Carver
+96	Mendota Heights	11,542	11,744	−1.72%	Dakota
+97	Grand Rapids †	11,244	11,126	+1.06%	Itasca
+98	Cambridge †	10,974	9,611	+14.18%	Isanti
+99	Dayton	10,744	7,262	+47.95%	Hennepin
+Wright
+100	Little Canada	10,590	10,819	−2.12%	Ramsey
+101	Hermantown	10,265	10,221	+0.43%	St. Louis
+102	Fairmont †	10,176	10,487	−2.97%	Martin
+103	Detroit Lakes †	10,033	9,869	+1.66%	Becker
+104	St. Anthony	9,993	9,257	+7.95%	Hennepin
+Ramsey
+105	Arden Hills	9,490	9,939	−4.52%	Ramsey
+106	Oak Grove	9,327	8,929	+4.46%	Anoka
+107	Little Falls †	9,206	9,140	+0.72%	Morrison
+108	Baxter	9,186	8,612	+6.67%	Crow Wing
+109	Minnetrista	9,091	8,262	+10.03%	Hennepin
+110	Waseca †	9,067	9,229	−1.76%	Waseca
+111	Mound	9,031	9,398	−3.91%	Hennepin
+112	East Grand Forks	8,915	9,176	−2.84%	Polk
+113	Thief River Falls †	8,779	8,749	+0.34%	Pennington
+114	Albertville	8,555	7,896	+8.35%	Wright
+115	St. Francis	8,523	8,142	+4.68%	Anoka
+Isanti
+116	Waite Park	8,504	8,341	+1.95%	Stearns
+117	Corcoran	8,378	6,185	+35.46%	Hennepin
+118	Virginia	8,267	8,421	−1.83%	St. Louis
+119	New Prague	8,235	8,162	+0.89%	Scott
+Le Sueur
+120	Orono	8,228	8,315	−1.05%	Hennepin
+121	Mahtomedi	8,199	8,138	+0.75%	Washington
+122	Wyoming	8,173	8,032	+1.76%	Chisago
+123	Shorewood	7,557	7,783	−2.90%	Hennepin
+124	Delano	7,513	6,484	+15.87%	Wright
+125	Isanti	7,493	6,804	+10.13%	Isanti
+126	Belle Plaine	7,444	7,395	+0.66%	Scott
+127	Crookston †	7,269	7,482	−2.85%	Polk
+128	Medina	7,209	6,837	+5.44%	Hennepin
+129	Kasson	7,207	6,851	+5.20%	Dodge
+130	Spring Lake Park	7,083	7,188	−1.46%	Anoka
+Ramsey
+131	St. Joseph	6,992	7,029	−0.53%	Stearns
+132	Stewartville	6,919	6,687	+3.47%	Olmsted
+133	Jordan	6,831	6,656	+2.63%	Scott
+134	Carver	6,810	5,829	+16.83%	Carver
+135	Byron	6,809	6,312	+7.87%	Olmsted
+136	Zimmerman	6,772	6,189	+9.42%	Sherburne
+137	Litchfield †	6,515	6,624	−1.65%	Meeker
+138	Chisago City	5,953	5,558	+7.11%	Chisago
+139	Glencoe †	5,659	5,744	−1.48%	McLeod
+140	Credit River	5,589	5,493	+1.75%	Scott
+141	International Falls †	5,498	5,802	−5.24%	Koochiching
+142	Newport	5,415	3,797	+42.61%	Washington
+143	St. Paul Park	5,381	5,544	−2.94%	Washington
+144	Princeton	5,329	4,819	+10.58%	Mille Lacs
+Sherburne
+145	Lake City	5,306	5,252	+1.03%	Wabasha
+Goodhue
+146	Montevideo †	5,300	5,398	−1.82%	Chippewa
+147	La Crescent	5,257	5,276	−0.36%	Houston
+Winona
+148	Becker	5,252	4,877	+7.69%	Sherburne
+149	North Oaks	5,232	5,272	−0.76%	Ramsey
+150	Elko New Market	5,193	4,846	+7.16%	Scott
+151	Morris †	5,192	5,105	+1.70%	Stevens
+152	Lonsdale	5,066	4,686	+8.11%	Rice
+153	Redwood Falls †	5,038	5,102	−1.25%	Redwood
+Renville
+154	Lindstrom	5,026	4,888	+2.82%	Chisago
+155	Falcon Heights	5,002	5,369	−6.84%	Ramsey
+156	Circle Pines	4,944	5,025	−1.61%	Anoka
+157	Luverne †	4,941	4,946	−0.10%	Rock
+158	Dilworth	4,811	4,612	+4.31%	Clay
+159	Windom †	4,797	4,798	−0.02%	Cottonwood
+160	Rockford	4,796	4,500	+6.58%	Wright
+Hennepin
+161	Watertown	4,774	4,659	+2.47%	Carver
+162	St. James †	4,750	4,793	−0.90%	Watonwan
+163	Sauk Centre	4,682	4,555	+2.79%	Stearns
+164	Oak Park Heights	4,674	4,849	−3.61%	Washington
+165	Chisholm	4,667	4,775	−2.26%	St. Louis
+166	Nowthen	4,565	4,536	+0.64%	Anoka
+167	Park Rapids †	4,381	4,142	+5.77%	Hubbard
+168	Stacy	4,378	1,703	+157.08%	Chisago
+169	Wadena †	4,373	4,325	+1.11%	Wadena
+Otter Tail
+170	Cold Spring	4,326	4,164	+3.89%	Stearns
+171	Wayzata	4,308	4,434	−2.84%	Hennepin
+172	Columbus	4,307	4,159	+3.56%	Anoka
+173	Le Sueur	4,230	4,213	+0.40%	Le Sueur
+Nicollet
+Sibley
+174	Hanover	4,229	3,548	+19.19%	Wright
+Hennepin
+175	Cannon Falls	4,201	4,220	−0.45%	Goodhue
+176	Rice Lake	4,168	4,112	+1.36%	St. Louis
+177	Goodview	4,088	4,158	−1.68%	Winona
+178	St. Charles	4,057	3,990	+1.68%	Winona
+179	Pipestone †	4,034	4,215	−4.29%	Pipestone
+180	Zumbrota	4,013	3,726	+7.70%	Goodhue
+181	Centerville	3,956	3,896	+1.54%	Anoka
+182	Scandia	3,951	3,984	−0.83%	Washington
+183	Grant	3,942	3,966	−0.61%	Washington
+184	Montrose	3,925	3,775	+3.97%	Wright
+185	Melrose	3,911	3,602	+8.58%	Stearns
+186	Pine Island	3,870	3,769	+2.68%	Goodhue
+Olmsted
+187	Pine City †	3,865	3,130	+23.48%	Pine
+188	Bayport	3,785	4,024	−5.94%	Washington
+189	Mora †	3,779	3,665	+3.11%	Kanabec
+190	Norwood Young America	3,774	3,863	−2.30%	Carver
+191	St. Augusta	3,767	3,497	+7.72%	Stearns
+192	Deephaven	3,762	3,899	−3.51%	Hennepin
+193	Independence	3,710	3,755	−1.20%	Hennepin
+194	Long Prairie †	3,710	3,661	+1.34%	Todd
+195	Perham	3,708	3,512	+5.58%	Otter Tail
+196	Montgomery	3,537	3,249	+8.86%	Le Sueur
+197	Plainview	3,498	3,483	+0.43%	Wabasha
+198	Sleepy Eye	3,489	3,452	+1.07%	Brown
+199	Annandale	3,487	3,330	+4.71%	Wright
+200	Two Harbors †	3,456	3,633	−4.87%	Lake
+201	Eveleth	3,415	3,493	−2.23%	St. Louis
+202	Benson †	3,414	3,480	−1.90%	Swift
+203	Rush City	3,353	3,228	+3.87%	Chisago
+204	Eagle Lake	3,333	3,278	+1.68%	Blue Earth
+205	Breckenridge †	3,308	3,430	−3.56%	Wilkin
+206	Jackson †	3,252	3,323	−2.14%	Jackson
+207	Ely	3,214	3,268	−1.65%	St. Louis
+208	Blue Earth †	3,159	3,174	−0.47%	Faribault
+209	Proctor	3,076	3,120	−1.41%	St. Louis
+210	Staples	3,075	2,989	+2.88%	Todd
+Wadena
+211	Empire	3,068	3,177	−3.43%	Dakota
+212	Lexington	3,062	2,248	+36.21%	Anoka
+213	Milaca †	3,060	3,021	+1.29%	Mille Lacs
+214	Chatfield	3,023	2,997	+0.87%	Fillmore
+Olmsted
+215	Moose Lake	3,003	2,789	+7.67%	Carlton
+216	Afton	2,949	2,955	−0.20%	Washington
+217	Dodge Center	2,939	2,844	+3.34%	Dodge
+218	Greenfield	2,908	2,903	+0.17%	Hennepin
+219	Albany	2,874	2,780	+3.38%	Stearns
+220	Mountain Iron	2,847	2,878	−1.08%	St. Louis
+221	Cokato	2,782	2,799	−0.61%	Wright
+222	Caledonia †	2,767	2,847	−2.81%	Houston
+223	Barnesville	2,765	2,759	+0.22%	Clay
+224	Breezy Point	2,750	2,574	+6.84%	Crow Wing
+225	Cohasset	2,723	2,689	+1.26%	Itasca
+226	Roseau †	2,699	2,744	−1.64%	Roseau
+227	Granite Falls †	2,678	2,737	−2.16%	Yellow Medicine
+Chippewa
+228	Foley †	2,666	2,711	−1.66%	Benton
+229	Glenwood †	2,657	2,657	0.00%	Pope
+230	Wabasha †	2,598	2,559	+1.52%	Wabasha
+231	Pelican Rapids	2,594	2,577	+0.66%	Otter Tail
+232	Paynesville	2,586	2,388	+8.29%	Stearns
+233	Mayer	2,534	2,453	+3.30%	Carver
+234	Le Center †	2,528	2,517	+0.44%	Le Sueur
+235	Osseo	2,526	2,688	−6.03%	Hennepin
+236	Lake Crystal	2,485	2,539	−2.13%	Blue Earth
+237	Rockville	2,471	2,382	+3.74%	Stearns
+238	Sandstone	2,466	2,462	+0.16%	Pine
+239	Janesville	2,462	2,421	+1.69%	Waseca
+240	Pequot Lakes	2,462	2,395	+2.80%	Crow Wing
+241	Spring Valley	2,445	2,447	−0.08%	Fillmore
+242	Madelia	2,430	2,396	+1.42%	Watonwan
+243	Crosslake	2,412	2,394	+0.75%	Crow Wing
+244	Wells	2,401	2,410	−0.37%	Faribault
+245	Lauderdale	2,341	2,271	+3.08%	Ramsey
+246	Gaylord †	2,334	2,273	+2.68%	Sibley
+247	Crosby	2,328	2,360	−1.36%	Crow Wing
+248	Arlington	2,314	2,247	+2.98%	Sibley
+249	Olivia †	2,306	2,343	−1.58%	Renville
+250	Excelsior	2,296	2,355	−2.51%	Hennepin
+251	Hawley	2,274	2,219	+2.48%	Clay
+252	Howard Lake	2,247	2,071	+8.50%	Wright
+253	Waverly	2,241	1,900	+17.95%	Wright
+254	Clearwater	2,221	1,922	+15.56%	Wright
+Stearns
+255	Winsted	2,221	2,240	−0.85%	McLeod
+256	Maple Lake	2,214	2,159	+2.55%	Wright
+257	Rice	2,207	1,975	+11.75%	Benton
+258	Aitkin †	2,174	2,168	+0.28%	Aitkin
+259	St. Bonifacius	2,169	2,307	−5.98%	Hennepin
+260	Nisswa	2,156	1,967	+9.61%	Crow Wing
+261	Cologne	2,097	2,047	+2.44%	Carver
+262	Tracy	2,041	2,076	−1.69%	Lyon
+263	Oronoco	2,040	1,802	+13.21%	Olmsted
+264	Eyota	2,025	2,006	+0.95%	Olmsted
+265	Coleraine	1,995	2,006	−0.55%	Itasca
+266	Springfield	1,995	2,027	−1.58%	Brown
+267	Hoyt Lakes	1,988	2,020	−1.58%	St. Louis
+268	Warroad	1,983	1,830	+8.36%	Roseau
+269	Ortonville †	1,970	2,021	−2.52%	Big Stone
+270	Slayton †	1,967	2,013	−2.29%	Murray
+271	Mountain Lake	1,944	1,999	−2.75%	Cottonwood
+272	Blooming Prairie	1,938	1,974	−1.82%	Steele
+Dodge
+273	Long Lake	1,937	1,741	+11.26%	Hennepin
+274	Hinckley	1,918	1,904	+0.74%	Pine
+275	Lester Prairie	1,895	1,894	+0.05%	McLeod
+276	Kenyon	1,872	1,894	−1.16%	Goodhue
+277	Rushford	1,852	1,860	−0.43%	Fillmore
+278	Dundas	1,806	1,712	+5.49%	Rice
+279	Rock Creek	1,778	1,682	+5.71%	Pine
+280	Braham	1,776	1,769	+0.40%	Isanti
+Kanabec
+281	Silver Bay	1,776	1,857	−4.36%	Lake
+282	Waterville	1,763	1,750	+0.74%	Le Sueur
+283	Osakis	1,747	1,771	−1.36%	Douglas
+Todd
+284	Avon	1,742	1,618	+7.66%	Stearns
+285	Lakefield	1,710	1,735	−1.44%	Jackson
+286	Ada †	1,696	1,740	−2.53%	Norman
+287	Canby	1,664	1,695	−1.83%	Yellow Medicine
+288	Lakeland	1,664	1,710	−2.69%	Washington
+289	Gilbert	1,655	1,687	−1.90%	St. Louis
+290	Aurora	1,652	1,678	−1.55%	St. Louis
+291	Maple Plain	1,648	1,743	−5.45%	Hennepin
+292	Spring Park	1,641	1,734	−5.36%	Hennepin
+293	Mapleton	1,639	1,710	−4.15%	Blue Earth
+294	Warren †	1,549	1,605	−3.49%	Marshall
+295	Tonka Bay	1,540	1,442	+6.80%	Hennepin
+296	Richmond	1,521	1,475	+3.12%	Stearns
+297	Dassel	1,520	1,472	+3.26%	Meeker
+298	Lewiston	1,512	1,533	−1.37%	Winona
+299	Madison †	1,488	1,518	−1.98%	Lac qui Parle
+300	New York Mills	1,481	1,294	+14.45%	Otter Tail
+301	Pierz	1,461	1,418	+3.03%	Morrison
+302	Dawson	1,431	1,466	−2.39%	Lac qui Parle
+303	Starbuck	1,419	1,365	+3.96%	Pope
+304	Clara City	1,390	1,423	−2.32%	Chippewa
+305	Winnebago	1,381	1,391	−0.72%	Faribault
+306	Fosston	1,377	1,434	−3.97%	Polk
+307	Babbitt	1,370	1,397	−1.93%	St. Louis
+308	Glyndon	1,369	1,306	+4.82%	Clay
+309	Menahga	1,366	1,340	+1.94%	Wadena
+310	Medford	1,362	1,315	+3.57%	Steele
+311	Hayfield	1,361	1,364	−0.22%	Dodge
+312	Minneota	1,355	1,366	−0.81%	Lyon
+313	Appleton	1,352	1,392	−2.87%	Swift
+314	Medicine Lake	1,343	337	+298.52%	Hennepin
+315	Wheaton †	1,334	1,460	−8.63%	Traverse
+316	Winthrop	1,332	1,332	0.00%	Sibley
+317	Red Lake Falls †	1,327	1,339	−0.90%	Red Lake
+318	Fulda	1,326	1,371	−3.28%	Murray
+319	New London	1,316	1,252	+5.11%	Kandiyohi
+320	Preston †	1,316	1,322	−0.45%	Fillmore
+321	Madison Lake	1,314	1,247	+5.37%	Blue Earth
+322	Frazee	1,310	1,335	−1.87%	Becker
+323	Grand Marais †	1,306	1,337	−2.32%	Cook
+324	Bagley †	1,304	1,285	+1.48%	Clearwater
+325	Royalton	1,280	1,281	−0.08%	Morrison
+Benton
+326	Elbow Lake †	1,276	1,276	0.00%	Grant
+327	Renville	1,271	1,301	−2.31%	Renville
+328	Goodhue	1,244	1,250	−0.48%	Goodhue
+329	Edgerton	1,231	1,258	−2.15%	Pipestone
+330	Fairfax	1,217	1,250	−2.64%	Renville
+331	Mahnomen †	1,216	1,240	−1.94%	Mahnomen
+332	Shafer	1,203	1,142	+5.34%	Chisago
+333	Spring Grove	1,202	1,256	−4.30%	Houston
+334	Adrian	1,198	1,194	+0.34%	Nobles
+335	New Richland	1,189	1,229	−3.25%	Waseca
+336	Grand Meadow	1,155	1,127	+2.48%	Mower
+337	Dellwood	1,147	1,171	−2.05%	Washington
+338	East Gull Lake	1,147	986	+16.33%	Cass
+339	Cottonwood	1,146	1,149	−0.26%	Lyon
+340	Harris	1,142	1,111	+2.79%	Chisago
+341	Elgin	1,139	1,115	+2.15%	Wabasha
+342	Lake Shore	1,123	1,056	+6.34%	Cass
+343	Nicollet	1,114	1,143	−2.54%	Nicollet
+344	Mantorville †	1,110	1,111	−0.09%	Dodge
+345	Wanamingo	1,109	1,113	−0.36%	Goodhue
+346	Tyler	1,102	1,138	−3.16%	Lincoln
+347	Spicer	1,099	1,112	−1.17%	Kandiyohi
+348	Atwater	1,098	1,124	−2.31%	Kandiyohi
+349	Truman	1,069	1,092	−2.11%	Martin
+350	Eden Valley	1,068	1,027	+3.99%	Meeker
+Stearns
+351	Taylors Falls	1,056	1,055	+0.09%	Chisago
+352	Sherburn	1,050	1,058	−0.76%	Martin
+353	Harmony	1,030	1,043	−1.25%	Fillmore
+354	Parkers Prairie	1,029	1,020	+0.88%	Otter Tail
+355	Morristown	1,016	949	+7.06%	Rice
+356	Watkins	1,010	991	+1.92%	Meeker
+357	Lake St. Croix Beach	1,005	1,043	−3.64%	Washington
+358	Scanlon	998	987	+1.11%	Carlton
+359	Hector	994	1,012	−1.78%	Renville
+360	Henderson	988	960	+2.92%	Sibley
+361	Bird Island	986	1,005	−1.89%	Renville
+362	Walker †	982	966	+1.66%	Cass
+363	Houston	970	997	−2.71%	Houston
+364	Le Roy	970	957	+1.36%	Mower
+365	Keewatin	968	984	−1.63%	Itasca
+366	Biwabik	965	961	+0.42%	St. Louis
+367	Carlton †	962	948	+1.48%	Carlton
+368	Nashwauk	961	970	−0.93%	Itasca
+369	Hilltop	956	958	−0.21%	Anoka
+370	Buhl	945	952	−0.74%	St. Louis
+371	Baudette †	935	966	−3.21%	Lake of the Woods
+372	Deer River	930	909	+2.31%	Itasca
+373	Pine River	925	911	+1.54%	Cass
+374	Kimball	919	799	+15.02%	Stearns
+375	Battle Lake	914	857	+6.65%	Otter Tail
+376	Morgan	879	888	−1.01%	Redwood
+377	Mazeppa	869	874	−0.57%	Wabasha
+378	Emily	863	843	+2.37%	Crow Wing
+379	Henning	857	854	+0.35%	Otter Tail
+380	Hancock	856	863	−0.81%	Stevens
+381	Silver Lake	855	866	−1.27%	McLeod
+382	Hallock †	853	906	−5.85%	Kittson
+383	Landfall	843	843	0.00%	Washington
+384	West Concord	842	861	−2.21%	Dodge
+385	Birchwood Village	838	863	−2.90%	Washington
+386	Onamia	830	784	+5.87%	Mille Lacs
+387	Browerville	829	839	−1.19%	Todd
+388	Stockton	829	809	+2.47%	Winona
+389	Isle	827	803	+2.99%	Mille Lacs
+390	Clarkfield	820	852	−3.76%	Yellow Medicine
+391	Blackduck	816	845	−3.43%	Beltrami
+392	Bovey	813	829	−1.93%	Itasca
+393	St. Stephen	812	797	+1.88%	Stearns
+394	Rushford Village	799	790	+1.14%	Fillmore
+395	Raymond	796	782	+1.79%	Kandiyohi
+Chippewa
+396	Gibbon	788	784	+0.51%	Sibley
+397	Kerkhoven	783	805	−2.73%	Swift
+398	Lamberton	781	792	−1.39%	Redwood
+399	Fertile	780	804	−2.99%	Polk
+400	Lilydale	779	809	−3.71%	Dakota
+401	Dover	771	782	−1.41%	Olmsted
+402	Cleveland	769	747	+2.95%	Le Sueur
+403	Elysian	759	708	+7.20%	Le Sueur
+Waseca
+404	Sebeka	753	741	+1.62%	Wadena
+405	Holdingford	746	743	+0.40%	Stearns
+406	Wabasso	745	739	+0.81%	Redwood
+407	Belgrade	742	738	+0.54%	Stearns
+408	Westbrook	734	758	−3.17%	Cottonwood
+409	Walnut Grove	733	751	−2.40%	Redwood
+410	Courtland	724	734	−1.36%	Nicollet
+411	Ottertail	721	629	+14.63%	Otter Tail
+412	Kasota	718	714	+0.56%	Le Sueur
+413	St. Clair	717	750	−4.40%	Blue Earth
+414	Hampton	714	744	−4.03%	Dakota
+415	Lake Park	714	728	−1.92%	Becker
+416	Greenwood	713	726	−1.79%	Hennepin
+417	Lanesboro	712	724	−1.66%	Fillmore
+418	Hoffman	709	698	+1.58%	Grant
+419	Brownton	706	731	−3.42%	McLeod
+420	Mabel	705	716	−1.54%	Fillmore
+421	Adams	700	683	+2.49%	Mower
+422	Twin Valley	697	723	−3.60%	Norman
+423	Welcome	695	710	−2.11%	Martin
+424	Green Isle	694	591	+17.43%	Sibley
+425	Trimont	689	705	−2.27%	Martin
+426	Motley	686	680	+0.88%	Morrison
+Cass
+427	Freeport	685	675	+1.48%	Stearns
+428	Cass Lake	683	675	+1.19%	Cass
+429	Clarks Grove	682	694	−1.73%	Freeborn
+430	Rollingstone	682	678	+0.59%	Winona
+431	Clear Lake	679	641	+5.93%	Sherburne
+432	Lake Benton	678	687	−1.31%	Lincoln
+433	Greenbush	674	682	−1.17%	Roseau
+434	Karlstad	671	710	−5.49%	Kittson
+435	La Prairie	666	660	+0.91%	Itasca
+436	Hills	665	686	−3.06%	Rock
+437	Clarissa	661	661	0.00%	Todd
+438	Minnesota Lake	660	661	−0.15%	Faribault
+Blue Earth
+439	Ellendale	658	676	−2.66%	Steele
+440	Marine on St. Croix	658	664	−0.90%	Washington
+441	Brownsdale	648	633	+2.37%	Mower
+442	Brooten	646	626	+3.19%	Stearns
+Pope
+443	Taconite	642	651	−1.38%	Itasca
+444	Buffalo Lake	641	660	−2.88%	Renville
+445	Center City †	640	629	+1.75%	Chisago
+446	Grove City	634	624	+1.60%	Meeker
+447	Hill City	615	613	+0.33%	Aitkin
+448	Randall	614	607	+1.15%	Morrison
+449	Barnum	610	620	−1.61%	Carlton
+450	Loretto	610	646	−5.57%	Hennepin
+451	Marble	606	610	−0.66%	Itasca
+452	Hendricks	603	616	−2.11%	Lincoln
+453	Sabin	601	619	−2.91%	Clay
+454	Butterfield	597	601	−0.67%	Watonwan
+455	Heron Lake	592	602	−1.66%	Jackson
+456	Evansville	587	603	−2.65%	Douglas
+457	Balaton	585	595	−1.68%	Lyon
+458	McIntosh	581	606	−4.13%	Polk
+459	Foreston	579	559	+3.58%	Mille Lacs
+460	Jasper	579	610	−5.08%	Pipestone
+Rock
+461	Alden	575	583	−1.37%	Freeborn
+462	Stephen	574	592	−3.04%	Marshall
+463	Deerwood	570	526	+8.37%	Crow Wing
+464	Audubon	569	560	+1.61%	Becker
+465	Kandiyohi	565	569	−0.70%	Kandiyohi
+466	Ironton	564	576	−2.08%	Crow Wing
+467	Glenville	558	568	−1.76%	Freeborn
+468	Racine	558	458	+21.83%	Mower
+469	Halstad	551	564	−2.30%	Norman
+470	Bertha	548	560	−2.14%	Todd
+471	Hamburg	548	566	−3.18%	Carver
+472	Brownsville	545	566	−3.71%	Houston
+473	Elmore	545	549	−0.73%	Faribault
+474	Good Thunder	545	560	−2.68%	Blue Earth
+475	Eagle Bend	543	519	+4.62%	Todd
+476	Ivanhoe †	542	560	−3.21%	Lincoln
+477	Ranier	540	569	−5.10%	Koochiching
+478	Minnetonka Beach	537	546	−1.65%	Hennepin
+479	Hokah	535	553	−3.25%	Houston
+480	Pillager	531	507	+4.73%	Cass
+481	Argyle	529	544	−2.76%	Marshall
+482	Littlefork	527	553	−4.70%	Koochiching
+483	Lyle	526	522	+0.77%	Mower
+484	Sunfish Lake	522	522	0.00%	Dakota
+485	Cook	520	534	−2.62%	St. Louis
+486	Floodwood	517	517	0.00%	St. Louis
+487	Franklin	516	493	+4.67%	Renville
+488	Amboy	515	535	−3.74%	Blue Earth
+489	Gem Lake	515	528	−2.46%	Ramsey
+490	Verndale	512	511	+0.20%	Wadena
+491	Willernie	512	515	−0.58%	Washington
+492	Graceville	511	529	−3.40%	Big Stone
+493	Prinsburg	511	520	−1.73%	Kandiyohi
+494	Browns Valley	505	558	−9.50%	Traverse
+495	Brandon	500	501	−0.20%	Douglas
+496	Brewster	500	506	−1.19%	Nobles
+497	Jenkins	500	490	+2.04%	Crow Wing
+498	Claremont	499	513	−2.73%	Dodge
+499	Geneva	499	508	−1.77%	Freeborn
+500	Cosmos	495	507	−2.37%	Meeker
+501	Sacred Heart	494	510	−3.14%	Renville
+502	Ellsworth	487	497	−2.01%	Nobles
+503	Kiester	487	488	−0.20%	Faribault
+504	Rothsay	487	498	−2.21%	Wilkin
+Otter Tail
+505	Carlos	486	497	−2.21%	Douglas
+506	Upsala	481	487	−1.23%	Morrison
+507	Bethel	480	476	+0.84%	Anoka
+508	Pennock	480	479	+0.21%	Kandiyohi
+509	Ashby	472	469	+0.64%	Grant
+510	Ulen	472	476	−0.84%	Clay
+511	Stewart	470	489	−3.89%	McLeod
+512	Lafayette	469	492	−4.67%	Nicollet
+513	Clearbrook	468	464	+0.86%	Clearwater
+514	Sturgeon Lake	468	436	+7.34%	Pine
+515	Altura	465	471	−1.27%	Winona
+516	Randolph	458	466	−1.72%	Dakota
+517	Wrenshall	454	428	+6.07%	Carlton
+518	Fifty Lakes	449	443	+1.35%	Crow Wing
+519	New Germany	448	464	−3.45%	Carver
+520	Danube	447	458	−2.40%	Renville
+521	Miltona	442	431	+2.55%	Douglas
+522	Lynd	435	436	−0.23%	Lyon
+523	Wykoff	430	432	−0.46%	Fillmore
+524	Vermillion	429	441	−2.72%	Dakota
+525	Kellogg	426	453	−5.96%	Wabasha
+526	Tower	421	430	−2.09%	St. Louis
+527	Akeley	418	404	+3.47%	Hubbard
+528	Badger	417	429	−2.80%	Roseau
+529	Milan	416	428	−2.80%	Chippewa
+530	New Auburn	413	411	+0.49%	Sibley
+531	Chokio	411	405	+1.48%	Stevens
+532	Oklee	407	413	−1.45%	Red Lake
+533	Fountain	406	409	−0.73%	Fillmore
+534	Bigfork	403	400	+0.75%	Itasca
+535	Fisher	403	422	−4.50%	Polk
+536	Rose Creek	403	397	+1.51%	Mower
+537	Morton	402	410	−1.95%	Renville
+538	Ogilvie	400	388	+3.09%	Kanabec
+539	Waubun	399	409	−2.44%	Mahnomen
+540	Remer	397	391	+1.53%	Cass
+541	Willow River	396	384	+3.13%	Pine
+542	Alvarado	388	388	0.00%	Marshall
+543	Erskine	387	403	−3.97%	Polk
+544	Herman	386	384	+0.52%	Grant
+545	Hanska	385	382	+0.79%	Brown
+546	Nevis	385	377	+2.12%	Hubbard
+547	Pine Springs	384	377	+1.86%	Washington
+548	Ghent	378	376	+0.53%	Lyon
+549	McGregor	378	384	−1.56%	Aitkin
+550	Barrett	377	366	+3.01%	Grant
+551	Woodland	377	384	−1.82%	Hennepin
+552	Comfrey	376	392	−4.08%	Brown
+Cottonwood
+553	Wood Lake	373	381	−2.10%	Yellow Medicine
+554	Clinton	371	386	−3.89%	Big Stone
+555	New Munich	367	356	+3.09%	Stearns
+556	Round Lake	367	377	−2.65%	Nobles
+557	Rushmore	364	365	−0.27%	Nobles
+558	Underwood	363	356	+1.97%	Otter Tail
+559	Emmons	360	367	−1.91%	Freeborn
+560	Vergas	357	348	+2.59%	Otter Tail
+561	Russell	356	348	+2.30%	Lyon
+562	Bricelyn	350	348	+0.57%	Faribault
+563	Newfolden	343	352	−2.56%	Marshall
+564	St. Marys Point	342	353	−3.12%	Washington
+565	Lancaster	340	364	−6.59%	Kittson
+566	Long Beach	339	338	+0.30%	Pope
+567	Darwin	338	348	−2.87%	Meeker
+568	Jeffers	338	349	−3.15%	Cottonwood
+569	Garfield	337	349	−3.44%	Douglas
+570	Swanville	337	326	+3.37%	Morrison
+Todd
+571	Lowry	335	334	+0.30%	Pope
+572	Finlayson	333	295	+12.88%	Pine
+573	Deer Creek	332	330	+0.61%	Otter Tail
+574	Askov	331	331	0.00%	Pine
+575	Lakeland Shores	330	339	−2.65%	Washington
+576	Cuyuna	327	296	+10.47%	Crow Wing
+577	Wilmont	326	332	−1.81%	Nobles
+578	Dexter	325	324	+0.31%	Mower
+579	Plato	325	329	−1.22%	McLeod
+580	Calumet	324	334	−2.99%	Itasca
+581	Grey Eagle	324	330	−1.82%	Todd
+582	St. Martin	318	312	+1.92%	Stearns
+583	Sanborn	318	323	−1.55%	Redwood
+584	Vernon Center	315	328	−3.96%	Blue Earth
+585	Canton	313	310	+0.97%	Fillmore
+586	Cyrus	312	305	+2.30%	Pope
+587	Hartland	311	321	−3.12%	Freeborn
+588	Buckman	309	307	+0.65%	Morrison
+589	Maynard	304	319	−4.70%	Chippewa
+590	Hollandale	303	308	−1.62%	Freeborn
+591	Hackensack	300	294	+2.04%	Cass
+592	Murdock	298	306	−2.61%	Swift
+593	Ceylon	295	303	−2.64%	Martin
+594	Middle River	294	304	−3.29%	Marshall
+595	Dakota	290	295	−1.69%	Winona
+596	Belview	285	291	−2.06%	Redwood
+597	Hendrum	282	289	−2.42%	Norman
+598	Skyline	282	288	−2.08%	Blue Earth
+599	Granada	281	291	−3.44%	Martin
+600	Nerstrand	278	273	+1.83%	Rice
+601	Plummer	273	276	−1.09%	Red Lake
+602	Beaver Creek	272	280	−2.86%	Rock
+603	Bowlus	271	279	−2.87%	Morrison
+604	Kensington	270	266	+1.50%	Douglas
+605	Chandler	269	279	−3.58%	Murray
+606	Vesta	268	276	−2.90%	Redwood
+607	Backus	266	263	+1.14%	Cass
+608	Gonvick	266	263	+1.14%	Clearwater
+609	Utica	266	266	0.00%	Winona
+610	Wilton	266	263	+1.14%	Beltrami
+611	Eitzen	262	279	−6.09%	Houston
+612	Freeborn	257	264	−2.65%	Freeborn
+613	St. Hilaire	256	273	−6.23%	Pennington
+614	Milroy	254	259	−1.93%	Redwood
+615	Hewitt	250	251	−0.40%	Todd
+616	Hayward	249	252	−1.19%	Freeborn
+617	Kelliher	249	258	−3.49%	Beltrami
+618	Wahkon	249	235	+5.96%	Mille Lacs
+619	Cromwell	246	240	+2.50%	Carlton
+620	Lake Wilson	245	254	−3.54%	Murray
+621	Lake Lillian	243	246	−1.22%	Kandiyohi
+622	Pease	243	238	+2.10%	Mille Lacs
+623	Climax	241	243	−0.82%	Polk
+624	Oslo	239	239	0.00%	Marshall
+625	Hanley Falls	238	243	−2.06%	Yellow Medicine
+626	Echo	235	243	−3.29%	Yellow Medicine
+627	Peterson	227	234	−2.99%	Fillmore
+628	Ostrander	226	231	−2.16%	Fillmore
+629	Villard	224	225	−0.44%	Pope
+630	Donnelly	223	221	+0.90%	Stevens
+631	Gary	223	227	−1.76%	Norman
+632	Pemberton	222	229	−3.06%	Blue Earth
+633	Bigelow	220	227	−3.08%	Nobles
+634	Elrosa	219	213	+2.82%	Stearns
+635	Gilman	219	226	−3.10%	Benton
+636	Dennison	218	223	−2.24%	Goodhue
+Rice
+637	Sobieski	218	210	+3.81%	Morrison
+638	Northrop	217	223	−2.69%	Martin
+639	Ruthton	217	226	−3.98%	Pipestone
+640	Currie	214	224	−4.46%	Murray
+641	Dalton	214	215	−0.47%	Otter Tail
+642	Frost	214	216	−0.93%	Faribault
+643	Storden	214	225	−4.89%	Cottonwood
+644	Orr	213	211	+0.95%	St. Louis
+645	Bluffton	212	210	+0.95%	Otter Tail
+646	Rutledge	212	212	0.00%	Pine
+647	Flensburg	210	216	−2.78%	Morrison
+648	Lewisville	207	204	+1.47%	Watonwan
+649	Beardsley	206	216	−4.63%	Big Stone
+650	Greenwald	205	197	+4.06%	Stearns
+651	Lucan	205	214	−4.21%	Redwood
+652	Ogema	205	208	−1.44%	Becker
+653	Waldorf	203	201	+1.00%	Waseca
+654	Hitterdal	202	199	+1.51%	Clay
+655	Lismore	202	202	0.00%	Nobles
+656	Garrison	201	194	+3.61%	Crow Wing
+657	Okabena	201	203	−0.99%	Jackson
+658	Magnolia	188	196	−4.08%	Rock
+659	Forada	187	170	+10.00%	Douglas
+660	Kingston	187	184	+1.63%	Meeker
+661	Meire Grove	186	180	+3.33%	Stearns
+662	Mendota	185	183	+1.09%	Dakota
+663	Warba	184	168	+9.52%	Itasca
+664	Minnesota City	183	202	−9.41%	Winona
+665	Nelson	183	182	+0.55%	Douglas
+666	South Haven	183	185	−1.08%	Wright
+667	Callaway	180	178	+1.12%	Becker
+668	Tenstrike	180	186	−3.23%	Beltrami
+669	Hardwick	179	189	−5.29%	Rock
+670	Easton	177	177	0.00%	Faribault
+671	Bellechester	175	176	−0.57%	Goodhue
+Wabasha
+672	Shelly	175	179	−2.23%	Norman
+673	Holland	173	178	−2.81%	Pipestone
+674	Kettle River	173	166	+4.22%	Carlton
+675	Watson	173	182	−4.95%	Chippewa
+676	Winger	172	174	−1.15%	Polk
+677	Big Falls	171	175	−2.29%	Koochiching
+678	Grygla	171	180	−5.00%	Marshall
+679	Dent	170	173	−1.73%	Otter Tail
+680	Lake Bronson	170	178	−4.49%	Kittson
+681	Delavan	169	172	−1.74%	Faribault
+682	Felton	169	177	−4.52%	Clay
+683	Palisade	169	162	+4.32%	Aitkin
+684	Wright	169	168	+0.60%	Carlton
+685	Waltham	167	164	+1.83%	Mower
+686	Wendell	167	166	+0.60%	Grant
+687	Kennedy	166	176	−5.68%	Kittson
+688	Elizabeth	165	168	−1.79%	Otter Tail
+689	Campbell	164	164	0.00%	Wilkin
+690	Iona	164	166	−1.20%	Murray
+691	Winton	163	169	−3.55%	St. Louis
+692	Porter	162	166	−2.41%	Yellow Medicine
+693	Steen	162	171	−5.26%	Rock
+694	Longville	158	153	+3.27%	Cass
+695	Grasston	157	154	+1.95%	Kanabec
+696	Roosevelt	156	153	+1.96%	Roseau
+Lake of the Woods
+697	Williams	156	157	−0.64%	Lake of the Woods
+698	Northome	154	155	−0.65%	Koochiching
+699	Zumbro Falls	154	155	−0.65%	Wabasha
+700	Bena	152	143	+6.29%	Cass
+701	Conger	151	153	−1.31%	Freeborn
+702	Kilkenny	151	148	+2.03%	Le Sueur
+703	Clements	148	155	−4.52%	Redwood
+704	Mapleview	148	144	+2.78%	Mower
+705	Kinney	147	152	−3.29%	St. Louis
+706	Millville	144	151	−4.64%	Wabasha
+707	Laporte	142	134	+5.97%	Hubbard
+708	Bellingham	141	148	−4.73%	Lac qui Parle
+709	Blomkest	140	145	−3.45%	Kandiyohi
+710	Boyd	140	141	−0.71%	Lac qui Parle
+711	Meadowlands	140	134	+4.48%	St. Louis
+712	Shevlin	139	137	+1.46%	Clearwater
+713	Coates	136	147	−7.48%	Dakota
+714	Heidelberg	135	137	−1.46%	Le Sueur
+715	Roscoe	134	130	+3.08%	Stearns
+716	Bingham Lake	133	137	−2.92%	Cottonwood
+717	Elkton	132	130	+1.54%	Mower
+718	Erhard	132	132	0.00%	Otter Tail
+719	Miesville	132	138	−4.35%	Dakota
+720	Taunton	132	136	−2.94%	Lyon
+721	Brook Park	131	132	−0.76%	Pine
+722	Twin Lakes	130	134	−2.99%	Freeborn
+723	Hammond	129	130	−0.77%	Wabasha
+724	Chickamaw Beach	128	128	0.00%	Cass
+725	Dunnell	127	133	−4.51%	Martin
+726	Elba	127	129	−1.55%	Winona
+727	Clontarf	126	128	−1.56%	Swift
+728	Odin	124	123	+0.81%	Watonwan
+729	Lastrup	123	120	+2.50%	Morrison
+730	Ormsby	123	118	+4.24%	Watonwan
+Martin
+731	Beaver Bay	122	120	+1.67%	Lake
+732	Burtrum	122	123	−0.81%	Todd
+733	Harding	122	123	−0.81%	Morrison
+734	Wolverton	122	128	−4.69%	Wilkin
+735	Foxhome	121	126	−3.97%	Wilkin
+736	Federal Dam	119	123	−3.25%	Cass
+737	Brooks	117	117	0.00%	Red Lake
+738	Garvin	117	124	−5.65%	Lyon
+739	Brookston	116	118	−1.69%	St. Louis
+740	Marietta	116	116	0.00%	Lac qui Parle
+741	Elmdale	115	114	+0.88%	Morrison
+742	Riverton	115	118	−2.54%	Crow Wing
+743	Trommald	113	99	+14.14%	Crow Wing
+744	Biscay	111	113	−1.77%	McLeod
+745	Woodstock	111	110	+0.91%	Pipestone
+746	Avoca	108	111	−2.70%	Murray
+747	De Graff	108	110	−1.82%	Swift
+748	Effie	107	109	−1.83%	Itasca
+749	Goodridge	107	112	−4.46%	Pennington
+750	Quamba	107	107	0.00%	Kanabec
+751	Iron Junction	106	110	−3.64%	St. Louis
+752	Perley	106	113	−6.19%	Norman
+753	Mentor	103	104	−0.96%	Polk
+754	Odessa	103	103	0.00%	Big Stone
+755	McKinley	102	103	−0.97%	St. Louis
+756	Squaw Lake	102	98	+4.08%	Itasca
+757	Danvers	100	103	−2.91%	Swift
+758	Trosky	100	98	+2.04%	Pipestone
+759	Comstock	99	100	−1.00%	Clay
+760	Millerville	99	100	−1.00%	Douglas
+761	Minneiska	97	97	0.00%	Wabasha
+Winona
+762	Alpha	96	97	−1.03%	Jackson
+763	Sunburg	95	94	+1.06%	Kandiyohi
+764	Alberta	94	94	0.00%	Stevens
+765	Borup	93	96	−3.12%	Norman
+766	St. Anthony	93	91	+2.20%	Stearns
+767	St. Leo	91	93	−2.15%	Yellow Medicine
+768	West Union	91	92	−1.09%	Todd
+769	Beltrami	90	88	+2.27%	Polk
+770	Lengby	89	92	−3.26%	Polk
+771	Georgetown	87	86	+1.16%	Clay
+772	Holt	87	90	−3.33%	Marshall
+773	Holloway	86	87	−1.15%	Swift
+774	Arco	85	87	−2.30%	Lincoln
+775	Revere	85	89	−4.49%	Redwood
+776	Bejou	83	84	−1.19%	Mahnomen
+777	Bruno	83	85	−2.35%	Pine
+778	Darfur	83	84	−1.19%	Watonwan
+779	Fort Ripley	82	84	−2.38%	Crow Wing
+780	Nimrod	82	84	−2.38%	Wadena
+781	Seaforth	82	82	0.00%	Redwood
+782	Turtle River	82	88	−6.82%	Beltrami
+783	Bock	80	78	+2.56%	Mille Lacs
+784	New Trier	80	86	−6.98%	Dakota
+785	Dundee	79	73	+8.22%	Nobles
+786	Zemple	79	78	+1.28%	Itasca
+787	Nielsville	78	78	0.00%	Polk
+788	Viking	78	79	−1.27%	Marshall
+789	Lake Henry	77	72	+6.94%	Stearns
+790	Richville	77	77	0.00%	Otter Tail
+791	Kerrick	76	71	+7.04%	Pine
+792	La Salle	75	79	−5.06%	Watonwan
+793	Solway	72	73	−1.37%	Beltrami
+794	Wanda	72	72	0.00%	Redwood
+795	Dumont	71	75	−5.33%	Traverse
+796	Evan	71	70	+1.43%	Brown
+797	Spring Hill	71	68	+4.41%	Stearns
+798	Clitherall	70	62	+12.90%	Otter Tail
+799	Genola	70	70	0.00%	Morrison
+800	Walters	70	69	+1.45%	Faribault
+801	Whalan	69	67	+2.99%	Fillmore
+802	Strandquist	68	70	−2.86%	Marshall
+803	Taopi	68	61	+11.48%	Mower
+804	Wolf Lake	67	71	−5.63%	Becker
+805	Nassau	66	65	+1.54%	Lac qui Parle
+806	Sargeant	66	63	+4.76%	Mower
+807	Nashua	64	67	−4.48%	Wilkin
+808	Kent	63	65	−3.08%	Wilkin
+809	Manhattan Beach	63	61	+3.28%	Crow Wing
+810	Tamarack	61	62	−1.61%	Aitkin
+811	Tintah	61	67	−8.96%	Traverse
+812	Henriette	60	57	+5.26%	Pine
+813	Kenneth	60	60	0.00%	Rock
+814	Cedar Mills	59	62	−4.84%	Meeker
+815	Vining	59	62	−4.84%	Otter Tail
+816	Ihlen	58	61	−4.92%	Pipestone
+817	St. Rosa	58	58	0.00%	Stearns
+818	Wilder	57	62	−8.06%	Jackson
+819	Farwell	56	56	0.00%	Pope
+820	Halma	56	58	−3.45%	Kittson
+821	Gully	55	59	−6.78%	Polk
+822	Hadley	55	54	+1.85%	Murray
+823	Hatfield	54	53	+1.89%	Pipestone
+824	Dovray	53	58	−8.62%	Murray
+825	Hazel Run	53	55	−3.64%	Yellow Medicine
+826	Mizpah	53	58	−8.62%	Koochiching
+827	Manchester	52	52	0.00%	Freeborn
+828	Leonidas	51	50	+2.00%	St. Louis
+829	St. Vincent	50	57	−12.28%	Kittson
+830	Myrtle	49	47	+4.26%	Freeborn
+831	Norcross	49	52	−5.77%	Grant
+832	Urbank	48	52	−7.69%	Otter Tail
+833	Sedan	46	43	+6.98%	Pope
+834	Westport	46	44	+4.55%	Pope
+835	Delhi	45	46	−2.17%	Redwood
+836	Leonard	43	41	+4.88%	Clearwater
+837	McGrath	41	41	0.00%	Aitkin
+838	Regal	40	43	−6.98%	Kandiyohi
+839	Denham	39	37	+5.41%	Pine
+840	Humboldt	39	41	−4.88%	Kittson
+841	Trail	38	40	−5.00%	Polk
+842	Aldrich	34	35	−2.86%	Wadena
+843	Cobden	32	36	−11.11%	Brown
+844	Doran	30	36	−16.67%	Wilkin
+845	Louisburg	29	31	−6.45%	Lac qui Parle
+846	Strathcona	28	25	+12.00%	Roseau
+847	Correll	27	26	+3.85%	Big Stone
+848	Boy River	24	26	−7.69%	Cass
+849	Johnson	24	24	0.00%	Big Stone
+850	Florence	21	28	−25.00%	Lyon
+851	Hillman	21	23	−8.70%	Morrison
+852	Donaldson	17	20	−15.00%	Kittson
+853	Barry	14	16	−12.50%	Big Stone
+854	Funkley	12	18	−33.33%	Beltrami
+855	Kinbrae	10	10	0.00%	Nobles
