@@ -38,6 +38,7 @@ import { MN_MUN_MAP } from "@/data/mn-municipalities";
 import { MS_MUN_MAP } from "@/data/ms-municipalities";
 import { MO_MUN_MAP } from "@/data/mo-municipalities";
 import { MT_MUN_MAP } from "@/data/mt-municipalities";
+import { NE_MUN_MAP } from "@/data/ne-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -87,6 +88,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   mississippi: MS_MUN_MAP,
   missouri: MO_MUN_MAP,
   montana: MT_MUN_MAP,
+  nebraska: NE_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
