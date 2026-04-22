@@ -54,6 +54,8 @@ import { WA_MUN_MAP } from "@/data/wa-municipalities";
 import { WV_MUN_MAP } from "@/data/wv-municipalities";
 import { WI_MUN_MAP } from "@/data/wi-municipalities";
 import { WY_MUN_MAP } from "@/data/wy-municipalities";
+import { DC_MUN_MAP } from "@/data/dc-municipalities";
+import { PR_MUN_MAP } from "@/data/pr-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -119,6 +121,8 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   "west-virginia": WV_MUN_MAP,
   wisconsin: WI_MUN_MAP,
   wyoming: WY_MUN_MAP,
+  "district-of-columbia": DC_MUN_MAP,
+  "puerto-rico": PR_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {

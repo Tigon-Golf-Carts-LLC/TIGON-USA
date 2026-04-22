@@ -1,0 +1,82 @@
+
+Name	Location	Flag	Coat of Arms	Title	FIPS
+code[7]	Population
+(2020)[8]	Area[9]	Founded	Barrios
+Adjuntas				Town	72001	18,020	66.69 sq mi (172.73 sq km)	1815	List
+Aguada				Town	72003	38,136	30.85 sq mi (79.90 sq km)	1639	List
+Aguadilla				City	72005	55,101	36.53 sq mi (94.61 sq km)	1775	List
+Aguas Buenas				Town	72007	24,223	30.08 sq mi (77.92 sq km)	1838	List
+Aibonito				Town	72009	24,637	31.31 sq mi (81.10 sq km)	1824	List
+Añasco				Town	72011	25,596	39.29 sq mi (101.75 sq km)	1733	List
+Arecibo				City	72013	87,754	125.95 sq mi (326.20 sq km)	1616	List
+Arroyo				Town	72015	15,843	15.01 sq mi (38.87 sq km)	1855	List
+Barceloneta				Town	72017	22,657	18.69 sq mi (48.41 sq km)	1881	List
+Barranquitas				Town	72019	28,983	34.25 sq mi (88.71 sq km)	1803	List
+Bayamón				City	72021	185,187	44.32 sq mi (114.80 sq km)	1772	List
+Cabo Rojo				Town	72023	47,158	70.37 sq mi (182.27 sq km)	1771	List
+Caguas				City	72025	127,244	58.60 sq mi (151.77 sq km)	1775	List
+Camuy				Town	72027	32,827	46.35 sq mi (120.06 sq km)	1807	List
+Canóvanas				Town	72029	42,337	32.87 sq mi (85.12 sq km)	1909	List
+Carolina				City	72031	154,815	45.32 sq mi (117.38 sq km)	1816	List
+Cataño				Town	72033	23,155	4.84 sq mi (12.55 sq km)	1927	List
+Cayey				Town	72035	41,652	51.93 sq mi (134.51 sq km)	1773	List
+Ceiba				Town	72037	11,307	29.04 sq mi (75.20 sq km)	1838	List
+Ciales				Town	72039	16,984	66.53 sq mi (172.31 sq km)	1820	List
+Cidra				Town	72041	39,970	36.02 sq mi (93.29 sq km)	1809	List
+Coamo				Town	72043	34,668	78.10 sq mi (202.27 sq km)	1579	List
+Comerío				Town	72045	18,883	28.40 sq mi (73.56 sq km)	1826	List
+Corozal				Town	72047	34,571	42.57 sq mi (110.26 sq km)	1795	List
+Culebra				Town	72049	1,792	11.62 sq mi (30.10 sq km)	1880	List
+Dorado				Town	72051	35,879	23.09 sq mi (59.80 sq km)	1842	List
+Fajardo				Town	72053	32,124	29.86 sq mi (77.34 sq km)	1772	List
+Florida				Town	72054	11,692	15.21 sq mi (39.39 sq km)	1971	List
+Guánica				Town	72055	13,787	37.05 sq mi (95.96 sq km)	1914	List
+Guayama				Town	72057	36,614	64.99 sq mi (168.32 sq km)	1736	List
+Guayanilla				Town	72059	17,784	42.27 sq mi (109.48 sq km)	1833	List
+Guaynabo				City	72061	89,780	27.58 sq mi (71.43 sq km)	1769	List
+Gurabo				Town	72063	40,622	27.89 sq mi (72.23 sq km)	1815	List
+Hatillo				Town	72065	38,486	41.78 sq mi (108.21 sq km)	1823	List
+Hormigueros				Town	72067	15,654	11.34 sq mi (29.37 sq km)	1874	List
+Humacao				City	72069	50,896	44.75 sq mi (115.90 sq km)	1722	List
+Isabela				Town	72071	42,943	55.30 sq mi (143.23 sq km)	1819	List
+Jayuya				Town	72073	14,779	44.53 sq mi (115.33 sq km)	1911	List
+Juana Díaz				Town	72075	46,538	60.28 sq mi (156.12 sq km)	1798	List
+Juncos				Town	72077	37,012	26.49 sq mi (68.61 sq km)	1797	List
+Lajas				Town	72079	23,334	59.95 sq mi (159.15 sq km)	1883	List
+Lares				Town	72081	28,105	61.45 sq mi (159.15 sq km)	1827	List
+Las Marías				Town	72083	8,874	46.36 sq mi (120.07 sq km)	1871	List
+Las Piedras				Town	72085	35,180	33.88 sq mi (87.75 sq km)	1773	List
+Loíza				Town	72087	23,693	19.37 sq mi (50.17 sq km)	1719	List
+Luquillo				Town	72089	17,781	25.81 sq mi (66.85 sq km)	1797	List
+Manatí				Town	72091	39,492	46.13 sq mi (119.48 sq km)	1738	List
+Maricao				Town	72093	4,755	36.62 sq mi (94.85 sq km)	1874	List
+Maunabo				Town	72095	10,589	21.07 sq mi (54.57 sq km)	1799	List
+Mayagüez				City	72097	73,077	77.65 sq mi (201.11 sq km)	1760	List
+Moca				Town	72099	37,460	50.34 sq mi (130.38 sq km)	1772	List
+Morovis				Town	72101	28,727	38.87 sq mi (100.67 sq km)	1818	List
+Naguabo				Town	72103	23,386	51.66 sq mi (133.80 sq km)	1821	List
+Naranjito				Town	72105	29,241	27.40 sq mi (70.97 sq km)	1824	List
+Orocovis				Town	72107	21,434	63.62 sq mi (164.78 sq km)	1825	List
+Patillas				Town	72109	15,985	46.7 sq mi (120.95 sq km)	1811	List
+Peñuelas				Town	72111	20,399	44.62 sq mi (115.57 sq km)	1793	List
+Ponce				City	72113	137,491	114.76 sq mi (297.23 sq km)	1692	List
+Quebradillas				Town	72115	23,638	22.68 sq mi (58.74 sq km)	1823	List
+Rincón				Town	72117	15,187	14.29 sq mi (37.01 sq km)	1771	List
+Río Grande				Town	72119	47,060	60.62 sq mi (157.01 sq km)	1840	List
+Sabana Grande				Town	72121	22,729	35.83 sq mi (92.80 sq km)	1813	List
+Salinas				Town	72123	25,789	69.37 sq mi (179.67 sq km)	1851	List
+San Germán				Town	72125	31,879	54.50 sq mi (141.15 sq km)	1573	List
+San Juan				City	72127	342,259	47.85 sq mi (123.93 sq km)	1519[10]	List
+San Lorenzo				Town	72129	37,693	53.11 sq mi (137.55 sq km)	1811	List
+San Sebastián				Town	72131	39,345	70.42 sq mi (182.39 sq km)	1752	List
+Santa Isabel				Town	72133	20,281	34.02 sq mi (88.119 sq km)	1842	List
+Toa Alta				City	72135	66,852	27.02 sq mi (69.98 sq km)	1751	List
+Toa Baja				City	72137	75,293	23.24 sq mi (60.19 sq km)	1745	List
+Trujillo Alto				City	72139	67,740	20.76 sq mi (53.77 sq km)	1801	List
+Utuado				Town	72141	28,287	113.53 sq mi (294.04 sq km)	1739	List
+Vega Alta				Town	72143	35,395	27.73 sq mi (71.82 sq km)	1775	List
+Vega Baja				City	72145	54,414	45.86 sq mi (118.78 sq km)	1776	List
+Vieques				Town	72147	8,249	50.77 sq mi (131.49 sq km)	1852	List
+Villalba				Town	72149	22,093	35.64 sq mi (92.31 sq km)	1917	List
+Yabucoa				Town	72151	30,412	55.21 sq mi (142.99 sq km)	1793	List
+Yauco				Town	72153	34,172	68.19 sq mi (176.61 sq km)	1756	List
