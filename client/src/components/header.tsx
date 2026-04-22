@@ -61,7 +61,7 @@ export function Header() {
         <div className="flex h-16 items-center justify-between gap-4">
           <Link href="/" data-testid="link-home">
             <div className="flex items-center gap-2">
-              <img src="/logo-icon.ico" alt="TIGON USA" className="h-7 w-7" />
+              <img src="/logo-icon.ico" alt="" className="h-7 w-7" role="presentation" />
               <span className="text-xl font-bold tracking-tight">
                 TIGON <span className="text-primary">USA</span>
               </span>

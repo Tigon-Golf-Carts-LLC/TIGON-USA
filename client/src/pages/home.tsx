@@ -9,7 +9,7 @@ import { CartCard, CartCardSkeleton } from "@/components/cart-card";
 import type { CartsResponse, Store } from "@shared/schema";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import { DEALERSHIPS } from "@/data/dealerships";
-import heroBg from "@assets/TIGON_USA_1770662360553.png";
+import heroBg from "@assets/TIGON_USA_hero.webp";
 
 function getDealerSlug(store: Store): string | undefined {
   const city = store.address.city?.toLowerCase().trim() ?? "";
@@ -98,7 +98,7 @@ export default function Home() {
                 <div className="inline-flex items-center justify-center w-10 h-10 rounded-md bg-primary/10">
                   <item.icon className="h-5 w-5 text-primary" />
                 </div>
-                <h3 className="text-sm font-semibold">{item.label}</h3>
+                <p className="text-sm font-semibold">{item.label}</p>
                 <p className="text-xs text-muted-foreground">{item.desc}</p>
               </div>
             ))}

@@ -50,7 +50,7 @@ export function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <img src="/logo-icon.ico" alt="TIGON USA" className="h-6 w-6" />
+              <img src="/logo-icon.ico" alt="" className="h-6 w-6" role="presentation" />
               <span className="text-lg font-bold text-white">TIGON <span className="text-primary">USA</span></span>
             </div>
             <p className="text-sm text-white/50 leading-relaxed">
@@ -228,13 +228,13 @@ export function Footer() {
 
         {/* ── COPYRIGHT ── */}
         <div className="pt-5 text-center">
-          <p className="text-xs text-white/40">
+          <p className="text-xs text-white/60">
             Copyright &copy; {new Date().getFullYear()} &ndash;{" "}
             <a
               href="https://tigongolfcarts.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-primary hover:underline"
+              className="text-white/80 hover:text-white underline underline-offset-2 transition-colors"
             >
               Tigon Golf Carts
             </a>{" "}
