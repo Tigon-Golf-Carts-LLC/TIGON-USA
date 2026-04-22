@@ -1,9 +1,11 @@
 import { Link, useLocation } from "wouter";
-import { Phone, Menu, X, Sun, Moon, ChevronDown } from "lucide-react";
+import { Phone, Menu, X, Sun, Moon, ChevronDown, CreditCard } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useTheme } from "@/components/theme-provider";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import { useState, useRef, useEffect } from "react";
+
+const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
 
 const brandLinks = [
   { href: "/atlas", label: "ATLAS" },
@@ -191,6 +193,21 @@ export function Header() {
                 ))}
               </div>
             )}
+
+            <div className="border-t pt-3 mt-2 space-y-2">
+              <a href={PHONE_TEL} className="block" data-testid="nav-mobile-call">
+                <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground gap-2">
+                  <Phone className="h-4 w-4" />
+                  Call Now — {PHONE_NUMBER}
+                </Button>
+              </a>
+              <a href={APPLY_URL} target="_blank" rel="noopener noreferrer" className="block" data-testid="nav-mobile-apply">
+                <Button variant="outline" className="w-full gap-2">
+                  <CreditCard className="h-4 w-4" />
+                  Apply For 0% Financing
+                </Button>
+              </a>
+            </div>
           </div>
         </div>
       )}
