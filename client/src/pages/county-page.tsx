@@ -16,6 +16,7 @@ import { GA_MUN_MAP } from "@/data/ga-municipalities";
 import { FL_MUN_MAP } from "@/data/fl-municipalities";
 import { MD_MUN_MAP } from "@/data/md-municipalities";
 import { NY_MUN_MAP } from "@/data/ny-municipalities";
+import { RI_MUN_MAP } from "@/data/ri-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -404,6 +405,7 @@ export default function CountyPage() {
           florida: FL_MUN_MAP,
           maryland: MD_MUN_MAP,
           "new-york": NY_MUN_MAP,
+          "rhode-island": RI_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];
