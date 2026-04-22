@@ -54,6 +54,7 @@ import { UT_MUN_MAP } from "@/data/ut-municipalities";
 import { WA_MUN_MAP } from "@/data/wa-municipalities";
 import { WV_MUN_MAP } from "@/data/wv-municipalities";
 import { WI_MUN_MAP } from "@/data/wi-municipalities";
+import { WY_MUN_MAP } from "@/data/wy-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -524,6 +525,7 @@ export default function CountyPage() {
           washington: WA_MUN_MAP,
           "west-virginia": WV_MUN_MAP,
           wisconsin: WI_MUN_MAP,
+          wyoming: WY_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];
