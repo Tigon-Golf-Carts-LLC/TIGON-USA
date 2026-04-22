@@ -13,6 +13,7 @@ import { NC_MUN_MAP } from "@/data/nc-municipalities";
 import { SC_MUN_MAP } from "@/data/sc-municipalities";
 import { GA_MUN_MAP } from "@/data/ga-municipalities";
 import { FL_MUN_MAP } from "@/data/fl-municipalities";
+import { MD_MUN_MAP } from "@/data/md-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -37,6 +38,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   "south-carolina": SC_MUN_MAP,
   georgia: GA_MUN_MAP,
   florida: FL_MUN_MAP,
+  maryland: MD_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
