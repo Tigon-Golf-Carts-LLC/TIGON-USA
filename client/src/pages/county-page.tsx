@@ -27,6 +27,7 @@ import { AZ_MUN_MAP } from "@/data/az-municipalities";
 import { AR_MUN_MAP } from "@/data/ar-municipalities";
 import { CA_MUN_MAP } from "@/data/ca-municipalities";
 import { CO_MUN_MAP } from "@/data/co-municipalities";
+import { HI_MUN_MAP } from "@/data/hi-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -426,6 +427,7 @@ export default function CountyPage() {
           arkansas: AR_MUN_MAP,
           california: CA_MUN_MAP,
           colorado: CO_MUN_MAP,
+          hawaii: HI_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];
