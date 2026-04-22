@@ -1,7 +1,7 @@
 export const PHONE_NUMBER = "1-844-844-6638";
 export const PHONE_TEL = "tel:1-844-844-6638";
 export const S3_CARTS_URL = "https://s3.amazonaws.com/prod.docs.s3/carts/";
-export const COMING_SOON_IMAGE = "https://tigongolfcarts.com/wp-content/uploads/2024/11/TIGON-GOLF-CARTS-IMAGES-COMING-SOON.jpg";
+export const COMING_SOON_IMAGE = "/assets/cart-coming-soon.svg";
 
 export const STATE_ABBREVIATIONS: Record<string, string> = {
   "Pennsylvania": "PA",
@@ -59,16 +59,6 @@ export function getCartImageUrl(imageUrls: string[] | null | undefined): string 
   return COMING_SOON_IMAGE;
 }
 
-export function getProxiedImageUrl(
-  imageUrls: string[] | null | undefined,
-  width = 900
-): string {
-  if (imageUrls && imageUrls.length > 0) {
-    const s3Url = S3_CARTS_URL + imageUrls[0];
-    return `/api/img?url=${encodeURIComponent(s3Url)}&w=${width}`;
-  }
-  return COMING_SOON_IMAGE;
-}
 
 export function getAllCartImages(imageUrls: string[] | null | undefined): string[] {
   if (imageUrls && imageUrls.length > 0) {

@@ -3,7 +3,7 @@ import { Link } from "wouter";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
-import { formatPrice, getAllCartImages, buildCartTitle } from "@/lib/constants";
+import { formatPrice, getAllCartImages, buildCartTitle, COMING_SOON_IMAGE } from "@/lib/constants";
 import type { Cart } from "@shared/schema";
 
 interface RelatedProductsProps {
@@ -69,7 +69,7 @@ export function RelatedProducts({ productId, limit = 4 }: RelatedProductsProps) 
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     onError={(e) => {
                       (e.currentTarget as HTMLImageElement).src =
-                        "https://tigongolfcarts.com/wp-content/uploads/2024/11/TIGON-GOLF-CARTS-IMAGES-COMING-SOON.jpg";
+                        COMING_SOON_IMAGE;
                     }}
                   />
                   <div className="absolute top-1.5 left-1.5">
