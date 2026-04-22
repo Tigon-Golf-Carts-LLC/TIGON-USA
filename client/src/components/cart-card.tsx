@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import type { Cart } from "@shared/schema";
-import { formatPrice, getProxiedImageUrl, buildCartTitle, PHONE_TEL } from "@/lib/constants";
+import { formatPrice, getCartImageUrl, buildCartTitle, PHONE_TEL } from "@/lib/constants";
 import { useState } from "react";
 
 interface CartCardProps {
@@ -37,7 +37,7 @@ export function CartCard({ cart, slug }: CartCardProps) {
 
   const imageUrl = imageError
     ? "https://tigongolfcarts.com/wp-content/uploads/2024/11/TIGON-GOLF-CARTS-IMAGES-COMING-SOON.jpg"
-    : getProxiedImageUrl(cart.imageUrls, 900);
+    : getCartImageUrl(cart.imageUrls);
 
   const cartUrl = slug ? `/golfcart/${slug}` : `/golfcart/${cart._id}`;
 
