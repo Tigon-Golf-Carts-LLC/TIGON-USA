@@ -24,6 +24,7 @@ import { CT_MUN_MAP } from "@/data/ct-municipalities";
 import { AL_MUN_MAP } from "@/data/al-municipalities";
 import { AK_MUN_MAP } from "@/data/ak-municipalities";
 import { AZ_MUN_MAP } from "@/data/az-municipalities";
+import { AR_MUN_MAP } from "@/data/ar-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -420,6 +421,7 @@ export default function CountyPage() {
           alabama: AL_MUN_MAP,
           alaska: AK_MUN_MAP,
           arizona: AZ_MUN_MAP,
+          arkansas: AR_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];
