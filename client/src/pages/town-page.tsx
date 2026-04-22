@@ -25,6 +25,7 @@ import { AK_MUN_MAP } from "@/data/ak-municipalities";
 import { AZ_MUN_MAP } from "@/data/az-municipalities";
 import { AR_MUN_MAP } from "@/data/ar-municipalities";
 import { CA_MUN_MAP } from "@/data/ca-municipalities";
+import { CO_MUN_MAP } from "@/data/co-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -61,6 +62,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   arizona: AZ_MUN_MAP,
   arkansas: AR_MUN_MAP,
   california: CA_MUN_MAP,
+  colorado: CO_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
