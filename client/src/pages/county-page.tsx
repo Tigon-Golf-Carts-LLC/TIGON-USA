@@ -40,6 +40,7 @@ import { MS_MUN_MAP } from "@/data/ms-municipalities";
 import { MO_MUN_MAP } from "@/data/mo-municipalities";
 import { MT_MUN_MAP } from "@/data/mt-municipalities";
 import { NE_MUN_MAP } from "@/data/ne-municipalities";
+import { NV_MUN_MAP } from "@/data/nv-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -496,6 +497,7 @@ export default function CountyPage() {
           missouri: MO_MUN_MAP,
           montana: MT_MUN_MAP,
           nebraska: NE_MUN_MAP,
+          nevada: NV_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];
