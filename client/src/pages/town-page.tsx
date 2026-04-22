@@ -43,6 +43,7 @@ import { NV_MUN_MAP } from "@/data/nv-municipalities";
 import { NH_MUN_MAP } from "@/data/nh-municipalities";
 import { NM_MUN_MAP } from "@/data/nm-municipalities";
 import { ND_MUN_MAP } from "@/data/nd-municipalities";
+import { OH_MUN_MAP } from "@/data/oh-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -97,6 +98,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   "new-hampshire": NH_MUN_MAP,
   "new-mexico": NM_MUN_MAP,
   "north-dakota": ND_MUN_MAP,
+  ohio: OH_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
