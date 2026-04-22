@@ -45,6 +45,7 @@ import { NH_MUN_MAP } from "@/data/nh-municipalities";
 import { NM_MUN_MAP } from "@/data/nm-municipalities";
 import { ND_MUN_MAP } from "@/data/nd-municipalities";
 import { OH_MUN_MAP } from "@/data/oh-municipalities";
+import { OK_MUN_MAP } from "@/data/ok-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -506,6 +507,7 @@ export default function CountyPage() {
           "new-mexico": NM_MUN_MAP,
           "north-dakota": ND_MUN_MAP,
           ohio: OH_MUN_MAP,
+          oklahoma: OK_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];
