@@ -32,6 +32,7 @@ import { ID_MUN_MAP } from "@/data/id-municipalities";
 import { IL_MUN_MAP } from "@/data/il-municipalities";
 import { IN_MUN_MAP } from "@/data/in-municipalities";
 import { IA_MUN_MAP } from "@/data/ia-municipalities";
+import { KS_MUN_MAP } from "@/data/ks-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -480,6 +481,7 @@ export default function CountyPage() {
           illinois: IL_MUN_MAP,
           indiana: IN_MUN_MAP,
           iowa: IA_MUN_MAP,
+          kansas: KS_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];

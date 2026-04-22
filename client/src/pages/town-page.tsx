@@ -31,6 +31,7 @@ import { ID_MUN_MAP } from "@/data/id-municipalities";
 import { IL_MUN_MAP } from "@/data/il-municipalities";
 import { IN_MUN_MAP } from "@/data/in-municipalities";
 import { IA_MUN_MAP } from "@/data/ia-municipalities";
+import { KS_MUN_MAP } from "@/data/ks-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -73,6 +74,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   illinois: IL_MUN_MAP,
   indiana: IN_MUN_MAP,
   iowa: IA_MUN_MAP,
+  kansas: KS_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
