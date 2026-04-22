@@ -1,0 +1,108 @@
+
+Background and foreground colors do not have a sufficient contrast ratio.
+Low-contrast text is difficult or impossible for many users to read. Learn how to provide sufficient color contrast.
+Failing Elements
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e8d9c89974629827379d60">
+New Street Legal Electric Denago Nomad XL Scarlet 2026 4 Passenger MSRP $8,99…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e8d9c89974629827379d60">
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e8d8a89974629827376c8b">
+New Street Legal Electric Denago Nomad XL Matte Black 2026 4 Passenger MSRP $…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e8d8a89974629827376c8b">
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e7e001997462982733e999">
+New Street Legal Electric Denago Nomad XL Scarlet 2026 4 Passenger MSRP $8,99…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e7e001997462982733e999">
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e7a66b99746298272c7024">
+New Street Legal Electric Denago Nomad XL White 2026 4 Passenger MSRP $8,995.…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e7a66b99746298272c7024">
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e67e52997462982703e03b">
+New Street Legal Electric Denago Nomad XL Gray 2026 4 Passenger MSRP $8,995.0…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e67e52997462982703e03b">
+$10,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e676f89974629827015e72">
+New Street Legal Electric Denago Rover XL Matte Black 2026 4 Passenger MSRP $…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e676f89974629827015e72">
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e673c99974629827011e4c">
+New Street Legal Electric Denago Nomad XL Gray 2026 4 Passenger MSRP $8,995.0…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e673c99974629827011e4c">
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e65c7f9974629827fac497">
+New Street Legal Electric Denago Nomad XL Matte Black 2026 4 Passenger MSRP $…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e65c7f9974629827fac497">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Hatfield 2333 Bethlehem Pike Hatfield, Pennsylvania 19440 View Location
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T1">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Ocean View 101 NJ-50 Ocean View, New Jersey 08230 View Location
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T2">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Long Pond 4738 PA-115 Long Pond, Pennsylvania 18334 View Location
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T3">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Dover 5158 N Dupont Hwy Dover, Delaware 19901 View Location
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T4">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Scranton 1225 N. Keyser Ave #2 Scranton, Pennsylvania 18504 View Locat…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T5">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Raleigh 2700 South Wilmington Street Raleigh, North Carolina 27603 Vie…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T6">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon South Bend 52129 State Highway 933 South Bend, Indiana 46637 View Loca…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T7">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Gloucester Point 2810 George Washington Memorial Highway Gloucester Poi…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T8">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Bayville 155 Atlantic City Boulevard, Unit 4 Bayville, New Jersey 08721…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T9">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Waretown 526 U.S. 9 Waretown, New Jersey 08758 View Location
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T10">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Orangeburg 4166 North Road Orangeburg, South Carolina 29118 View Locat…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T11">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Lecanto 299 East Gulf to Lake Highway Lecanto, Florida 34461 View Loca…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T12">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Swanton 10420 Airport Highway Swanton, Ohio 43558 View Location
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T13">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Rio Grande 1304 New Jersey 47, Unit B Rio Grande, New Jersey 08242 Vie…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T14">
+Our experts are standing by to help you find the perfect cart. Call now to lear…
+<p class="text-primary-foreground/80 max-w-xl mx-auto mb-8">
+Ready to Find Your Golf Cart? Our experts are standing by to help you find the…
+<section class="py-16 bg-primary text-primary-foreground">
+USA
+<span class="text-primary">
+TIGON USA Your premier destination for new and used golf carts. Top brands, co…
+<footer class="border-t border-white/10" data-testid="footer" style="background-color: rgb(39, 43, 47);">
+1-844-844-6638
+<a href="tel:1-844-844-6638" class="inline-flex items-center gap-2 text-primary font-semibold text-lg hover:op…" data-testid="link-footer-phone">
+TIGON USA Your premier destination for new and used golf carts. Top brands, co…
+<footer class="border-t border-white/10" data-testid="footer" style="background-color: rgb(39, 43, 47);">
+Apply for 0% Financing →
+<a href="https://tigongolfcarts.com/apply-for-financing/" target="_blank" rel="noopener noreferrer" class="inline-block mt-4 text-sm text-primary hover:underline" data-testid="link-footer-apply-cta">
+TIGON USA Your premier destination for new and used golf carts. Top brands, co…
+<footer class="border-t border-white/10" data-testid="footer" style="background-color: rgb(39, 43, 47);">
