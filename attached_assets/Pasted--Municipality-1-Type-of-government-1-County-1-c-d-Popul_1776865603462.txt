@@ -1,0 +1,844 @@
+
+Municipality[1]	Type of government[1]	County[1][c][d]	Population[5]	2020 land area[7]	2020 population density[5][7]	Municipal website[e]	Date of incorporation[1]	Location[14]
+2020[a]	2010	Change
+Aguilar	Statutory town	Las Animas	456	538	−15.24%	0.392 sq mi
+1.016 km2  	1162/sq mi
+449/km2  	Town of Aguilar	January 10, 1894	37.4028°N 104.6533°W
+Akron†[f]	Statutory town	Washington	1,757	1,702	+3.23%	2.772 sq mi
+7.180 km2  	634/sq mi
+245/km2  	Town of Akron	September 22, 1887	40.1605°N 103.2144°W
+Alamosa†[g]	Home rule city	Alamosa	9,806	8,780	+11.69%	7.598 sq mi
+19.679 km2  	1291/sq mi
+498/km2  	City of Alamosa	August 12, 1878	37.4694°N 105.8700°W
+Alma	Statutory town[h]	Park	296	270	+9.63%	0.434 sq mi
+1.123 km2  	683/sq mi
+264/km2  	Town of Alma	December 2, 1873	39.2839°N 106.0628°W
+Antonito	Statutory town	Conejos	647	781	−17.16%	0.427 sq mi
+1.105 km2  	1516/sq mi
+586/km2  	Town of Antonito	December 29, 1889	37.0792°N 106.0086°W
+Arriba	Statutory town	Lincoln	202	193	+4.66%	0.499 sq mi
+1.292 km2  	405/sq mi
+156/km2  	Town of Arriba	August 29, 1918	39.2861°N 103.2755°W
+Arvada[15]	Home rule city	Jefferson,
+Adams	124,402	106,433	+16.88%	38.910 sq mi
+100.776 km2  	3197/sq mi
+1,234/km2  	City of Arvada	August 24, 1904	39.8028°N 105.0875°W
+Aspen†[i]	Home rule city	Pitkin	7,004	6,658	+5.20%	3.858 sq mi
+9.992 km2  	1815/sq mi
+701/km2  	City of Aspen	April 1, 1881	39.1911°N 106.8175°W
+Ault	Statutory town	Weld	1,887	1,519	+24.23%	1.728 sq mi
+4.476 km2  	1092/sq mi
+422/km2  	Town of Ault	April 11, 1904[j]	40.5825°N 104.7319°W
+Aurora[k][l]	Home rule city	Arapahoe,
+Adams,
+Douglas	386,261	325,078	+18.82%	160.130 sq mi
+414.734 km2  	2412/sq mi
+931/km2  	City of Aurora	May 5, 1903[m]	39.7294°N 104.8319°W
+Avon	Home rule town	Eagle	6,072	6,447	−5.82%	8.349 sq mi
+21.625 km2  	727/sq mi
+281/km2  	Town of Avon	February 24, 1978	39.6314°N 106.5223°W
+Basalt	Home rule town	Eagle,
+Pitkin	3,984	3,857	+3.29%	1.991 sq mi
+5.158 km2  	2000/sq mi
+772/km2  	Town of Basalt	August 26, 1901	39.3689°N 107.0328°W
+Bayfield	Statutory town	La Plata	2,838	2,333	+21.65%	1.646 sq mi
+4.264 km2  	1724/sq mi
+666/km2  	Town of Bayfield	August 18, 1906	37.2256°N 107.5981°W
+Bennett	Statutory town	Adams,
+Arapahoe	2,862	2,308	+24.00%	5.795 sq mi
+15.008 km2  	494/sq mi
+191/km2  	Town of Bennett	January 22, 1930	39.7589°N 104.4275°W
+Berthoud	Statutory town	Larimer,
+Weld	10,332	5,105	+102.39%	12.933 sq mi
+33.497 km2  	799/sq mi
+308/km2  	Town of Berthoud	August 28, 1888	40.3083°N 105.0811°W
+Bethune	Statutory town	Kit Carson	183	237	−22.78%	0.162 sq mi
+0.420 km2  	1128/sq mi
+436/km2  	Town of Bethune	June 10, 1926	39.3042°N 102.4246°W
+Black Hawk	Home rule city	Gilpin	127	118	+7.63%	2.653 sq mi
+6.871 km2  	47.9/sq mi
+18.5/km2  	City of Black Hawk	June 12, 1886	39.8038°N 105.4952°W
+Blanca	Statutory town	Costilla	322	385	−16.36%	1.833 sq mi
+4.747 km2  	175.7/sq mi
+67.8/km2  	Town of Blanca	May 18, 1910	37.4381°N 105.5158°W
+Blue River	Statutory town	Summit	877	849	+3.30%	2.463 sq mi
+6.379 km2  	356/sq mi
+137/km2  	Town of Blue River	1964	39.4297°N 106.0439°W
+Bonanza	Statutory town	Saguache	17	16	+6.25%	0.437 sq mi
+1.133 km2  	38.9/sq mi
+15.0/km2  	Town of Bonanza	January 13, 1881[n]	38.2947°N 106.1422°W
+Boone	Statutory town	Pueblo	305	339	−10.03%	0.379 sq mi
+0.981 km2  	805/sq mi
+311/km2  	Town of Boone	September 22, 1956	38.2486°N 104.2569°W
+Boulder†[o][p]	Home rule city	Boulder	108,250	97,385	+11.16%	26.327 sq mi
+68.188 km2  	4112/sq mi
+1,588/km2  	City of Boulder	November 4, 1871[q]	40.0150°N 105.2705°W
+Bow Mar	Statutory town	Arapahoe,
+Jefferson	853	866	−1.50%	0.662 sq mi
+1.714 km2  	1289/sq mi
+498/km2  	Town of Bow Mar	August 1958	39.6283°N 105.0500°W
+Branson	Statutory town	Las Animas	57	74	−22.97%	0.245 sq mi
+0.634 km2  	232.9/sq mi
+89.9/km2  	Town of Branson	March 26, 1921	37.0175°N 103.8844°W
+Breckenridge†[r][s]	Home rule town	Summit	5,078	4,540	+11.85%	6.047 sq mi
+15.661 km2  	840/sq mi
+324/km2  	Town of Breckenridge	March 3, 1880	39.4817°N 106.0384°W
+Brighton†[t]	Home rule city	Adams,[u]
+Weld	40,083	33,352	+20.18%	21.247 sq mi
+55.030 km2  	1887/sq mi
+728/km2  	City of Brighton	September 1, 1887	39.9853°N 104.8205°W
+Brookside	Statutory town	Fremont	236	233	+1.29%	0.474 sq mi
+1.227 km2  	498/sq mi
+192/km2  	Town of Brookside	1913	38.4153°N 105.1919°W
+Broomfield†[v]	Consolidated city and county	Broomfield[w]	74,112	55,889	+32.61%	32.968 sq mi
+85.387 km2  	2248/sq mi
+868/km2  	City and County of Broomfield	June 6, 1961[x]	39.9205°N 105.0867°W
+Brush	Statutory city	Morgan	5,339	5,463	−2.27%	2.831 sq mi
+7.331 km2  	1886/sq mi
+728/km2  	City of Brush	November 24, 1884	40.2589°N 103.6238°W
+Buena Vista[y][15]	Statutory town	Chaffee	2,855	2,617	+9.09%	3.452 sq mi
+8.942 km2  	827/sq mi
+319/km2  	Town of Buena Vista	November 8, 1879	38.8422°N 106.1311°W
+Burlington†[z]	Home rule city	Kit Carson	3,172	4,254	−25.43%	2.152 sq mi
+5.575 km2  	1474/sq mi
+569/km2  	City of Burlington	January 12, 1888	39.3061°N 102.2694°W
+Calhan	Statutory town	El Paso	762	780	−2.31%	0.828 sq mi
+2.144 km2  	921/sq mi
+355/km2  	Town of Calhan	May 10, 1919	39.0355°N 104.2972°W
+Campo	Statutory town	Baca	103	109	−5.50%	0.144 sq mi
+0.374 km2  	713/sq mi
+275/km2  	Town of Campo	March 6, 1950	37.1050°N 102.5796°W
+Cañon City†[aa][ab]	Home rule city	Fremont	17,141	16,400	+4.52%	12.392 sq mi
+32.095 km2  	1383/sq mi
+534/km2  	City of Cañon City	April 3, 1872	38.4410°N 105.2424°W
+Carbonate[ac]	Statutory town	Garfield	0	0	NA	0.992 sq mi
+2.569 km2  	0/sq mi
+0/km2  	Town of Carbonate	April 13, 1883	39.7430°N 107.3467°W
+Carbondale	Home rule town	Garfield	6,434	6,427	+0.11%	2.022 sq mi
+5.237 km2  	3182/sq mi
+1,229/km2  	Town of Carbondale	April 26, 1888	39.4022°N 107.2112°W
+Castle Pines	Home rule city	Douglas	11,036	10,360	+6.53%	9.594 sq mi
+24.849 km2  	1150/sq mi
+444/km2  	City of Castle Pines	November 6, 2007[ad]	39.4717°N 104.8948°W
+Castle Rock†[ae]	Home rule town	Douglas	73,158	48,231	+51.68%	34.290 sq mi
+88.811 km2  	2134/sq mi
+824/km2  	Town of Castle Rock	May 17, 1881	39.3722°N 104.8561°W
+Cedaredge	Home rule town	Delta	2,279	2,253	+1.15%	1.961 sq mi
+5.078 km2  	1162/sq mi
+449/km2  	Town of Cedaredge	May 2, 1907	38.9016°N 107.9265°W
+Centennial[af]	Home rule city	Arapahoe	108,418	100,377	+8.01%	29.721 sq mi
+76.976 km2  	3648/sq mi
+1,408/km2  	City of Centennial	February 7, 2001	39.5792°N 104.8769°W
+Center	Statutory town	Saguache,
+Rio Grande	1,929	2,230	−13.50%	0.864 sq mi
+2.238 km2  	2232/sq mi
+862/km2  	Town of Center	January 18, 1907	37.7531°N 106.1086°W
+Central City†[ag]	Home rule city	Gilpin,[ah]
+Clear Creek	779	663	+17.50%	2.160 sq mi
+5.594 km2  	361/sq mi
+139/km2  	City of Central	June 12, 1886	39.8019°N 105.5142°W
+Cheraw	Statutory town	Otero	237	252	−5.95%	0.180 sq mi
+0.467 km2  	1314/sq mi
+507/km2  	Town of Cheraw	April 17, 1917	38.1070°N 103.5102°W
+Cherry Hills Village	Home rule city	Arapahoe	6,442	5,987	+7.60%	6.201 sq mi
+16.061 km2  	1039/sq mi
+401/km2  	City of Cherry Hills Village	July 19, 1945	39.6417°N 104.9594°W
+Cheyenne Wells†[ai]	Statutory town	Cheyenne	758	846	−10.40%	1.070 sq mi
+2.770 km2  	709/sq mi
+274/km2  	Town of Cheyenne Wells	May 14, 1890	38.8214°N 102.3532°W
+Coal Creek[aj]	Statutory town	Fremont	364	343	+6.12%	1.194 sq mi
+3.092 km2  	305/sq mi
+118/km2  	Town of Coal Creek	February 11, 1882	38.3611°N 105.1483°W
+Cokedale	Statutory town	Las Animas	127	129	−1.55%	0.205 sq mi
+0.531 km2  	619/sq mi
+239/km2  	Town of Cokedale	March 15, 1948	37.1453°N 104.6211°W
+Collbran	Statutory town	Mesa	369	708	−47.88%	0.558 sq mi
+1.446 km2  	661/sq mi
+255/km2  	Town of Collbran	July 22, 1908	39.2405°N 107.9612°W
+Colorado Springs†[ak][al][am]	Home rule city	El Paso	478,961	416,427	+15.02%	195.399 sq mi
+506.082 km2  	2451/sq mi
+946/km2  	City of Colorado Springs	June 19, 1886	38.8339°N 104.8214°W
+Columbine Valley	Statutory town	Arapahoe	1,502	1,256	+19.59%	0.982 sq mi
+2.543 km2  	1530/sq mi
+591/km2  	Town of Columbine Valley	July 2, 1959	39.6011°N 105.0322°W
+Commerce City	Home rule city	Adams	62,418	45,913	+35.95%	36.002 sq mi
+93.246 km2  	1734/sq mi
+669/km2  	City of Commerce City	December 18, 1952[an]	39.8083°N 104.9339°W
+Cortez†[ao]	Home rule city	Montezuma	8,766	8,482	+3.35%	6.230 sq mi
+16.136 km2  	1407/sq mi
+543/km2  	City of Cortez	November 10, 1902	37.3489°N 108.5859°W
+Craig†[ap][aq]	Home rule city	Moffat	9,060	9,464	−4.27%	5.073 sq mi
+13.138 km2  	1786/sq mi
+690/km2  	City of Craig	July 15, 1908	40.5152°N 107.5465°W
+Crawford	Statutory town	Delta	403	431	−6.50%	0.251 sq mi
+0.651 km2  	1603/sq mi
+619/km2  	Town of Crawford	December 19, 1910	38.7039°N 107.6089°W
+Creede†[ar]	Statutory town	Mineral	257	290	−11.38%	0.950 sq mi
+2.460 km2  	271/sq mi
+104/km2  	City of Creede[as]	May 19, 1892	37.8492°N 106.9264°W
+Crested Butte	Home rule town	Gunnison	1,639	1,487	+10.22%	0.836 sq mi
+2.166 km2  	1960/sq mi
+757/km2  	Town of Crested Butte	July 15, 1880	38.8697°N 106.9878°W
+Crestone	Statutory town	Saguache	141	127	+11.02%	0.385 sq mi
+0.996 km2  	367/sq mi
+142/km2  	Town of Crestone	January 24, 1902	37.9964°N 105.6997°W
+Cripple Creek†[at]	Statutory city	Teller	1,155	1,189	−2.86%	1.522 sq mi
+3.941 km2  	759/sq mi
+293/km2  	City of Cripple Creek	June 9, 1892	38.7467°N 105.1783°W
+Crook	Statutory town	Logan	133	110	+20.91%	0.135 sq mi
+0.349 km2  	987/sq mi
+381/km2  	Town of Crook	September 23, 1918	40.8589°N 102.8010°W
+Crowley	Statutory town	Crowley	166	176	−5.68%	0.225 sq mi
+0.584 km2  	736/sq mi
+284/km2  	Town of Crowley	October 10, 1921	38.1931°N 103.8561°W
+Dacono	Home rule city	Weld	6,297	4,152	+51.66%	8.790 sq mi
+22.766 km2  	716/sq mi
+277/km2  	City of Dacono	September 23, 1908	40.0847°N 104.9394°W
+De Beque	Statutory town	Mesa	493	504	−2.18%	2.727 sq mi
+7.063 km2  	180.8/sq mi
+69.8/km2  	Town of De Beque	January 18, 1890	39.3344°N 108.2151°W
+Deer Trail	Statutory town	Arapahoe	1,068	546	+95.60%	1.175 sq mi
+3.044 km2  	909/sq mi
+351/km2  	Town of Deer Trail	February 3, 1920	39.6150°N 104.0444°W
+Del Norte†[au]	Statutory town	Rio Grande	1,458	1,686	−13.52%	0.983 sq mi
+2.547 km2  	1483/sq mi
+572/km2  	Town of Del Norte	November 15, 1895	37.6789°N 106.3534°W
+Delta†[av]	Home rule city	Delta	9,035	8,915	+1.35%	13.274 sq mi
+34.378 km2  	681/sq mi
+263/km2  	City of Delta	October 24, 1882	38.7422°N 108.0690°W
+Denver #[aw][ax][ay][az]	Consolidated city and county	Denver[ba]	715,522	600,158	+19.22%	153.075 sq mi
+396.463 km2  	4674/sq mi
+1,805/km2  	City and County of Denver	December 3, 1859	39.7392°N 104.9849°W
+Dillon	Home rule town	Summit	1,064	904	+17.70%	1.494 sq mi
+3.869 km2  	712/sq mi
+275/km2  	Town of Dillon	January 26, 1883	39.6303°N 106.0434°W
+Dinosaur	Statutory town	Moffat	243	339	−28.32%	0.930 sq mi
+2.408 km2  	261/sq mi
+101/km2  	Town of Dinosaur	December 18, 1947[bb]	40.2436°N 109.0146°W
+Dolores	Statutory town	Montezuma	885	936	−5.45%	0.664 sq mi
+1.721 km2  	1332/sq mi
+514/km2  	Town of Dolores	July 19, 1900	37.4739°N 108.5045°W
+Dove Creek†[bc]	Statutory town	Dolores	635	735	−13.61%	0.572 sq mi
+1.483 km2  	1109/sq mi
+428/km2  	Town of Dove Creek	June 15, 1939	37.7661°N 108.9059°W
+Durango†[bd][be]	Home rule city	La Plata	19,071	16,887	+12.93%	14.708 sq mi
+38.093 km2  	1297/sq mi
+501/km2  	City of Durango	April 27, 1881	37.2753°N 107.8801°W
+Eads†[bf]	Statutory town	Kiowa	672	609	+10.34%	0.478 sq mi
+1.237 km2  	1407/sq mi
+543/km2  	Town of Eads	January 29, 1916	38.4806°N 102.7819°W
+Eagle†[bg]	Home rule town	Eagle	7,511	6,508	+15.41%	5.641 sq mi
+14.611 km2  	1331/sq mi
+514/km2  	Town of Eagle	April 5, 1905	39.6553°N 106.8287°W
+Eaton	Statutory town	Weld	5,802	4,365	+32.92%	3.160 sq mi
+8.185 km2  	1836/sq mi
+709/km2  	Town of Eaton	December 5, 1892	40.5303°N 104.7114°W
+Eckley	Statutory town	Yuma	232	257	−9.73%	0.473 sq mi
+1.225 km2  	491/sq mi
+189/km2  	Town of Eckley	June 16, 1920	40.1139°N 102.4908°W
+Edgewater	Home rule city	Jefferson	5,005	5,170	−3.19%	0.695 sq mi
+1.799 km2  	7206/sq mi
+2,782/km2  	City of Edgewater	November 5, 1904	39.7530°N 105.0642°W
+Elizabeth	Statutory town	Elbert	1,675	1,358	+23.34%	1.999 sq mi
+5.178 km2  	838/sq mi
+323/km2  	Town of Elizabeth	October 9, 1890	39.3603°N 104.5969°W
+Empire	Statutory town	Clear Creek	345	282	+22.34%	0.269 sq mi
+0.695 km2  	1286/sq mi
+496/km2  	Town of Empire	April 12, 1882	39.7614°N 105.6844°W
+Englewood	Home rule city	Arapahoe	33,659	30,255	+11.25%	6.564 sq mi
+17.002 km2  	5127/sq mi
+1,980/km2  	City of Englewood	May 9, 1903	39.6478°N 104.9878°W
+Erie	Home Rule Town	Weld,
+Boulder	30,038	18,135	+65.64%	19.737 sq mi
+51.118 km2  	1522/sq mi
+588/km2  	Town of Erie	November 16, 1874	40.0503°N 105.0500°W
+Estes Park	Statutory town	Larimer	5,904	5,858	+0.79%	6.822 sq mi
+17.668 km2  	865/sq mi
+334/km2  	Town of Estes Park	April 17, 1917	40.3772°N 105.5217°W
+Evans[bh]	Home rule city	Weld	22,165	18,537	+19.57%	10.182 sq mi
+26.372 km2  	2177/sq mi
+840/km2  	City of Evans	November 15, 1885	40.3764°N 104.6922°W
+Fairplay†[bi]	Statutory town	Park	724	679	+6.63%	1.147 sq mi
+2.971 km2  	631/sq mi
+244/km2  	Town of Fairplay	November 15, 1872	39.2247°N 106.0020°W
+Federal Heights	Home rule city	Adams	14,382	11,467	+25.42%	1.776 sq mi
+4.599 km2  	8099/sq mi
+3,127/km2  	City of Federal Heights	May 19, 1940	39.8514°N 104.9986°W
+Firestone	Statutory town	Weld	16,381	10,147	+61.44%	13.568 sq mi
+35.141 km2  	1207/sq mi
+466/km2  	Town of Firestone	October 8, 1908	40.1125°N 104.9366°W
+Flagler	Statutory town	Kit Carson	567	561	+1.07%	1.370 sq mi
+3.547 km2  	414/sq mi
+160/km2  	Town of Flagler	November 2, 1916	39.2930°N 103.0672°W
+Fleming	Statutory town	Logan	428	408	+4.90%	0.489 sq mi
+1.267 km2  	875/sq mi
+338/km2  	Town of Fleming	May 5, 1917	40.6800°N 102.8394°W
+Florence	Statutory city	Fremont	3,822	3,881	−1.52%	4.276 sq mi
+11.076 km2  	894/sq mi
+345/km2  	City of Florence	September 13, 1887	38.3903°N 105.1186°W
+Fort Collins†[bj][bk]	Home rule city	Larimer	169,810	143,986	+17.94%	57.212 sq mi
+148.179 km2  	2968/sq mi
+1,146/km2  	City of Fort Collins	February 12, 1883	40.5853°N 105.0844°W
+Fort Lupton	Statutory city	Weld	7,955	7,377	+7.84%	12.146 sq mi
+31.459 km2  	655/sq mi
+253/km2  	City of Fort Lupton	January 15, 1890	40.0847°N 104.8130°W
+Fort Morgan†[bl][bm]	Home rule city	Morgan	11,597	11,315	+2.49%	5.334 sq mi
+13.815 km2  	2174/sq mi
+839/km2  	City of Fort Morgan	June 15, 1887	40.2503°N 103.8000°W
+Fountain	Home rule city	El Paso	29,802	25,846	+15.31%	22.501 sq mi
+58.277 km2  	1324/sq mi
+511/km2  	City of Fountain	April 23, 1903	38.6822°N 104.7008°W
+Fowler	Statutory town	Otero	1,253	1,182	+6.01%	0.559 sq mi
+1.448 km2  	2241/sq mi
+865/km2  	Town of Fowler	August 25, 1900	38.1292°N 104.0233°W
+Foxfield	Statutory town	Arapahoe	754	685	+10.07%	1.323 sq mi
+3.427 km2  	570/sq mi
+220/km2  	Town of Foxfield	December 15, 1994	39.5917°N 104.7925°W
+Fraser	Statutory town	Grand	1,400	1,224	+14.38%	3.457 sq mi
+8.953 km2  	405/sq mi
+156/km2  	Town of Fraser	June 15, 1953	39.9450°N 105.8172°W
+Frederick	Statutory town	Weld	14,513	8,679	+67.22%	15.096 sq mi
+39.099 km2  	961/sq mi
+371/km2  	Town of Frederick	September 9, 1908	40.0992°N 104.9372°W
+Frisco	Home rule town	Summit	2,913	2,683	+8.57%	1.672 sq mi
+4.331 km2  	1742/sq mi
+673/km2  	Town of Frisco	December 3, 1880	39.5744°N 106.0975°W
+Fruita	Home rule city	Mesa	13,395	12,646	+5.92%	7.892 sq mi
+20.439 km2  	1697/sq mi
+655/km2  	City of Fruita	April 18, 1894	39.1589°N 108.7290°W
+Garden City	Statutory town	Weld	254	234	+8.55%	0.113 sq mi
+0.292 km2  	2253/sq mi
+870/km2  	Town of Garden City	September 14, 1936	40.3939°N 104.6894°W
+Genoa	Statutory town	Lincoln	153	139	+10.07%	0.310 sq mi
+0.804 km2  	493/sq mi
+190/km2  	Town of Genoa	July 27, 1905	39.2783°N 103.5002°W
+Georgetown†[bn]	Territorial charter municipality	Clear Creek	1,118	1,034	+8.12%	0.997 sq mi
+2.583 km2  	1121/sq mi
+433/km2  	Town of Georgetown	January 28, 1868	39.7061°N 105.6975°W
+Gilcrest	Statutory town	Weld	1,029	1,034	−0.48%	0.811 sq mi
+2.100 km2  	1269/sq mi
+490/km2  	Town of Gilcrest	March 18, 1912	40.2819°N 104.7777°W
+Glendale	Home rule city	Arapahoe	4,613	4,184	+10.25%	0.568 sq mi
+1.472 km2  	8117/sq mi
+3,134/km2  	City of Glendale	May 19, 1952	39.7050°N 104.9336°W
+Glenwood Springs†[bo]	Home rule city	Garfield	9,963	9,614	+3.63%	5.835 sq mi
+15.114 km2  	1707/sq mi
+659/km2  	City of Glenwood Springs	September 4, 1885	39.5505°N 107.3248°W
+Golden†[bp]	Home rule city	Jefferson	20,399	18,867	+8.12%	9.634 sq mi
+24.953 km2  	2117/sq mi
+817/km2  	City of Golden	January 2, 1871[bq]	39.7555°N 105.2211°W
+Granada	Statutory town	Prowers	445	517	−13.93%	0.685 sq mi
+1.775 km2  	649/sq mi
+251/km2  	Town of Granada	July 25, 1887	38.0639°N 102.3105°W
+Granby	Statutory town	Grand	2,079	1,864	+11.53%	12.681 sq mi
+32.845 km2  	163.9/sq mi
+63.3/km2  	Town of Granby	December 11, 1905	40.0861°N 105.9395°W
+Grand Junction†[br][bs]	Home rule city	Mesa	65,560	58,566	+11.94%	39.634 sq mi
+102.652 km2  	1654/sq mi
+639/km2  	City of Grand Junction	July 22, 1882	39.0639°N 108.5506°W
+Grand Lake[bt]	Statutory town	Grand	410	471	−12.95%	1.032 sq mi
+2.672 km2  	397/sq mi
+153/km2  	Town of Grand Lake	June 23, 1944	40.2522°N 105.8231°W
+Greeley†[bu][bv]	Home rule city	Weld	108,795	92,889	+17.12%	48.933 sq mi
+126.735 km2  	2223/sq mi
+858/km2  	City of Greeley	November 15, 1885	40.4233°N 104.7091°W
+Green Mountain Falls	Statutory town	El Paso,
+Teller	646	640	+0.94%	1.099 sq mi
+2.847 km2  	588/sq mi
+227/km2  	Town of Green Mountain Falls	August 19, 1880	38.9350°N 105.0169°W
+Greenwood Village	Home rule city	Arapahoe	15,691	13,925	+12.68%	8.267 sq mi
+21.412 km2  	1898/sq mi
+733/km2  	City of Greenwood Village	September 19, 1950	39.6172°N 104.9508°W
+Grover	Statutory town	Weld	157	137	+14.60%	0.595 sq mi
+1.542 km2  	264/sq mi
+102/km2  	Town of Grover	October 6, 1916	40.8714°N 104.2252°W
+Gunnison†[bw]	Home rule city	Gunnison	6,560	5,854	+12.06%	4.849 sq mi
+12.558 km2  	1353/sq mi
+522/km2  	City of Gunnison	March 1, 1880	38.5458°N 106.9253°W
+Gypsum	Home rule town	Eagle	8,040	6,477	+24.13%	8.851 sq mi
+22.924 km2  	908/sq mi
+351/km2  	Town of Gypsum	November 25, 1911	39.6469°N 106.9517°W
+Hartman	Statutory town	Prowers	56	81	−30.86%	0.274 sq mi
+0.711 km2  	204/sq mi
+78.8/km2  	Town of Hartman	May 14, 1910	38.1203°N 102.2199°W
+Haswell	Statutory town	Kiowa	71	68	+4.41%	0.803 sq mi
+2.079 km2  	88.5/sq mi
+34.2/km2  	Town of Haswell	September 2, 1920	38.4522°N 103.1630°W
+Haxtun	Statutory town	Phillips	981	946	+3.70%	0.595 sq mi
+1.542 km2  	1648/sq mi
+636/km2  	Town of Haxtun	July 30, 1909	40.6411°N 102.6269°W
+Hayden[bx]	Home rule town	Routt	1,941	1,810	+7.24%	3.278 sq mi
+8.490 km2  	592/sq mi
+229/km2  	Town of Hayden	May 5, 1906	40.4953°N 107.2573°W
+Hillrose	Statutory town	Morgan	312	264	+18.18%	0.189 sq mi
+0.488 km2  	1656/sq mi
+639/km2  	Town of Hillrose	May 20, 1919	40.3258°N 103.5219°W
+Holly	Statutory town	Prowers	837	802	+4.36%	0.723 sq mi
+1.874 km2  	1157/sq mi
+447/km2  	Town of Holly	September 4, 1903	38.0522°N 102.1227°W
+Holyoke†[by]	Home rule city	Phillips	2,346	2,313	+1.43%	2.470 sq mi
+6.396 km2  	950/sq mi
+367/km2  	City of Holyoke	May 31, 1888	40.5844°N 102.3024°W
+Hooper	Statutory town	Alamosa	81	103	−21.36%	0.252 sq mi
+0.653 km2  	321/sq mi
+124/km2  	Town of Hooper	May 20, 1898	37.7428°N 105.8753°W
+Hot Sulphur Springs†[bz]	Statutory town	Grand	687	663	+3.62%	0.769 sq mi
+1.992 km2  	893/sq mi
+345/km2  	Town of Hot Sulphur Springs	April 1, 1903	40.0730°N 106.1028°W
+Hotchkiss	Statutory town	Delta	875	944	−7.31%	0.926 sq mi
+2.399 km2  	945/sq mi
+365/km2  	Town of Hotchkiss	March 14, 1901	38.7997°N 107.7195°W
+Hudson	Statutory town	Weld	1,651	2,356	−29.92%	5.896 sq mi
+15.271 km2  	280/sq mi
+108/km2  	Town of Hudson	April 2, 1914	40.0736°N 104.6430°W
+Hugo†[ca]	Statutory town	Lincoln	787	730	+7.81%	0.912 sq mi
+2.362 km2  	863/sq mi
+333/km2  	Town of Hugo	June 21, 1909	39.1361°N 103.4699°W
+Idaho Springs[cb]	Statutory city	Clear Creek	1,782	1,717	+3.79%	2.253 sq mi
+5.835 km2  	791/sq mi
+305/km2  	City of Idaho Springs	November 15, 1885	39.7425°N 105.5136°W
+Ignacio[15][cc]	Statutory town	La Plata	852	697	+22.24%	0.512 sq mi
+1.325 km2  	1665/sq mi
+643/km2  	Town of Ignacio	July 7, 1913	37.1150°N 107.6331°W
+Iliff	Statutory town	Logan	246	266	−7.52%	0.191 sq mi
+0.495 km2  	1287/sq mi
+497/km2  	Town of Iliff	February 20, 1906	40.7592°N 103.0666°W
+Jamestown	Statutory town	Boulder	256	274	−6.57%	0.575 sq mi
+1.489 km2  	445/sq mi
+172/km2  	Town of Jamestown	June 22, 1883	40.1155°N 105.3886°W
+Johnstown	Home rule town	Weld,
+Larimer	17,303	9,887	+75.01%	13.792 sq mi
+35.722 km2  	1255/sq mi
+484/km2  	Town of Johnstown	May 13, 1907	40.3369°N 104.9122°W
+Julesburg†[cd]	Statutory town	Sedgwick	1,307	1,225	+6.69%	1.512 sq mi
+3.916 km2  	864/sq mi
+334/km2  	Town of Julesburg	November 18, 1886	40.9883°N 102.2644°W
+Keenesburg	Statutory town	Weld	1,250	1,127	+10.91%	7.540 sq mi
+19.529 km2  	165.8/sq mi
+64.0/km2  	Town of Keenesburg	June 4, 1919	40.1083°N 104.5200°W
+Kersey	Statutory town	Weld	1,495	1,454	+2.82%	2.022 sq mi
+5.236 km2  	740/sq mi
+286/km2  	Town of Kersey	December 3, 1908	40.3875°N 104.5616°W
+Keystone[ce]	Home rule town	Summit	1,369	1,079	+26.88%	41.402 sq mi
+107.230 km2  	33.1/sq mi
+12.8/km2  	Town of Keystone	February 8, 2024	39.5994°N 105.9872°W
+Kim	Statutory town	Las Animas	63	74	−14.86%	0.379 sq mi
+0.981 km2  	166.3/sq mi
+64.2/km2  	Town of Kim	1910	37.2467°N 103.3522°W
+Kiowa†[cf]	Home rule town	Elbert	725	723	+0.28%	0.862 sq mi
+2.231 km2  	842/sq mi
+325/km2  	Town of Kiowa	December 30, 1912	39.3472°N 104.4644°W
+Kit Carson[cg]	Statutory town	Cheyenne	255	233	+9.44%	0.584 sq mi
+1.513 km2  	437/sq mi
+169/km2  	Town of Kit Carson	July 13, 1931	38.7611°N 102.7894°W
+Kremmling	Statutory town	Grand	1,509	1,444	+4.50%	1.308 sq mi
+3.389 km2  	1153/sq mi
+445/km2  	Town of Kremmling	May 14, 1904	40.0589°N 106.3889°W
+La Jara	Statutory town	Conejos	730	818	−10.76%	0.408 sq mi
+1.056 km2  	1790/sq mi
+691/km2  	Town of La Jara	November 11, 1910	37.2750°N 105.9603°W
+La Junta†[ch]	Home rule city	Otero	7,322	7,077	+3.46%	3.186 sq mi
+8.252 km2  	2298/sq mi
+887/km2  	City of La Junta	April 23, 1881	37.9850°N 103.5438°W
+La Veta	Statutory town	Huerfano	862	800	+7.75%	1.367 sq mi
+3.539 km2  	631/sq mi
+244/km2  	Town of La Veta	June 16, 1886	37.5050°N 105.0078°W
+Lafayette	Home rule city	Boulder	30,411	24,453	+24.37%	9.223 sq mi
+23.888 km2  	3297/sq mi
+1,273/km2  	City of Lafayette	January 6, 1890	39.9936°N 105.0897°W
+Lake City†[ci]	Statutory town	Hinsdale	432	408	+5.88%	0.828 sq mi
+2.144 km2  	522/sq mi
+201/km2  	Town of Lake City	September 19, 1884	38.0300°N 107.3153°W
+Lakeside[cj]	Statutory town	Jefferson	16	8	+100.00%	0.188 sq mi
+0.486 km2  	85.3/sq mi
+32.9/km2  	Town of Lakeside	November 25, 1907	39.7772°N 105.0558°W
+Lakewood	Home rule city	Jefferson	155,984	142,980	+9.09%	43.473 sq mi
+112.595 km2  	3588/sq mi
+1,385/km2  	City of Lakewood	June 24, 1969	39.7047°N 105.0814°W
+Lamar†[ck]	Home rule city	Prowers	7,687	7,804	−1.50%	5.212 sq mi
+13.500 km2  	1475/sq mi
+569/km2  	City of Lamar	December 5, 1886	38.0872°N 102.6207°W
+Larkspur	Home rule town	Douglas	206	183	+12.57%	1.591 sq mi
+4.120 km2  	129.5/sq mi
+50.0/km2  	Town of Larkspur	1979	39.2286°N 104.8872°W
+Las Animas†[cl]	Statutory city	Bent	2,300	2,410	−4.56%	1.626 sq mi
+4.212 km2  	1414/sq mi
+546/km2  	City of Las Animas	May 15, 1886	38.0667°N 103.2227°W
+LaSalle	Statutory town	Weld	2,359	1,955	+20.66%	0.958 sq mi
+2.480 km2  	2464/sq mi
+951/km2  	Town of LaSalle	1910[cm]	40.3489°N 104.7019°W
+Leadville†[cn]	Statutory city	Lake	2,633	2,602	+1.19%	1.174 sq mi
+3.039 km2  	2244/sq mi
+866/km2  	City of Leadville	February 18, 1878	39.2508°N 106.2925°W
+Limon	Statutory town	Lincoln	2,043	1,880	+8.67%	3.162 sq mi
+8.190 km2  	646/sq mi
+249/km2  	Town of Limon	November 18, 1909	39.2639°N 103.6922°W
+Littleton†[co]	Home rule city	Arapahoe,[cp]
+Jefferson,
+Douglas	45,652	41,737	+9.38%	12.629 sq mi
+32.709 km2  	3615/sq mi
+1,396/km2  	City of Littleton	March 13, 1890	39.6133°N 105.0166°W
+Lochbuie	Statutory town	Weld,
+Adams	8,088	4,726	+71.14%	3.685 sq mi
+9.543 km2  	2195/sq mi
+848/km2  	Town of Lochbuie	May 1974	40.0072°N 104.7161°W
+Log Lane Village	Statutory town	Morgan	913	873	+4.58%	0.196 sq mi
+0.508 km2  	4655/sq mi
+1,797/km2  	Town of Log Lane Village	June 12, 1956	40.2705°N 103.8297°W
+Lone Tree	Home rule city	Douglas	14,253	10,218	+39.49%	9.808 sq mi
+25.403 km2  	1453/sq mi
+561/km2  	City of Lone Tree	November 1995	39.5314°N 104.8620°W
+Longmont	Home rule city	Boulder,
+Weld	98,885	86,270	+14.62%	28.778 sq mi
+74.536 km2  	3436/sq mi
+1,327/km2  	City of Longmont	November 15, 1885	40.1672°N 105.1019°W
+Louisville[15]	Home rule city	Boulder	21,226	18,376	+15.51%	7.964 sq mi
+20.626 km2  	2665/sq mi
+1,029/km2  	City of Louisville	June 3, 1882	39.9778°N 105.1319°W
+Loveland[cq]	Home rule city	Larimer	76,378	66,859	+14.24%	34.419 sq mi
+89.146 km2  	2219/sq mi
+857/km2  	City of Loveland	April 30, 1881	40.3978°N 105.0750°W
+Lyons	Statutory town	Boulder	2,209	2,033	+8.66%	1.349 sq mi
+3.493 km2  	1638/sq mi
+632/km2  	Town of Lyons	April 10, 1891	40.2247°N 105.2714°W
+Manassa	Statutory town	Conejos	947	991	−4.44%	0.931 sq mi
+2.412 km2  	1017/sq mi
+393/km2  	Town of Manassa	June 6, 1889	37.1742°N 105.9375°W
+Mancos	Statutory town	Montezuma	1,196	1,336	−10.48%	0.642 sq mi
+1.662 km2  	1864/sq mi
+720/km2  	Town of Mancos	November 30, 1894	37.3450°N 108.2892°W
+Manitou Springs	Home rule city	El Paso	4,858	4,992	−2.68%	3.149 sq mi
+8.157 km2  	1542/sq mi
+596/km2  	City of Manitou Springs	January 25, 1888	38.8597°N 104.9172°W
+Manzanola	Statutory town	Otero	341	434	−21.43%	0.284 sq mi
+0.736 km2  	1200/sq mi
+463/km2  	Town of Manzanola	July 9, 1900	38.1095°N 103.8661°W
+Marble	Statutory town	Gunnison	133	131	+1.53%	0.360 sq mi
+0.932 km2  	370/sq mi
+143/km2  	Town of Marble	1899	39.0722°N 107.1889°W
+Mead	Statutory town	Weld	4,781	3,405	+40.41%	13.001 sq mi
+33.672 km2  	368/sq mi
+142/km2  	Town of Mead	March 17, 1908	40.2333°N 104.9986°W
+Meeker†[cr]	Statutory town	Rio Blanco	2,374	2,475	−4.08%	3.589 sq mi
+9.295 km2  	661/sq mi
+255/km2  	Town of Meeker	November 10, 1885	40.0375°N 107.9131°W
+Merino	Statutory town	Logan	281	284	−1.06%	0.152 sq mi
+0.393 km2  	1852/sq mi
+715/km2  	Town of Merino	January 4, 1917	40.4825°N 103.3513°W
+Milliken	Statutory town	Weld	8,386	5,610	+49.48%	12.815 sq mi
+33.191 km2  	654/sq mi
+253/km2  	Town of Milliken	October 1, 1910	40.3294°N 104.8553°W
+Minturn	Home rule town	Eagle	1,033	1,027	+0.58%	8.018 sq mi
+20.766 km2  	128.8/sq mi
+49.7/km2  	Town of Minturn	November 23, 1904	39.5864°N 106.4309°W
+Moffat	Statutory town	Saguache	108	116	−6.90%	1.666 sq mi
+4.314 km2  	64.8/sq mi
+25.0/km2  	Town of Moffat	April 20, 1911	37.9989°N 105.9100°W
+Monte Vista	Home rule city	Rio Grande	4,247	4,444	−4.43%	2.633 sq mi
+6.820 km2  	1613/sq mi
+623/km2  	City of Monte Vista	September 27, 1886	37.5792°N 106.1481°W
+Montezuma	Statutory town	Summit	74	65	+13.85%	0.079 sq mi
+0.205 km2  	935/sq mi
+361/km2  	Town of Montezuma	1882	39.5811°N 105.8672°W
+Montrose†[cs][ct]	Home rule city	Montrose	20,291	19,132	+6.06%	18.477 sq mi
+47.854 km2  	1098/sq mi
+424/km2  	City of Montrose	May 1, 1882	38.4783°N 107.8762°W
+Monument	Home rule town	El Paso	10,399	5,530	+88.05%	6.843 sq mi
+17.724 km2  	1520/sq mi
+587/km2  	Town of Monument	May 14, 1881	39.0917°N 104.8728°W
+Morrison	Home rule town	Jefferson	396	428	−7.48%	1.645 sq mi
+4.260 km2  	240.8/sq mi
+93.0/km2  	Town of Morrison	January 29, 1906	39.6536°N 105.1911°W
+Mount Crested Butte	Home rule town	Gunnison	941	801	+17.48%	2.068 sq mi
+5.355 km2  	455/sq mi
+176/km2  	Town of Mount Crested Butte	1973	38.9086°N 106.9695°W
+Mountain View	Home rule town	Jefferson	541	507	+6.71%	0.093 sq mi
+0.241 km2  	5814/sq mi
+2,245/km2  	Town of Mountain View	October 11, 1904	39.7744°N 105.0555°W
+Mountain Village	Home rule town	San Miguel	1,264	1,320	−4.24%	3.300 sq mi
+8.547 km2  	383/sq mi
+148/km2  	Town of Mountain Village	March 10, 1995	37.9314°N 107.8565°W
+Naturita	Statutory town	Montrose	485	546	−11.17%	0.615 sq mi
+1.594 km2  	788/sq mi
+304/km2  	Town of Naturita	November 30, 1951	38.2183°N 108.5687°W
+Nederland	Statutory town	Boulder	1,471	1,445	+1.80%	1.480 sq mi
+3.833 km2  	994/sq mi
+384/km2  	Town of Nederland	November 15, 1885	39.9614°N 105.5108°W
+New Castle	Home rule town	Garfield	4,923	4,518	+8.96%	2.517 sq mi
+6.520 km2  	1956/sq mi
+755/km2  	Town of New Castle	March 27, 1890	39.5728°N 107.5364°W
+Northglenn	Home rule city	Adams,
+Weld	38,131	35,789	+6.54%	7.359 sq mi
+19.058 km2  	5182/sq mi
+2,001/km2  	City of Northglenn	April 19, 1969	39.8855°N 104.9872°W
+Norwood	Statutory town	San Miguel	535	518	+3.28%	0.283 sq mi
+0.733 km2  	1890/sq mi
+730/km2  	Town of Norwood	August 20, 1903	38.1305°N 108.2923°W
+Nucla	Statutory town	Montrose	585	711	−17.72%	0.694 sq mi
+1.797 km2  	843/sq mi
+326/km2  	Town of Nucla	March 14, 1915	38.2694°N 108.5479°W
+Nunn	Statutory town	Weld	504	416	+21.15%	3.964 sq mi
+10.267 km2  	127.1/sq mi
+49.1/km2  	Town of Nunn	March 28, 1908	40.7036°N 104.7808°W
+Oak Creek	Statutory town	Routt	889	884	+0.57%	0.356 sq mi
+0.922 km2  	2497/sq mi
+964/km2  	Town of Oak Creek	December 26, 1907	40.2750°N 106.9584°W
+Olathe	Statutory town	Montrose	2,019	1,849	+9.19%	1.502 sq mi
+3.890 km2  	1344/sq mi
+519/km2  	Town of Olathe	October 16, 1907	38.6050°N 107.9823°W
+Olney Springs	Statutory town	Crowley	315	345	−8.70%	0.241 sq mi
+0.623 km2  	1310/sq mi
+506/km2  	Town of Olney Springs	May 27, 1912	38.1661°N 103.9447°W
+Ophir	Home rule town	San Miguel	197	159	+23.90%	0.235 sq mi
+0.609 km2  	838/sq mi
+323/km2  	Town of Ophir	1881	37.8569°N 107.8326°W
+Orchard City	Statutory town	Delta	3,142	3,119	+0.74%	11.521 sq mi
+29.840 km2  	273/sq mi
+105/km2  	Town of Orchard City	May 25, 1912	38.8283°N 107.9709°W
+Ordway†[cu]	Statutory town	Crowley	1,066	1,080	−1.30%	0.771 sq mi
+1.998 km2  	1382/sq mi
+534/km2  	Town of Ordway	September 4, 1900	38.2181°N 103.7561°W
+Otis	Statutory town	Washington	511	475	+7.58%	0.413 sq mi
+1.070 km2  	1237/sq mi
+478/km2  	Town of Otis	March 27, 1917	40.1489°N 102.9630°W
+Ouray†[cv]	Home rule city	Ouray	898	1,000	−10.20%	0.863 sq mi
+2.234 km2  	1041/sq mi
+402/km2  	City of Ouray	March 24, 1884	38.0228°N 107.6714°W
+Ovid	Statutory town	Sedgwick	271	318	−14.78%	0.156 sq mi
+0.403 km2  	1742/sq mi
+672/km2  	Town of Ovid	December 21, 1925	40.9605°N 102.3880°W
+Pagosa Springs†[cw]	Home rule town	Archuleta	1,571	1,727	−9.03%	5.033 sq mi
+13.036 km2  	312/sq mi
+121/km2  	Town of Pagosa Springs	March 18, 1891	37.2695°N 107.0098°W
+Palisade	Statutory town	Mesa	2,565	2,692	−4.72%	1.188 sq mi
+3.078 km2  	2158/sq mi
+833/km2  	Town of Palisade	April 4, 1904	39.1103°N 108.3509°W
+Palmer Lake	Statutory town	El Paso	2,636	2,420	+8.93%	3.049 sq mi
+7.896 km2  	865/sq mi
+334/km2  	Town of Palmer Lake	March 12, 1889	39.1222°N 104.9172°W
+Paoli	Statutory town	Phillips	51	34	+50.00%	0.296 sq mi
+0.766 km2  	172.4/sq mi
+66.6/km2  	Town of Paoli	August 6, 1930	40.6122°N 102.4727°W
+Paonia	Statutory town	Delta	1,447	1,451	−0.28%	0.821 sq mi
+2.127 km2  	1762/sq mi
+680/km2  	Town of Paonia	September 3, 1902	38.8683°N 107.5920°W
+Parachute	Home rule town	Garfield	1,390	1,085	+28.11%	1.806 sq mi
+4.679 km2  	769/sq mi
+297/km2  	Town of Parachute	April 1, 1908[cx]	39.4519°N 108.0529°W
+Parker	Home rule town	Douglas	58,512	45,297	+29.17%	22.335 sq mi
+57.847 km2  	2620/sq mi
+1,011/km2  	Town of Parker	May 1981	39.5186°N 104.7614°W
+Peetz	Statutory town	Logan	213	238	−10.50%	0.223 sq mi
+0.578 km2  	954/sq mi
+369/km2  	Town of Peetz	May 17, 1917	40.9628°N 103.1124°W
+Pierce	Statutory town	Weld	1,097	834	+31.53%	1.858 sq mi
+4.812 km2  	590/sq mi
+228/km2  	Town of Pierce	August 30, 1918	40.6355°N 104.7552°W
+Pitkin	Statutory town	Gunnison	72	66	+9.09%	0.258 sq mi
+0.668 km2  	279/sq mi
+108/km2  	Town of Pitkin	April 5, 1880	38.6092°N 106.5167°W
+Platteville	Statutory town	Weld	2,955	2,485	+18.91%	3.073 sq mi
+7.960 km2  	961/sq mi
+371/km2  	Town of Platteville	January 1, 1887	40.2150°N 104.8227°W
+Poncha Springs	Statutory town	Chaffee	925	737	+25.51%	2.984 sq mi
+7.729 km2  	310/sq mi
+120/km2  	Town of Poncha Springs	December 16, 1880	38.5128°N 106.0772°W
+Pritchett	Statutory town	Baca	112	140	−20.00%	0.233 sq mi
+0.604 km2  	480/sq mi
+185/km2  	Town of Pritchett	1923	37.3717°N 102.8605°W
+Pueblo†[cy][cz]	Home rule city	Pueblo	111,876	106,595	+4.95%	55.382 sq mi
+143.439 km2  	2020/sq mi
+780/km2  	City of Pueblo	November 15, 1885	38.2544°N 104.6091°W
+Ramah	Statutory town	El Paso	111	123	−9.76%	0.246 sq mi
+0.637 km2  	451/sq mi
+174/km2  	Town of Ramah	July 18, 1927	39.1217°N 104.1658°W
+Rangely	Statutory town	Rio Blanco	2,299	2,365	−2.79%	4.304 sq mi
+11.148 km2  	534/sq mi
+206/km2  	Town of Rangely	August 27, 1946	40.0875°N 108.8048°W
+Raymer[da]	Statutory town	Weld	110	96	+14.58%	0.784 sq mi
+2.031 km2  	140.3/sq mi
+54.2/km2  	Town of Raymer	1919	40.6080°N 103.8425°W
+Red Cliff[db]	Statutory town	Eagle	257	267	−3.75%	0.244 sq mi
+0.632 km2  	1053/sq mi
+407/km2  	Town of Red Cliff	December 18, 1880	39.5122°N 106.3681°W
+Rico[dc]	Home rule town	Dolores	288	265	+8.68%	0.678 sq mi
+1.757 km2  	425/sq mi
+164/km2  	Town of Rico	February 25, 1880	37.6928°N 108.0304°W
+Ridgway	Home rule town	Ouray	1,183	924	+28.03%	1.848 sq mi
+4.787 km2  	640/sq mi
+247/km2  	Town of Ridgway	April 2, 1891	38.1528°N 107.7617°W
+Rifle[dd]	Home rule city	Garfield	10,437	9,172	+13.79%	7.034 sq mi
+18.219 km2  	1484/sq mi
+573/km2  	City of Rifle	August 18, 1905	39.5347°N 107.7831°W
+Rockvale	Statutory town	Fremont	511	487	+4.93%	2.040 sq mi
+5.283 km2  	250.5/sq mi
+96.7/km2  	Town of Rockvale	September 30, 1886	38.3697°N 105.1639°W
+Rocky Ford	Statutory city	Otero	3,876	3,957	−2.05%	1.679 sq mi
+4.348 km2  	2309/sq mi
+891/km2  	City of Rocky Ford	August 19, 1887	38.0525°N 103.7202°W
+Romeo	Statutory town	Conejos	302	404	−25.25%	0.233 sq mi
+0.604 km2  	1295/sq mi
+500/km2  	Town of Romeo	September 4, 1923	37.1722°N 105.9853°W
+Rye	Statutory town	Pueblo	206	153	+34.64%	0.094 sq mi
+0.244 km2  	2187/sq mi
+844/km2  	Town of Rye	November 22, 1937	37.9236°N 104.9303°W
+Saguache†[de][df][15]	Statutory town	Saguache[df]	539	485	+11.13%	0.394 sq mi
+1.021 km2  	1367/sq mi
+528/km2  	Town of Saguache	August 13, 1891	38.0875°N 106.1420°W
+Salida†[dg]	Statutory city	Chaffee	5,666	5,236	+8.21%	2.792 sq mi
+7.230 km2  	2030/sq mi
+784/km2  	City of Salida	March 23, 1891	38.5347°N 105.9989°W
+San Luis†[dh]	Statutory town	Costilla	598	629	−4.93%	0.567 sq mi
+1.468 km2  	1055/sq mi
+407/km2  	Town of San Luis	1885	37.2008°N 105.4239°W
+Sanford	Home rule town	Conejos	879	879	0.00%	1.460 sq mi
+3.782 km2  	602/sq mi
+232/km2  	Town of Sanford	April 9, 1907	37.2583°N 105.9047°W
+Sawpit	Statutory town	San Miguel	38	40	−5.00%	0.030 sq mi
+0.078 km2  	1262/sq mi
+487/km2  	Town of Sawpit	1896	37.9953°N 108.0017°W
+Sedgwick	Statutory town	Sedgwick	172	146	+17.81%	0.389 sq mi
+1.008 km2  	442/sq mi
+171/km2  	Town of Sedgwick	January 28, 1918	40.9364°N 102.5255°W
+Seibert	Statutory town	Kit Carson	172	181	−4.97%	0.343 sq mi
+0.888 km2  	502/sq mi
+194/km2  	Town of Seibert	June 21, 1917	39.2992°N 102.8691°W
+Severance	Statutory town	Weld	7,683	3,165	+142.75%	9.098 sq mi
+23.563 km2  	844/sq mi
+326/km2  	Town of Severance	November 20, 1920	40.5241°N 104.8511°W
+Sheridan	Home rule city	Arapahoe	6,105	5,664	+7.79%	2.223 sq mi
+5.758 km2  	2746/sq mi
+1,060/km2  	City of Sheridan	April 1, 1890	39.6469°N 105.0253°W
+Sheridan Lake[di]	Statutory town	Kiowa	55	88	−37.50%	0.311 sq mi
+0.804 km2  	177.2/sq mi
+68.4/km2  	Town of Sheridan Lake	June 11, 1951	38.4667°N 102.2921°W
+Silt	Home rule town	Garfield	3,536	2,930	+20.68%	1.655 sq mi
+4.287 km2  	2136/sq mi
+825/km2  	Town of Silt	May 19, 1915	39.5486°N 107.6562°W
+Silver Cliff[dj]	Statutory town	Custer	609	587	+3.75%	15.458 sq mi
+40.035 km2  	39.4/sq mi
+15.2/km2  	Town of Silver Cliff	February 10, 1879	38.1353°N 105.4464°W
+Silver Plume	Home rule town	Clear Creek	207	170	+21.76%	0.259 sq mi
+0.670 km2  	800/sq mi
+309/km2  	Town of Silver Plume	September 24, 1880	39.6961°N 105.7258°W
+Silverthorne	Home rule town	Summit	4,402	3,887	+13.25%	4.001 sq mi
+10.363 km2  	1100/sq mi
+425/km2  	Town of Silverthorne	September 5, 1967	39.6321°N 106.0743°W
+Silverton†[dk]	Statutory town	San Juan	622	637	−2.35%	0.835 sq mi
+2.162 km2  	745/sq mi
+288/km2  	Town of Silverton	November 15, 1885	37.8119°N 107.6645°W
+Simla	Statutory town	Elbert	601	618	−2.75%	0.616 sq mi
+1.596 km2  	975/sq mi
+377/km2  	Town of Simla	January 15, 1913	39.1417°N 104.0838°W
+Snowmass Village	Home rule town	Pitkin	3,096	2,826	+9.55%	27.782 sq mi
+71.955 km2  	111.4/sq mi
+43.0/km2  	Town of Snowmass Village	1977	39.2130°N 106.9378°W
+South Fork	Statutory town	Rio Grande	510	386	+32.12%	2.498 sq mi
+6.470 km2  	204.2/sq mi
+78.8/km2  	Town of South Fork	May 19, 1992	37.6700°N 106.6398°W
+Springfield†[dl]	Statutory town	Baca	1,325	1,451	−8.68%	1.126 sq mi
+2.917 km2  	1176/sq mi
+454/km2  	Town of Springfield	January 16, 1889	37.4083°N 102.6144°W
+Starkville	Statutory town	Las Animas	62	59	+5.08%	0.073 sq mi
+0.189 km2  	850/sq mi
+328/km2  	Town of Starkville	March 2, 1954	37.1153°N 104.5242°W
+Steamboat Springs†[dm][dn]	Home rule city	Routt	13,224	12,088	+9.40%	9.888 sq mi
+25.609 km2  	1337/sq mi
+516/km2  	City of Steamboat Springs	July 19, 1900	40.4850°N 106.8317°W
+Sterling†[do][dp]	Home rule city	Logan	13,735	14,777	−7.05%	7.583 sq mi
+19.641 km2  	1811/sq mi
+699/km2  	City of Sterling	December 3, 1884	40.6255°N 103.2077°W
+Stratton	Statutory town	Kit Carson	656	658	−0.30%	0.514 sq mi
+1.331 km2  	1277/sq mi
+493/km2  	Town of Stratton	April 15, 1917	39.3033°N 102.6046°W
+Sugar City	Statutory town	Crowley	259	258	+0.39%	0.385 sq mi
+0.997 km2  	673/sq mi
+260/km2  	Town of Sugar City	July 2, 1900	38.2319°N 103.6630°W
+Superior	Statutory town	Boulder,
+Jefferson	13,094	12,483	+4.89%	3.933 sq mi
+10.186 km2  	3329/sq mi
+1,285/km2  	Town of Superior	June 10, 1904	39.9528°N 105.1686°W
+Swink	Statutory town	Otero	604	617	−2.11%	0.280 sq mi
+0.725 km2  	2158/sq mi
+833/km2  	Town of Swink	June 6, 1906	38.0145°N 103.6283°W
+Telluride†[dq]	Home rule town	San Miguel	2,607	2,325	+12.13%	2.222 sq mi
+5.755 km2  	1173/sq mi
+453/km2  	Town of Telluride	February 10, 1887[dr]	37.9375°N 107.8123°W
+Thornton	Home rule city	Adams,
+Weld	141,867	118,772	+19.44%	35.924 sq mi
+93.043 km2  	3949/sq mi
+1,525/km2  	City of Thornton	June 12, 1956	39.8680°N 104.9719°W
+Timnath	Home rule town	Larimer	6,487	625	+937.92%	6.565 sq mi
+17.004 km2  	988/sq mi
+381/km2  	Town of Timnath	July 6, 1920	40.5291°N 104.9853°W
+Trinidad†[ds]	Home rule city	Las Animas	8,329	9,096	−8.43%	9.385 sq mi
+24.306 km2  	888/sq mi
+343/km2  	City of Trinidad	December 30, 1879	37.1695°N 104.5005°W
+Two Buttes	Statutory town	Baca	34	43	−20.93%	0.248 sq mi
+0.642 km2  	137.2/sq mi
+53.0/km2  	Town of Two Buttes	October 19, 1911	37.5611°N 102.3977°W
+Vail	Home rule town	Eagle	4,835	5,305	−8.86%	4.706 sq mi
+12.188 km2  	1027/sq mi
+397/km2  	Town of Vail	1966	39.6403°N 106.3742°W
+Victor	Statutory city	Teller	379	397	−4.53%	0.287 sq mi
+0.744 km2  	1319/sq mi
+509/km2  	City of Victor	July 16, 1894	38.7100°N 105.1400°W
+Vilas	Statutory town	Baca	98	114	−14.04%	0.128 sq mi
+0.331 km2  	767/sq mi
+296/km2  	Town of Vilas	June 25, 1888	37.3736°N 102.4463°W
+Vona	Statutory town	Kit Carson	95	106	−10.38%	0.221 sq mi
+0.573 km2  	429/sq mi
+166/km2  	Town of Vona	August 9, 1919	39.3036°N 102.7430°W
+Walden†[dt]	Statutory town	Jackson	606	608	−0.33%	0.335 sq mi
+0.868 km2  	1808/sq mi
+698/km2  	Town of Walden	December 2, 1890	40.7316°N 106.2836°W
+Walsenburg†[du]	Statutory city	Huerfano	3,049	3,068	−0.62%	2.990 sq mi
+7.743 km2  	1020/sq mi
+394/km2  	City of Walsenburg	June 16, 1873	37.6242°N 104.7803°W
+Walsh	Statutory town	Baca	543	546	−0.55%	0.447 sq mi
+1.158 km2  	1214/sq mi
+469/km2  	Town of Walsh	July 19, 1928	37.3861°N 102.2782°W
+Ward	Home rule town	Boulder	128	150	−14.67%	0.536 sq mi
+1.387 km2  	239/sq mi
+92.3/km2  	Town of Ward	June 9, 1896	40.0722°N 105.5083°W
+Wellington	Statutory town	Larimer	11,047	6,289	+75.66%	3.630 sq mi
+9.401 km2  	3043/sq mi
+1,175/km2  	Town of Wellington	November 10, 1905	40.7039°N 105.0086°W
+Westcliffe†[dv]	Statutory town	Custer	435	568	−23.42%	1.235 sq mi
+3.198 km2  	352/sq mi
+136/km2  	Town of Westcliffe	November 21, 1887	38.1347°N 105.4658°W
+Westminster	Home rule city	Adams,
+Jefferson	116,317	106,114	+9.62%	31.585 sq mi
+81.806 km2  	3683/sq mi
+1,422/km2  	City of Westminster	May 24, 1911	39.8367°N 105.0372°W
+Wheat Ridge	Home rule city	Jefferson	32,398	30,166	+7.40%	9.344 sq mi
+24.200 km2  	3467/sq mi
+1,339/km2  	City of Wheat Ridge	August 20, 1969	39.7661°N 105.0772°W
+Wiggins	Statutory town	Morgan	1,401	893	+56.89%	1.323 sq mi
+3.426 km2  	1059/sq mi
+409/km2  	Town of Wiggins	October 11, 1974	40.2305°N 104.0727°W
+Wiley	Statutory town	Prowers	437	405	+7.90%	0.311 sq mi
+0.806 km2  	1404/sq mi
+542/km2  	Town of Wiley	January 28, 1909	38.1542°N 102.7196°W
+Williamsburg	Statutory town	Fremont	731	662	+10.42%	3.532 sq mi
+9.148 km2  	207/sq mi
+79.9/km2  	Town of Williamsburg	April 7, 1888	38.3819°N 105.1519°W
+Windsor	Home rule town	Weld,
+Larimer	32,716	18,644	+75.48%	25.629 sq mi
+66.379 km2  	1277/sq mi
+493/km2  	Town of Windsor	April 15, 1890	40.4775°N 104.9014°W
+Winter Park	Home rule town	Grand	1,033	999	+3.40%	16.889 sq mi
+43.743 km2  	61.2/sq mi
+23.6/km2  	Town of Winter Park	September 1, 1979	39.8917°N 105.7631°W
+Woodland Park	Home rule city	Teller	7,920	7,200	+10.00%	6.611 sq mi
+17.123 km2  	1198/sq mi
+463/km2  	City of Woodland Park	June 6, 1891	38.9939°N 105.0569°W
+Wray†[dw]	Home rule city	Yuma	2,358	2,342	+0.68%	3.479 sq mi
+9.010 km2  	678/sq mi
+262/km2  	City of Wray	June 22, 1906	40.0758°N 102.2232°W
+Yampa	Statutory town	Routt	399	429	−6.99%	0.240 sq mi
+0.622 km2  	1661/sq mi
+641/km2  	Town of Yampa	February 25, 1907	40.1525°N 106.9087°W
+Yuma[dx]	Home rule city	Yuma	3,456	3,524	−1.93%	3.172 sq mi
+8.214 km2  	1090/sq mi
+421/km2  	City of Yuma	March 24, 1887	40.1222°N 102.7252°W
