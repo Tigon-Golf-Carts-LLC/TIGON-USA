@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useLocation, useSearch } from "wouter";
 import { Search, ArrowUpDown, ChevronLeft, ChevronRight, SlidersHorizontal, Phone } from "lucide-react";
@@ -39,6 +39,25 @@ export default function Inventory() {
   const [page, setPage] = useState(0);
   const [searchInput, setSearchInput] = useState(filters.searchText);
   const [debouncedSearch, setDebouncedSearch] = useState(filters.searchText);
+
+  // Reset filters when navigating between /inventory, /inventory/new, /inventory/used.
+  // Skip on initial mount — the useState initializer already handles that.
+  const mountedRef = useRef(false);
+  useEffect(() => {
+    if (!mountedRef.current) {
+      mountedRef.current = true;
+      return;
+    }
+    const next = { ...defaultFilters };
+    if (location === "/inventory/new") next.isNew = true;
+    if (location === "/inventory/used") next.isUsed = true;
+    const currentSearch = new URLSearchParams(window.location.search);
+    if (currentSearch.get("storeIds")) next.storeIds = currentSearch.get("storeIds")!.split(",");
+    setFilters(next);
+    setPage(0);
+    setSearchInput("");
+    setDebouncedSearch("");
+  }, [location]);
 
   useEffect(() => {
     const timer = setTimeout(() => {
