@@ -134,7 +134,7 @@ export default function Inventory() {
             : "Golf Cart Inventory"}
         </h1>
         <p className="text-sm text-muted-foreground mt-1" data-testid="text-inventory-count">
-          {data ? `${data.totalCarts.toLocaleString()} vehicles found` : "Loading inventory..."}
+          {data ? `${data.totalCarts.toLocaleString()}+ Vehicles Found` : "Loading inventory..."}
         </p>
       </div>
 
