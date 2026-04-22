@@ -22,6 +22,32 @@ app.use(
 
 app.use(express.urlencoded({ extended: false }));
 
+// Security headers
+app.use((_req, res, next) => {
+  res.setHeader("X-Content-Type-Options", "nosniff");
+  res.setHeader("X-Frame-Options", "SAMEORIGIN");
+  res.setHeader("Referrer-Policy", "strict-origin-when-cross-origin");
+  res.setHeader("Permissions-Policy", "camera=(), microphone=(), geolocation=()");
+  res.setHeader(
+    "Strict-Transport-Security",
+    "max-age=31536000; includeSubDomains",
+  );
+  res.setHeader(
+    "Content-Security-Policy",
+    [
+      "default-src 'self'",
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com",
+      "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+      "font-src 'self' https://fonts.gstatic.com",
+      "img-src 'self' data: blob: https://s3.amazonaws.com https://tigongolfcarts.com https://www.googletagmanager.com",
+      "connect-src 'self' https://api.tigondms.com https://www.google-analytics.com https://region1.google-analytics.com https://static.cloudflareinsights.com",
+      "frame-src https://www.google.com https://www.googletagmanager.com",
+      "frame-ancestors 'self'",
+    ].join("; "),
+  );
+  next();
+});
+
 export function log(message: string, source = "express") {
   const formattedTime = new Date().toLocaleTimeString("en-US", {
     hour: "numeric",

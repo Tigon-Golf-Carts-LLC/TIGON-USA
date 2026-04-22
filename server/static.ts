@@ -10,9 +10,20 @@ export function serveStatic(app: Express) {
     );
   }
 
-  app.use(express.static(distPath));
+  // Hashed assets (JS, CSS, images in /assets/) get 1-year immutable cache
+  app.use(
+    "/assets",
+    express.static(path.join(distPath, "assets"), {
+      maxAge: "1y",
+      immutable: true,
+    }),
+  );
 
-  // fall through to index.html if the file doesn't exist
+  // All other static files (index.html, favicon, robots.txt, sitemaps, etc.)
+  // use no-cache so they're always fresh
+  app.use(express.static(distPath, { maxAge: 0 }));
+
+  // Fall through to index.html for client-side routing
   app.use("/{*path}", (_req, res) => {
     res.sendFile(path.resolve(distPath, "index.html"));
   });

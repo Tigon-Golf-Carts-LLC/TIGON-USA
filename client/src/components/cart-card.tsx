@@ -50,6 +50,8 @@ export function CartCard({ cart, slug }: CartCardProps) {
             alt={title}
             className="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover:scale-105"
             loading="lazy"
+            decoding="async"
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
             onError={() => setImageError(true)}
             data-testid={`img-cart-${cart._id}`}
           />

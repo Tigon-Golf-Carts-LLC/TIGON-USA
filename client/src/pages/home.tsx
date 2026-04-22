@@ -45,7 +45,13 @@ export default function Home() {
     <div>
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
-          <img src={heroBg} alt="TIGON USA Golf Cart Showroom" className="w-full h-full object-cover" />
+          <img
+            src={heroBg}
+            alt="TIGON USA Golf Cart Showroom"
+            className="w-full h-full object-cover"
+            fetchpriority="high"
+            decoding="sync"
+          />
         </div>
         <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30" />
         <div className="mx-auto max-w-7xl px-4 py-16 sm:py-24 relative">

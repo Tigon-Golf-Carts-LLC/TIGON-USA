@@ -117,6 +117,7 @@ export function Header() {
               variant="ghost"
               onClick={toggleTheme}
               data-testid="button-theme-toggle"
+              aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
             >
               {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
             </Button>
@@ -127,8 +128,8 @@ export function Header() {
                 {PHONE_NUMBER}
               </Button>
             </a>
-            <a href={PHONE_TEL} className="sm:hidden">
-              <Button size="icon" data-testid="button-call-header-mobile">
+            <a href={PHONE_TEL} className="sm:hidden" aria-label={`Call TIGON USA at ${PHONE_NUMBER}`}>
+              <Button size="icon" data-testid="button-call-header-mobile" aria-label={`Call ${PHONE_NUMBER}`}>
                 <Phone className="h-4 w-4" />
               </Button>
             </a>
@@ -139,6 +140,8 @@ export function Header() {
               className="md:hidden"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               data-testid="button-mobile-menu"
+              aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+              aria-expanded={mobileMenuOpen}
             >
               {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </Button>

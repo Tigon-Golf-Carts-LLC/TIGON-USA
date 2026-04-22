@@ -1,0 +1,697 @@
+Diagnose performance issues
+59
+Performance
+76
+Accessibility
+96
+Best Practices
+92
+SEO
+59
+FCP
++1
+LCP
++0
+TBT
++26
+CLS
++25
+SI
++7
+Performance
+Values are estimated and may vary. The performance score is calculated directly from these metrics.See calculator.
+0–49
+50–89
+90–100
+Final Screenshot
+
+Metrics
+Expand view
+First Contentful Paint
+4.6 s
+Largest Contentful Paint
+13.1 s
+Total Blocking Time
+230 ms
+Cumulative Layout Shift
+0
+Speed Index
+4.6 s
+Captured at Apr 22, 2026, 1:31 PM EDT
+Emulated Moto G Power with Lighthouse 13.0.1
+Single page session
+Initial page load
+Slow 4G throttling
+Using HeadlessChromium 146.0.7680.177 with lr
+View Treemap
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Show audits relevant to:
+
+All
+
+FCP
+
+LCP
+
+TBT
+
+CLS
+Insights
+Use efficient cache lifetimes Est savings of 4,285 KiB
+A long cache lifetime can speed up repeat visits to your page. Learn more about caching.LCPFCPUnscored
+Request
+Cache TTL
+Transfer Size
+tigonusa.com 1st party
+1,812 KiB
+/assets/TIGON_USA….png(tigonusa.com)
+4h
+1,270 KiB
+/assets/index-CIp-tbdq.js(tigonusa.com)
+4h
+524 KiB
+/assets/index-BzoFwulN.css(tigonusa.com)
+4h
+15 KiB
+/logo-icon.ico(tigonusa.com)
+4h
+3 KiB
+Amazon Web Services other 
+3,049 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+None
+558 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+None
+554 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+None
+552 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+None
+527 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+None
+526 KiB
+…carts/04c8b4b8-2011-708a-f2d6-0bab1c9796b6-177….jpg(s3.amazonaws.com)
+None
+331 KiB
+Cloudflare utility 
+11 KiB
+/beacon.min.js/v8c78df7…(static.cloudflareinsights.com)
+1d
+11 KiB
+Render blocking requests Est savings of 1,000 ms
+Requests are blocking the page's initial render, which may delay LCP. Deferring or inlining can move these network requests out of the critical path.LCPFCPUnscored
+URL
+Transfer Size
+Duration
+tigonusa.com 1st party
+14.8 KiB	350 ms
+/assets/index-BzoFwulN.css(tigonusa.com)
+14.8 KiB
+350 ms
+Google Fonts cdn 
+1.8 KiB	750 ms
+/css2?family=…(fonts.googleapis.com)
+1.8 KiB
+750 ms
+Improve image delivery Est savings of 3,711 KiB
+Reducing the download time of images can improve the perceived load time of the page and LCP. Learn more about optimizing image sizeLCPFCPUnscored
+URL
+Resource Size
+Est Savings
+tigonusa.com 1st party
+1,269.1 KiB	1,208.8 KiB
+TIGON USA Golf Cart Showroom
+<img src="/assets/TIGON_USA_1770662360553-BbekY8F2.png" alt="TIGON USA Golf Cart Showroom" class="w-full h-full object-cover">
+/assets/TIGON_USA….png(tigonusa.com)
+1,269.1 KiB
+1,208.8 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+1,208.8 KiB
+Amazon Web Services other 
+3,046.4 KiB	2,502.0 KiB
+Denago Nomad XL Scarlet
+<img src="https://s3.amazonaws.com/prod.docs.s3/carts/94d8f438-40f1-703d-fb2b-fc8171…" alt="Denago Nomad XL Scarlet" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-h…" loading="lazy" data-testid="img-cart-69e7e001997462982733e999">
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+558.0 KiB
+463.0 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+107.2 KiB
+This image file is larger than it needs to be (1920x1443) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.
+440.4 KiB
+Denago Nomad XL Matte Black
+<img src="https://s3.amazonaws.com/prod.docs.s3/carts/94d8f438-40f1-703d-fb2b-fc8171…" alt="Denago Nomad XL Matte Black" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-h…" loading="lazy" data-testid="img-cart-69e8d8a89974629827376c8b">
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+553.6 KiB
+458.6 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+102.8 KiB
+This image file is larger than it needs to be (1920x1443) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.
+437.0 KiB
+Denago Nomad XL White
+<img src="https://s3.amazonaws.com/prod.docs.s3/carts/94d8f438-40f1-703d-fb2b-fc8171…" alt="Denago Nomad XL White" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-h…" loading="lazy" data-testid="img-cart-69e7a66b99746298272c7024">
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+551.9 KiB
+456.9 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+101.1 KiB
+This image file is larger than it needs to be (1920x1443) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.
+435.6 KiB
+Denago Nomad XL Scarlet
+<img src="https://s3.amazonaws.com/prod.docs.s3/carts/94d8f438-40f1-703d-fb2b-fc8171…" alt="Denago Nomad XL Scarlet" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-h…" loading="lazy" data-testid="img-cart-69e8d9c89974629827379d60">
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+526.8 KiB
+431.8 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+76.0 KiB
+This image file is larger than it needs to be (1920x1443) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.
+415.8 KiB
+Denago Nomad XL Gray
+<img src="https://s3.amazonaws.com/prod.docs.s3/carts/94d8f438-40f1-703d-fb2b-fc8171…" alt="Denago Nomad XL Gray" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-h…" loading="lazy" data-testid="img-cart-69e67e52997462982703e03b">
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+525.8 KiB
+430.8 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+75.0 KiB
+This image file is larger than it needs to be (1920x1443) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.
+415.0 KiB
+Denago Rover XL Matte Black
+<img src="https://s3.amazonaws.com/prod.docs.s3/carts/04c8b4b8-2011-708a-f2d6-0bab1c…" alt="Denago Rover XL Matte Black" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-h…" loading="lazy" data-testid="img-cart-69e676f89974629827015e72">
+…carts/04c8b4b8-2011-708a-f2d6-0bab1c9796b6-177….jpg(s3.amazonaws.com)
+330.4 KiB
+260.8 KiB
+This image file is larger than it needs to be (1920x1443) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.
+260.8 KiB
+LCP request discovery
+Optimize LCP by making the LCP image discoverable from the HTML immediately, and avoiding lazy-loadingLCPUnscored
+lazy load not applied
+fetchpriority=high should be applied
+Request is discoverable in initial document
+TIGON USA Golf Cart Showroom
+<img src="/assets/TIGON_USA_1770662360553-BbekY8F2.png" alt="TIGON USA Golf Cart Showroom" class="w-full h-full object-cover">
+Network dependency tree
+Avoid chaining critical requests by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load.LCPUnscored
+Maximum critical path latency: 1,633 ms
+Initial Navigation
+https://tigonusa.com - 309 ms, 2.40 KiB
+/css2?family=…(fonts.googleapis.com) - 318 ms, 1.81 KiB
+…v12/LDIoaomQN….woff2(fonts.gstatic.com) - 1,546 ms, 27.43 KiB
+/assets/index-CIp-tbdq.js(tigonusa.com) - 978 ms, 524.28 KiB
+/api/carts?pageNumber=0&pageSize=16&isNew=true(tigonusa.com) - 1,623 ms, 3.55 KiB
+/api/stores(tigonusa.com) - 1,621 ms, 1.75 KiB
+/api/brands(tigonusa.com) - 1,631 ms, 0.93 KiB
+/api/slug-map(tigonusa.com) - 1,633 ms, 10.79 KiB
+/assets/index-BzoFwulN.css(tigonusa.com) - 578 ms, 14.76 KiB
+Preconnected origins
+preconnect hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.
+Origin
+Source
+https://fonts.googleapis.com/
+head > link
+<link rel="preconnect" href="https://fonts.googleapis.com">
+https://fonts.gstatic.com/
+head > link
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+Preconnect candidates
+Add preconnect hints to your most important origins, but try to use no more than 4.
+No additional origins are good candidates for preconnecting
+Layout shift culprits
+Layout shifts occur when elements move absent any user interaction. Investigate the causes of layout shifts, such as elements being added, removed, or their fonts changing as the page loads.CLSUnscored
+Element
+Layout shift score
+Total
+0.000
+Nationwide Delivery
+<h3 class="text-sm font-semibold">
+0.000
+…v12/LDIoaomQN….woff2(fonts.gstatic.com)
+Web font
+Optimize DOM size
+LCP breakdown
+3rd parties
+These insights are also available in the Chrome DevTools Performance Panel - record a trace to view more detailed information.
+Diagnostics
+Reduce unused JavaScript Est savings of 195 KiB
+Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. Learn how to reduce unused JavaScript.LCPFCPUnscored
+URL
+Transfer Size
+Est Savings
+Google Tag Manager tag-manager 
+269.4 KiB	126.1 KiB
+/gtm.js?id=GTM-PN5DW55N(www.googletagmanager.com)
+116.3 KiB
+64.3 KiB
+/gtag/js?id=G-2D6M6M9P0L(www.googletagmanager.com)
+153.1 KiB
+61.8 KiB
+tigonusa.com 1st party
+523.3 KiB	69.4 KiB
+/assets/index-CIp-tbdq.js(tigonusa.com)
+523.3 KiB
+69.4 KiB
+Reduce unused CSS Est savings of 11 KiB
+Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. Learn how to reduce unused CSS.LCPFCPUnscored
+URL
+Transfer Size
+Est Savings
+tigonusa.com 1st party
+13.9 KiB	10.8 KiB
+/assets/index-BzoFwulN.css(tigonusa.com)
+13.9 KiB
+10.8 KiB
+Avoid enormous network payloads Total size was 5,192 KiB
+Large network payloads cost users real money and are highly correlated with long load times. Learn how to reduce payload sizes.Unscored
+URL
+Transfer Size
+Amazon Web Services other 
+3,049.1 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+558.4 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+554.0 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+552.3 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+527.2 KiB
+…carts/94d8f438-40f1-703d-fb2b-fc81715c3a61-177….jpg(s3.amazonaws.com)
+526.2 KiB
+…carts/04c8b4b8-2011-708a-f2d6-0bab1c9796b6-177….jpg(s3.amazonaws.com)
+330.9 KiB
+tigonusa.com 1st party
+1,794.1 KiB
+/assets/TIGON_USA….png(tigonusa.com)
+1,269.9 KiB
+/assets/index-CIp-tbdq.js(tigonusa.com)
+524.3 KiB
+Google Tag Manager tag-manager 
+270.8 KiB
+/gtag/js?id=G-2D6M6M9P0L(www.googletagmanager.com)
+153.8 KiB
+/gtm.js?id=GTM-PN5DW55N(www.googletagmanager.com)
+117.0 KiB
+Avoid long main-thread tasks 10 long tasks found
+Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. Learn how to avoid long main-thread tasksTBTUnscored
+URL
+Start Time
+Duration
+tigonusa.com 1st party
+651 ms
+/assets/index-CIp-tbdq.js(tigonusa.com)
+823 ms
+295 ms
+/assets/index-CIp-tbdq.js(tigonusa.com)
+25,075 ms
+153 ms
+https://tigonusa.com
+1,454 ms
+86 ms
+/assets/index-CIp-tbdq.js(tigonusa.com)
+25,266 ms
+67 ms
+/assets/index-CIp-tbdq.js(tigonusa.com)
+25,333 ms
+50 ms
+Google Tag Manager tag-manager 
+341 ms
+/gtag/js?id=G-2D6M6M9P0L(www.googletagmanager.com)
+9,524 ms
+148 ms
+/gtag/js?id=G-2D6M6M9P0L(www.googletagmanager.com)
+9,672 ms
+103 ms
+/gtm.js?id=GTM-PN5DW55N(www.googletagmanager.com)
+15,824 ms
+90 ms
+Unattributable
+336 ms
+Unattributable
+1,118 ms
+183 ms
+Unattributable
+1,301 ms
+153 ms
+User Timing marks and measures 7 user timings
+Consider instrumenting your app with the User Timing API to measure your app's real-world performance during key user experiences. Learn more about User Timing marks.Unscored
+Name
+Type
+Start Time
+Duration
+GTM-G-2D6M6M9P0L:15:17
+Measure
+0.00 ms
+305.10 ms
+GTM-G-2D6M6M9P0L:9:17:14
+Measure
+305.10 ms
+267.41 ms
+GTM-G-2D6M6M9P0L:12:17:14
+Measure
+305.10 ms
+317.54 ms
+GTM-G-2D6M6M9P0L:15
+Mark
+0.00 ms
+GTM-G-2D6M6M9P0L:17
+Mark
+305.10 ms
+GTM-G-2D6M6M9P0L:9:14
+Mark
+572.51 ms
+GTM-G-2D6M6M9P0L:12:14
+Mark
+622.64 ms
+More information about the performance of your application. These numbers don't directly affect the Performance score.
+Passed audits (13)
+Show
+76
+Accessibility
+These checks highlight opportunities to improve the accessibility of your web app. Automatic detection can only detect a subset of issues and does not guarantee the accessibility of your web app, so manual testing is also encouraged.
+Names and labels
+Buttons do not have an accessible name
+When a button doesn't have an accessible name, screen readers announce it as "button", making it unusable for users who rely on screen readers. Learn how to make buttons more accessible.
+Failing Elements
+div.mx-auto > div.flex > div.flex > button.inline-flex
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md…" data-testid="button-theme-toggle">
+div.flex > div.flex > a.sm:hidden > button.inline-flex
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md…" data-testid="button-call-header-mobile">
+div.mx-auto > div.flex > div.flex > button.inline-flex
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md…" data-testid="button-mobile-menu">
+Links do not have a discernible name
+Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. Learn how to make links accessible.
+Failing Elements
+div.mx-auto > div.flex > div.flex > a.sm:hidden
+<a href="tel:1-844-844-6638" class="sm:hidden">
+Image elements do not have [alt] attributes that are redundant text.
+These are opportunities to improve the semantics of the controls in your application. This may enhance the experience for users of assistive technology, like a screen reader.
+Best practices
+[user-scalable="no"] is used in the <meta name="viewport"> element or the [maximum-scale] attribute is less than 5.
+Disabling zooming is problematic for users with low vision who rely on screen magnification to properly see the contents of a web page. Learn more about the viewport meta tag.
+Failing Elements
+head > meta
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+Identical links have the same purpose.
+Links with the same destination should have the same description, to help users understand the link's purpose and decide whether to follow it. Learn more about identical links.Unscored
+Failing Elements
+New Street Legal Electric
+<a href="/golfcart/denago-nomad-xl-scarlet-hatfield-pennsylvania-usa">
+New Street Legal Electric
+<a href="/golfcart/denago-nomad-xl-scarlet-hatfield-pennsylvania-usa-01">
+These items highlight common accessibility best practices.
+Contrast
+Background and foreground colors do not have a sufficient contrast ratio.
+Low-contrast text is difficult or impossible for many users to read. Learn how to provide sufficient color contrast.
+Failing Elements
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e8d9c89974629827379d60">
+New Street Legal Electric Denago Nomad XL Scarlet 2026 4 Passenger MSRP $8,99…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e8d9c89974629827379d60">
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e8d8a89974629827376c8b">
+New Street Legal Electric Denago Nomad XL Matte Black 2026 4 Passenger MSRP $…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e8d8a89974629827376c8b">
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e7e001997462982733e999">
+New Street Legal Electric Denago Nomad XL Scarlet 2026 4 Passenger MSRP $8,99…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e7e001997462982733e999">
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e7a66b99746298272c7024">
+New Street Legal Electric Denago Nomad XL White 2026 4 Passenger MSRP $8,995.…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e7a66b99746298272c7024">
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e67e52997462982703e03b">
+New Street Legal Electric Denago Nomad XL Gray 2026 4 Passenger MSRP $8,995.0…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e67e52997462982703e03b">
+$10,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e676f89974629827015e72">
+New Street Legal Electric Denago Rover XL Matte Black 2026 4 Passenger MSRP $…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e676f89974629827015e72">
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e673c99974629827011e4c">
+New Street Legal Electric Denago Nomad XL Gray 2026 4 Passenger MSRP $8,995.0…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e673c99974629827011e4c">
+$8,995.00
+<p class="text-lg font-bold text-primary leading-none" data-testid="text-price-69e65c7f9974629827fac497">
+New Street Legal Electric Denago Nomad XL Matte Black 2026 4 Passenger MSRP $…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-cart-69e65c7f9974629827fac497">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Hatfield 2333 Bethlehem Pike Hatfield, Pennsylvania 19440 View Location
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T1">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Ocean View 101 NJ-50 Ocean View, New Jersey 08230 View Location
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T2">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Long Pond 4738 PA-115 Long Pond, Pennsylvania 18334 View Location
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T3">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Dover 5158 N Dupont Hwy Dover, Delaware 19901 View Location
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T4">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Scranton 1225 N. Keyser Ave #2 Scranton, Pennsylvania 18504 View Locat…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T5">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Raleigh 2700 South Wilmington Street Raleigh, North Carolina 27603 Vie…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T6">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon South Bend 52129 State Highway 933 South Bend, Indiana 46637 View Loca…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T7">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Gloucester Point 2810 George Washington Memorial Highway Gloucester Poi…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T8">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Bayville 155 Atlantic City Boulevard, Unit 4 Bayville, New Jersey 08721…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T9">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Waretown 526 U.S. 9 Waretown, New Jersey 08758 View Location
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T10">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Orangeburg 4166 North Road Orangeburg, South Carolina 29118 View Locat…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T11">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Lecanto 299 East Gulf to Lake Highway Lecanto, Florida 34461 View Loca…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T12">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Swanton 10420 Airport Highway Swanton, Ohio 43558 View Location
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T13">
+View Location
+<span class="inline-flex items-center gap-0.5 text-xs text-primary mt-1.5 font-medium">
+Tigon Rio Grande 1304 New Jersey 47, Unit B Rio Grande, New Jersey 08242 Vie…
+<div class="shadcn-card rounded-xl border bg-card border-card-border text-card-foregro…" data-testid="card-store-T14">
+Our experts are standing by to help you find the perfect cart. Call now to lear…
+<p class="text-primary-foreground/80 max-w-xl mx-auto mb-8">
+Ready to Find Your Golf Cart? Our experts are standing by to help you find the…
+<section class="py-16 bg-primary text-primary-foreground">
+USA
+<span class="text-primary">
+TIGON USA Your premier destination for new and used golf carts. Top brands, co…
+<footer class="border-t border-white/10" data-testid="footer" style="background-color: rgb(39, 43, 47);">
+1-844-844-6638
+<a href="tel:1-844-844-6638" class="inline-flex items-center gap-2 text-primary font-semibold text-lg hover:op…" data-testid="link-footer-phone">
+TIGON USA Your premier destination for new and used golf carts. Top brands, co…
+<footer class="border-t border-white/10" data-testid="footer" style="background-color: rgb(39, 43, 47);">
+Apply for 0% Financing →
+<a href="https://tigongolfcarts.com/apply-for-financing/" target="_blank" rel="noopener noreferrer" class="inline-block mt-4 text-sm text-primary hover:underline" data-testid="link-footer-apply-cta">
+TIGON USA Your premier destination for new and used golf carts. Top brands, co…
+<footer class="border-t border-white/10" data-testid="footer" style="background-color: rgb(39, 43, 47);">
+Copyright © 2026 – Tigon Golf Carts All rights reserved.
+<p class="text-xs text-white/40">
+TIGON USA Your premier destination for new and used golf carts. Top brands, co…
+<footer class="border-t border-white/10" data-testid="footer" style="background-color: rgb(39, 43, 47);">
+Tigon Golf Carts
+<a href="https://tigongolfcarts.com" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">
+TIGON USA Your premier destination for new and used golf carts. Top brands, co…
+<footer class="border-t border-white/10" data-testid="footer" style="background-color: rgb(39, 43, 47);">
+Links rely on color to be distinguishable.
+Low-contrast text is difficult or impossible for many users to read. Link text that is discernible improves the experience for users with low vision. Learn how to make links distinguishable.
+Failing Elements
+Tigon Golf Carts
+<a href="https://tigongolfcarts.com" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">
+Copyright © 2026 – Tigon Golf Carts All rights reserved.
+<p class="text-xs text-white/40">
+These are opportunities to improve the legibility of your content.
+Navigation
+Heading elements are not in a sequentially-descending order
+Properly ordered headings that do not skip levels convey the semantic structure of the page, making it easier to navigate and understand when using assistive technologies. Learn more about heading order.
+Failing Elements
+Nationwide Delivery
+<h3 class="text-sm font-semibold">
+These are opportunities to improve keyboard navigation in your application.
+Additional items to manually check (10)
+Hide
+Interactive controls are keyboard focusable
+Custom interactive controls are keyboard focusable and display a focus indicator. Learn how to make custom controls focusable.Unscored
+Interactive elements indicate their purpose and state
+Interactive elements, such as links and buttons, should indicate their state and be distinguishable from non-interactive elements. Learn how to decorate interactive elements with affordance hints.Unscored
+The page has a logical tab order
+Tabbing through the page follows the visual layout. Users cannot focus elements that are offscreen. Learn more about logical tab ordering.Unscored
+Visual order on the page follows DOM order
+DOM order matches the visual order, improving navigation for assistive technology. Learn more about DOM and visual ordering.Unscored
+User focus is not accidentally trapped in a region
+A user can tab into and out of any control or region without accidentally trapping their focus. Learn how to avoid focus traps.Unscored
+The user's focus is directed to new content added to the page
+If new content, such as a dialog, is added to the page, the user's focus is directed to it. Learn how to direct focus to new content.Unscored
+HTML5 landmark elements are used to improve navigation
+Landmark elements (<main>, <nav>, etc.) are used to improve the keyboard navigation of the page for assistive technology. Learn more about landmark elements.Unscored
+Offscreen content is hidden from assistive technology
+Offscreen content is hidden with display: none or aria-hidden=true. Learn how to properly hide offscreen content.Unscored
+Custom controls have associated labels
+Custom interactive controls have associated labels, provided by aria-label or aria-labelledby. Learn more about custom controls and labels.Unscored
+Custom controls have ARIA roles
+Custom interactive controls have appropriate ARIA roles. Learn how to add roles to custom controls.Unscored
+These items address areas which an automated testing tool cannot cover. Learn more in our guide on conducting an accessibility review.
+Passed audits (18)
+Hide
+[aria-*] attributes match their roles
+Each ARIA role supports a specific subset of aria-* attributes. Mismatching these invalidates the aria-* attributes. Learn how to match ARIA attributes to their roles.
+[aria-hidden="true"] is not present on the document <body>
+Assistive technologies, like screen readers, work inconsistently when aria-hidden="true" is set on the document <body>. Learn how aria-hidden affects the document body.
+[role]s have all required [aria-*] attributes
+Some ARIA roles have required attributes that describe the state of the element to screen readers. Learn more about roles and required attributes.
+[role] values are valid
+ARIA roles must have valid values in order to perform their intended accessibility functions. Learn more about valid ARIA roles.
+[aria-*] attributes have valid values
+[aria-*] attributes are valid and not misspelled
+Image elements have [alt] attributes
+ARIA attributes are used as specified for the element's role
+Elements use only permitted ARIA attributes
+Document has a <title> element
+<html> element has a [lang] attribute
+<html> element has a valid value for its [lang] attribute
+Lists contain only <li> elements and script supporting elements (<script> and <template>).
+List items (<li>) are contained within <ul>, <ol> or <menu> parent elements
+No element has a [tabindex] value greater than 0
+Touch targets have sufficient size and spacing.
+Document has a main landmark.
+Deprecated ARIA roles were not used
+Not applicable (34)
+Show
+96
+Best Practices
+User Experience
+Serves images with low resolution
+Image natural dimensions should be proportional to the display size and the pixel ratio to maximize image clarity. Learn how to provide responsive images.
+URL
+Displayed size
+Actual size
+Expected size
+tigonusa.com 1st party
+TIGON USA
+<img src="/logo-icon.ico" alt="TIGON USA" class="h-7 w-7">
+/logo-icon.ico(tigonusa.com)
+28 x 28
+32 x 32
+42 x 42
+Trust and Safety
+Ensure CSP is effective against XSS attacks
+A strong Content Security Policy (CSP) significantly reduces the risk of cross-site scripting (XSS) attacks. Learn how to use a CSP to prevent XSSUnscored
+Description
+Directive
+Severity
+No CSP found in enforcement mode
+High
+Use a strong HSTS policy
+Deployment of the HSTS header significantly reduces the risk of downgrading HTTP connections and eavesdropping attacks. A rollout in stages, starting with a low max-age is recommended. Learn more about using a strong HSTS policy.Unscored
+Description
+Directive
+Severity
+No `preload` directive found
+preload
+Medium
+Ensure proper origin isolation with COOP
+The Cross-Origin-Opener-Policy (COOP) can be used to isolate the top-level window from other documents such as pop-ups. Learn more about deploying the COOP header.Unscored
+Description
+Directive
+Severity
+No COOP header found
+High
+Mitigate clickjacking with XFO or CSP
+The X-Frame-Options (XFO) header or the frame-ancestors directive in the Content-Security-Policy (CSP) header control where a page can be embedded. These can mitigate clickjacking attacks by blocking some or all sites from embedding the page. Learn more about mitigating clickjacking.Unscored
+Description
+Severity
+No frame control policy found
+High
+Mitigate DOM-based XSS with Trusted Types
+The require-trusted-types-for directive in the Content-Security-Policy (CSP) header instructs user agents to control the data passed to DOM XSS sink functions. Learn more about mitigating DOM-based XSS with Trusted Types.Unscored
+Description
+Severity
+No `Content-Security-Policy` header with Trusted Types directive found
+High
+General
+Missing source maps for large first-party JavaScript
+Source maps translate minified code to the original source code. This helps developers debug in production. In addition, Lighthouse is able to provide further insights. Consider deploying source maps to take advantage of these benefits. Learn more about source maps.Unscored
+URL
+Map URL
+tigonusa.com 1st party
+/assets/index-CIp-tbdq.js(tigonusa.com)
+Large JavaScript file is missing a source map
+Passed audits (11)
+Hide
+Uses HTTPS
+Avoids deprecated APIs
+Avoids third-party cookies
+Allows users to paste into input fields
+Avoids requesting the geolocation permission on page load
+Avoids requesting the notification permission on page load
+Displays images with correct aspect ratio
+Page has the HTML doctype
+Properly defines charset
+No browser errors logged to the console
+No issues in the Issues panel in Chrome Devtools
+Not applicable (2)
+Hide
+Redirects HTTP traffic to HTTPS
+Make sure that you redirect all HTTP traffic to HTTPS in order to enable secure web features for all your users. Learn more.Unscored
+Detected JavaScript libraries
+All front-end JavaScript libraries detected on the page. Learn more about this JavaScript library detection diagnostic audit.Unscored
+92
+SEO
+These checks ensure that your page is following basic search engine optimization advice. There are many additional factors Lighthouse does not score here that may affect your search ranking, including performance on Core Web Vitals. Learn more about Google Search Essentials.
+Crawling and Indexing
+robots.txt is not valid 1 error found
+If your robots.txt file is malformed, crawlers may not be able to understand how you want your website to be crawled or indexed. Learn more about robots.txt.
+Line #
+Content
+Error
+257
+Sitemap: /sitemap.xml
+Invalid sitemap URL
+To appear in search results, crawlers need access to your app.
+Additional items to manually check (1)
+Hide
+Structured data is valid
+Run the Structured Data Testing Tool to validate structured data. Learn more about Structured Data.Unscored
+Run these additional validators on your site to check additional SEO best practices.
+Passed audits (8)
+Hide
+Page isn’t blocked from indexing
+Document has a <title> element
+Document has a meta description
+Page has successful HTTP status code
+Links have descriptive text
+Links are crawlable
+Image elements have [alt] attributes
+Document has a valid hreflang
+Not applicable (1)
+Hide
+Document has a valid rel=canonical
