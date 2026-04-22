@@ -36,6 +36,7 @@ import { LA_MUN_MAP } from "@/data/la-municipalities";
 import { MI_MUN_MAP } from "@/data/mi-municipalities";
 import { MN_MUN_MAP } from "@/data/mn-municipalities";
 import { MS_MUN_MAP } from "@/data/ms-municipalities";
+import { MO_MUN_MAP } from "@/data/mo-municipalities";
 import { STATE_NAMES, SLUG_TO_ABBR } from "@/data/counties";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
@@ -83,6 +84,7 @@ const STATE_MUN_MAPS: Record<string, Record<string, Record<string, MunData>>> = 
   michigan: MI_MUN_MAP,
   minnesota: MN_MUN_MAP,
   mississippi: MS_MUN_MAP,
+  missouri: MO_MUN_MAP,
 };
 
 function getMunType(m: MunData): string {
