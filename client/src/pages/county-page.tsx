@@ -19,6 +19,7 @@ import { NY_MUN_MAP } from "@/data/ny-municipalities";
 import { RI_MUN_MAP } from "@/data/ri-municipalities";
 import { MA_MUN_MAP } from "@/data/ma-municipalities";
 import { VT_MUN_MAP } from "@/data/vt-municipalities";
+import { ME_MUN_MAP } from "@/data/me-municipalities";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
@@ -410,6 +411,7 @@ export default function CountyPage() {
           "rhode-island": RI_MUN_MAP,
           massachusetts: MA_MUN_MAP,
           vermont: VT_MUN_MAP,
+          maine: ME_MUN_MAP,
         };
         const munMap = STATE_MUN_MAPS[stateParam ?? ""];
         const countyMuns = munMap?.[countyParam ?? ""];
