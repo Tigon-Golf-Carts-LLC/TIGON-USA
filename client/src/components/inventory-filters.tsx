@@ -1,13 +1,15 @@
 import { useState, useEffect, useCallback } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { RotateCcw } from "lucide-react";
+import { RotateCcw, Phone, CreditCard } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Separator } from "@/components/ui/separator";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import type { Store, CartModel } from "@shared/schema";
-import { STATE_ABBREVIATIONS } from "@/lib/constants";
+import { STATE_ABBREVIATIONS, PHONE_TEL, PHONE_NUMBER } from "@/lib/constants";
 import { apiRequest } from "@/lib/queryClient";
+
+const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
 
 export interface FilterState {
   searchText: string;
@@ -279,6 +281,7 @@ export function FilterContent({ filters, onFiltersChange, totalCarts }: Inventor
           ))}
         </FilterSection>
       )}
+
     </div>
   );
 }
@@ -290,6 +293,21 @@ export function InventoryFilters({ filters, onFiltersChange, totalCarts }: Inven
         <ScrollArea className="h-[calc(100vh-6rem)]">
           <div className="pr-4">
             <FilterContent filters={filters} onFiltersChange={onFiltersChange} totalCarts={totalCarts} />
+            {/* CTA buttons — scroll into view below the last filter */}
+            <div className="border-t pt-4 pb-6 space-y-2">
+              <a href={PHONE_TEL} className="block" data-testid="button-sidebar-call">
+                <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground gap-2 text-sm">
+                  <Phone className="h-4 w-4 shrink-0" />
+                  Call Now
+                </Button>
+              </a>
+              <a href={APPLY_URL} target="_blank" rel="noopener noreferrer" className="block" data-testid="button-sidebar-apply">
+                <Button variant="outline" className="w-full gap-2 text-sm">
+                  <CreditCard className="h-4 w-4 shrink-0" />
+                  Apply for 0% Financing
+                </Button>
+              </a>
+            </div>
           </div>
         </ScrollArea>
       </div>
