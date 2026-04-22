@@ -74,6 +74,8 @@ function Router() {
       <Switch>
       <Route path="/" component={Home} />
       <Route path="/inventory" component={Inventory} />
+      <Route path="/inventory/new" component={Inventory} />
+      <Route path="/inventory/used" component={Inventory} />
       <Route path="/golfcart/:slug" component={CartDetail} />
       <Route path="/financing" component={Financing} />
       <Route path="/denago" component={DenagoPage} />

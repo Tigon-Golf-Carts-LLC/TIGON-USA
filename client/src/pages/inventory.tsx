@@ -22,15 +22,17 @@ interface SlugMap {
 const PAGE_SIZE = 20;
 
 export default function Inventory() {
+  const [location] = useLocation();
   const searchString = useSearch();
   const params = new URLSearchParams(searchString);
 
   const [filters, setFilters] = useState<FilterState>(() => {
     const initial = { ...defaultFilters };
-    if (params.get("isNew") === "true") initial.isNew = true;
-    if (params.get("isUsed") === "true") initial.isUsed = true;
+    if (location === "/inventory/new" || params.get("isNew") === "true") initial.isNew = true;
+    if (location === "/inventory/used" || params.get("isUsed") === "true") initial.isUsed = true;
     if (params.get("make")) initial.makes = [params.get("make")!];
     if (params.get("search")) initial.searchText = params.get("search")!;
+    if (params.get("storeIds")) initial.storeIds = params.get("storeIds")!.split(",");
     return initial;
   });
 
@@ -106,7 +108,11 @@ export default function Inventory() {
     <div className="mx-auto max-w-7xl px-4 py-6">
       <div className="mb-6">
         <h1 className="text-2xl font-bold" data-testid="text-inventory-title">
-          Golf Cart Inventory
+          {location === "/inventory/new"
+            ? "New Golf Cart Inventory"
+            : location === "/inventory/used"
+            ? "Used Golf Cart Inventory"
+            : "Golf Cart Inventory"}
         </h1>
         <p className="text-sm text-muted-foreground mt-1" data-testid="text-inventory-count">
           {data ? `${data.totalCarts.toLocaleString()} vehicles found` : "Loading inventory..."}

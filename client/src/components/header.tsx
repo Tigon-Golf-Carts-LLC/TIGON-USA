@@ -30,8 +30,8 @@ const brandLinks = [
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/inventory", label: "Inventory" },
-  { href: "/inventory?isNew=true", label: "New Carts" },
-  { href: "/inventory?isUsed=true", label: "Used Carts" },
+  { href: "/inventory/new", label: "New Carts" },
+  { href: "/inventory/used", label: "Used Carts" },
   { href: "/financing", label: "Financing" },
 ];
 

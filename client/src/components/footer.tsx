@@ -63,8 +63,8 @@ export function Footer() {
               {[
                 { label: "Home", href: "/" },
                 { label: "All Inventory", href: "/inventory" },
-                { label: "New Carts", href: "/inventory?isNew=true" },
-                { label: "Used Carts", href: "/inventory?isUsed=true" },
+                { label: "New Carts", href: "/inventory/new" },
+                { label: "Used Carts", href: "/inventory/used" },
                 { label: "Financing", href: "/financing" },
                 { label: "Locations", href: "/location" },
               ].map(({ label, href }) => (

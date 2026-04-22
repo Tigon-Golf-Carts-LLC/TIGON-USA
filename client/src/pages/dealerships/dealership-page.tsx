@@ -192,12 +192,12 @@ export default function DealershipPage() {
               </p>
             </div>
             <div className="flex items-center gap-2">
-              <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}&isNew=true` : "/inventory?isNew=true"}>
+              <Link href={isLocationFiltered && storeId ? `/inventory/new?storeIds=${storeId}` : "/inventory/new"}>
                 <Button variant="outline" size="sm" data-testid={`button-view-new-${dealer.slug}`}>
                   View New
                 </Button>
               </Link>
-              <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}&isUsed=true` : "/inventory?isUsed=true"}>
+              <Link href={isLocationFiltered && storeId ? `/inventory/used?storeIds=${storeId}` : "/inventory/used"}>
                 <Button variant="outline" size="sm" data-testid={`button-view-used-${dealer.slug}`}>
                   View Used
                 </Button>
@@ -215,7 +215,7 @@ export default function DealershipPage() {
           <div className="mb-8">
             <div className="flex items-center justify-between mb-4">
               <h3 className="text-lg font-semibold">New Golf Carts</h3>
-              <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}&isNew=true` : "/inventory?isNew=true"}>
+              <Link href={isLocationFiltered && storeId ? `/inventory/new?storeIds=${storeId}` : "/inventory/new"}>
                 <Button variant="ghost" size="sm" className="text-primary" data-testid={`button-all-new-${dealer.slug}`}>
                   See All New <ChevronRight className="h-4 w-4 ml-1" />
                 </Button>
@@ -237,7 +237,7 @@ export default function DealershipPage() {
           <div>
             <div className="flex items-center justify-between mb-4">
               <h3 className="text-lg font-semibold">Used Golf Carts</h3>
-              <Link href={isLocationFiltered && storeId ? `/inventory?storeIds=${storeId}&isUsed=true` : "/inventory?isUsed=true"}>
+              <Link href={isLocationFiltered && storeId ? `/inventory/used?storeIds=${storeId}` : "/inventory/used"}>
                 <Button variant="ghost" size="sm" className="text-primary" data-testid={`button-all-used-${dealer.slug}`}>
                   See All Used <ChevronRight className="h-4 w-4 ml-1" />
                 </Button>
