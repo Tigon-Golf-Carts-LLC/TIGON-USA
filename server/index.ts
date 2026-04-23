@@ -25,7 +25,6 @@ app.use(express.urlencoded({ extended: false }));
 // Security headers
 app.use((_req, res, next) => {
   res.setHeader("X-Content-Type-Options", "nosniff");
-  res.setHeader("X-Frame-Options", "SAMEORIGIN");
   res.setHeader("Referrer-Policy", "strict-origin-when-cross-origin");
   res.setHeader("Permissions-Policy", "camera=(), microphone=(), geolocation=()");
   res.setHeader(
@@ -43,7 +42,7 @@ app.use((_req, res, next) => {
       "connect-src 'self' https://api.tigondms.com https://www.google-analytics.com https://region1.google-analytics.com https://static.cloudflareinsights.com https://s3.amazonaws.com https://unpkg.com",
       "worker-src 'self' blob: https://unpkg.com",
       "frame-src https://www.google.com https://maps.google.com https://www.googletagmanager.com",
-      "frame-ancestors 'self'",
+      "frame-ancestors 'self' https://*.replit.dev https://*.picard.replit.dev https://*.replit.com https://replit.com",
     ].join("; "),
   );
   next();
