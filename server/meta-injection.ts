@@ -391,6 +391,19 @@ export function generateMeta(pathname: string, lookupCart: CartLookup, getInvent
     return { title, description: desc, ogTitle: `TIGON USA Golf Cart Dealership — ${city}`, ogDescription: `Shop golf carts at TIGON USA ${city}. New & used electric and street-legal carts. 0% financing. Call ${PHONE_DISPLAY}.`, jsonLd, bodyHtml };
   }
 
+  // ── Sitemap ────────────────────────────────────────────────────────────────
+
+  if (seg0 === "sitemap") {
+    const title = "Sitemap | TIGON USA Golf Cart Dealership";
+    const desc = "Complete sitemap for TIGON USA — all pages including inventory, brands, dealership locations, state & county golf cart pages, financing, and policies.";
+    const bodyHtml = wrap(
+      h1("TIGON USA Website Sitemap") +
+      p(desc) +
+      ul(["Inventory Pages", "Brand Pages (DENAGO, EVOLUTION, SWIFT EV, TEKO EV, TARA EV & more)", "14 Dealership Locations", "50 State Golf Cart Pages", "3,200+ County Pages", "22,000+ Municipality Pages", "Financing & Policy Pages"])
+    );
+    return { title, description: desc, ogTitle: title, ogDescription: desc, jsonLd: "", bodyHtml };
+  }
+
   // ── Financing ──────────────────────────────────────────────────────────────
 
   if (seg0 === "financing") {

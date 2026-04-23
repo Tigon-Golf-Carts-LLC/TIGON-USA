@@ -65,6 +65,7 @@ const TaxonomyArchive  = lazy(() => import("@/pages/catalog/taxonomy-archive"));
 const CountyPage       = lazy(() => import("@/pages/county-page"));
 const TownPage         = lazy(() => import("@/pages/town-page"));
 const CatalogAdmin     = lazy(() => import("@/pages/admin/catalog-admin"));
+const SitemapPage      = lazy(() => import("@/pages/sitemap"));
 const NotFound         = lazy(() => import("@/pages/not-found"));
 
 function PageLoader() {
@@ -134,6 +135,7 @@ function Router() {
           <Route path="/cricket" component={CricketPage} />
           <Route path="/cricket/:model" component={CricketModelPage} />
           <Route path="/location" component={Locations} />
+          <Route path="/sitemap" component={SitemapPage} />
           <Route path="/admin/catalog" component={CatalogAdmin} />
           <Route path="/catalog/:taxonomySlug/:termSlug">
             {() => <TaxonomyArchive mode="full" />}
