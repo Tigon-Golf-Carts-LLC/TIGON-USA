@@ -223,6 +223,24 @@ function scheduleNextRefresh() {
 
 // ─────────────────────────────────────────────────────────────────────────────
 
+export function getCartMetaBySlug(slug: string): { make: string; model: string; year: string; condition: string; color?: string } | null {
+  const cachedSlugMap = getCached("slugMap");
+  if (!cachedSlugMap) return null;
+  const cartId = cachedSlugMap.slugToId[slug];
+  if (!cartId) return null;
+  const stored = inventoryStore.get(cartId);
+  if (!stored) return null;
+  const d = stored.data;
+  const make = d?.cartType?.make || "";
+  const model = d?.cartType?.model || "";
+  const year = d?.cartType?.year ? String(d.cartType.year) : "";
+  const color = d?.cartAttributes?.cartColor || undefined;
+  const currentYear = new Date().getFullYear();
+  const cartYear = d?.cartType?.year ? Number(d.cartType.year) : currentYear;
+  const condition = d?.isUsed || cartYear < currentYear ? "Used" : "New";
+  return { make, model, year, condition, color };
+}
+
 export async function registerRoutes(
   httpServer: Server,
   app: Express

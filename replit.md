@@ -29,7 +29,7 @@ The website is built with a React, TypeScript, and Vite frontend utilizing Tailw
 - **Scheduled Tasks:** Daily inventory refresh at 11 PM EST and on server boot, with background image fetching.
 - **Monroney Sticker:** PDFs rendered as canvas using `pdfjs-dist`.
 - **Related Products Scoring:** Server-side logic to recommend products based on shared terms, make, model, and power type.
-- **SEO:** Dynamic meta tags and structured content for state, county, and municipality pages.
+- **SEO:** Server-side meta tag injection (`server/meta-injection.ts`) for every page type. Express rewrites `<title>`, `<meta name="description">`, `<meta property="og:title">`, `<meta property="og:description">`, `<meta property="og:url">`, and `<link rel="canonical">` on every request before serving HTML — so Google reads unique, accurate tags in raw source. Covers home, inventory, product (`/golfcart/:slug`), brand, brand-model, dealership, state (52 entries), county, and town pages. All descriptions include "golf carts" and the location. Cart lookup uses the in-memory inventory store via `getCartMetaBySlug()` exported from `server/routes.ts`.
 
 ## External Dependencies
 - **Tigon DMS API:**
