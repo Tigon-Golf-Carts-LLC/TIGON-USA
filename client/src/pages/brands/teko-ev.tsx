@@ -7,7 +7,7 @@ import { tekoEvModels } from "@/data/teko-ev-models";
 
 const BRAND_COLOR = "#c2410c";
 const ACCENT_COLOR = "#ea580c";
-const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
+const APPLY_URL = "/financing";
 
 export default function TekoEvPage() {
   return (

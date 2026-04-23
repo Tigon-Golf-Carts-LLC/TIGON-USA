@@ -7,7 +7,7 @@ import { swiftEvModels } from "@/data/swift-ev-models";
 
 const BRAND_COLOR = "#0284c7";
 const ACCENT_COLOR = "#0ea5e9";
-const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
+const APPLY_URL = "/financing";
 
 export default function SwiftEvPage() {
   return (

@@ -8,7 +8,7 @@ import { POLICY_GROUPS } from "@/data/policies";
 import { DEALERSHIPS } from "@/data/dealerships";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 
-const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
+const APPLY_URL = "/financing";
 
 const SOCIAL_LINKS = [
   { icon: SiFacebook, href: "https://www.facebook.com/TigonGolfCarts/", label: "Facebook" },

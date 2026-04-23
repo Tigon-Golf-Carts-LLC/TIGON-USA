@@ -9,7 +9,7 @@ import type { Store, CartModel } from "@shared/schema";
 import { STATE_ABBREVIATIONS, PHONE_TEL, PHONE_NUMBER } from "@/lib/constants";
 import { apiRequest } from "@/lib/queryClient";
 
-const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
+const APPLY_URL = "/financing";
 
 export interface FilterState {
   searchText: string;

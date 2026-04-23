@@ -14,7 +14,7 @@ import type { CartsResponse, Store } from "@shared/schema";
 import heroBg from "@assets/TIGON_USA_1770662360553.png";
 import NotFound from "@/pages/not-found";
 
-const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
+const APPLY_URL = "/financing";
 
 interface SlugMap {
   slugToId: Record<string, string>;

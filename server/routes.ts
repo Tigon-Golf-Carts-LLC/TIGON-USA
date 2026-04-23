@@ -698,6 +698,9 @@ export async function registerRoutes(
   // Backward-compat redirect for old core-sitemap.xml URL
   app.get("/core-sitemap.xml", (_req, res) => res.redirect(301, "/pages-sitemap.xml"));
 
+  // Redirect old apply-for-financing URL to the financing page
+  app.get(["/apply-for-financing", "/apply-for-financing/"], (_req, res) => res.redirect(301, "/financing"));
+
   // ── BRAND SITEMAP (all brand landing pages) ───────────────────────────────
   app.get("/brand-sitemap.xml", (req, res) => {
     const cached = getCached("sitemapBrand");

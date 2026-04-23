@@ -7,7 +7,7 @@ import { evolutionModels } from "@/data/evolution-models";
 
 const BRAND_COLOR = "#c8102e";
 const ACCENT_COLOR = "#8b0f22";
-const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
+const APPLY_URL = "/financing";
 
 const SERIES_ORDER = ["CLASSIC", "D3", "D5 MAVERICK", "D5 RANGER", "CARRIER", "D-MAX", "FORESTER", "TURFMAN"];
 

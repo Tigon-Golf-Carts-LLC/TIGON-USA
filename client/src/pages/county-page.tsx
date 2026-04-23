@@ -61,7 +61,7 @@ import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
 
-const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
+const APPLY_URL = "/financing";
 
 function getCountyType(c: CountyData): string {
   if (c.s === "LA") return "Parish";

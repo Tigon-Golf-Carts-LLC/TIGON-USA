@@ -22,7 +22,7 @@ function getDealerSlug(store: Store): string | undefined {
   return DEALERSHIPS.find((d) => d.city.toLowerCase() === city)?.slug;
 }
 
-const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
+const APPLY_URL = "/financing";
 
 interface SlugMap {
   slugToId: Record<string, string>;
