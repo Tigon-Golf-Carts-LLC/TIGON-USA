@@ -1,0 +1,392 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Golf Cart Sales, Golf Cart Rentals, Golf Cart Repair, Golf Cart Towing, Golf Cart Parts, Golf Cart Maintenance, Golf Cart Service",
+  "provider": {
+    "@type": "Golf Cart Dealership",
+    "name": "Tigon USA",
+    "image": "/favicon.ico",
+    "telephone": "1-844-844-6638",
+    "additionalTelephone": "215-595-8736",
+    "additionalTelephone": "609-840-0404",
+    "additionalTelephone": "570-580-0567",
+    "additionalTelephone": "302-546-0010",
+    "additionalTelephone": "570-344-4443",
+    "additionalTelephone": "984-489-0296",
+    "additionalTelephone": "574-703-0456",
+    "additionalTelephone": "804-792-0234",
+    "additionalTelephone": "732-908-7166",
+    "additionalTelephone": "732-998-8146",
+    "additionalTelephone": "803-596-0246",
+    "additionalTelephone": "419-402-8400",
+    "additionalTelephone": "352-453-0345",
+    "additionalTelephone": "609-551-0234",
+    "url": "https://tigonusa.com/",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "{city) or {address}",
+      "addressLocality": "{town}",
+      "addressRegion": "{state}",
+      "postalCode": "{zip code}",
+      "addressCountry": "US"
+    }
+  },
+  "areaServed": {
+    "@type": "Place",
+    "geoRadius": {
+      "@type": "GeoCircle",
+      "geoMidpoint": {
+        "@type": "GeoCoordinates",
+        "latitude": “”,
+        "longitude": “”
+      },
+      "radius": 1000000
+    },
+    "name": "Global"
+  },
+  "availableChannel": {
+    "@type": "ServiceChannel",
+    "servicePhone": {
+      "@type": "ContactPoint",
+      "telephone": "1-844-844-6638",
+      "contactType": "Customer Service"
+    }
+  },
+  "description": "Offering new golf carts and used golf cart sales, as well as repair and maintenance services. We serve a wide geographical area with top-notch customer support and a range of solutions for all your golf cart needs.",
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "USD",
+    "price": "Contact for Pricing"
+  }<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AggregateRating",
+  "itemReviewed": {
+    "@type": "LocalBusiness",
+    "name": "Tigon USA",
+    "url": "https://tigonusa.com/",
+    "image": "/favicon.ico"
+  },
+  "ratingValue": "4.9",
+  "bestRating": "5",
+  "reviewCount": "242"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "name": "New Golf Carts",
+      "description": "A wide range of new golf carts for personal, commercial, or recreational use.",
+      "brand": "Tigon USA",
+      "url": "https://tigonusa.com/inventory/new",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Used Golf Carts",
+      "description": "Quality pre-owned golf carts available at affordable prices.",
+      "brand": "Tigon USA",
+      "url": "https://tigonusa.com/inventory/used",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Low Speed Vehicles (LSV)",
+      "description": "Street-legal low-speed vehicles for use in neighborhoods and other designated areas.",
+      "brand": "Tigon USA",
+      "url": "https://tigonusa.com/inventory",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Neighborhood Electric Vehicles (NEV)",
+      "description": "Eco-friendly electric vehicles designed for short-distance commuting within neighborhoods.",
+      "brand": "Tigon USA",
+      "url": "https://tigonusa.com/inventory",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Medium Speed Vehicles (MSV)",
+      "description": "Medium-speed vehicles perfect for safe and efficient transportation.",
+      "brand": "Tigon USA",
+      "url": "https://tigonusa.com/inventory",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "YAMAHA® Golf Carts",
+      "description": "Premium Yamaha® golf carts available in various models.",
+      "brand": "YAMAHA®",
+      "url": "https://tigonusa.com/yamaha",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "TOMBERLIN® Golf Carts",
+      "description": "High-performance Tomberlin® golf carts for residential and commercial use.",
+      "brand": "TOMBERLIN®",
+      "url": "https://tigonusa.com/tomberline",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "SWIFT® Golf Carts",
+      "description": "Swift® golf carts that offer a perfect balance of style and performance.",
+      "brand": "SWIFT®",
+      "url": "https://tigonusa.com/swift-ev",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "STAR EV® Golf Carts",
+      "description": "Eco-friendly STAR EV® golf carts for a smooth ride and efficient performance.",
+      "brand": "STAR EV®",
+      "url": "https://tigonusa.com/star",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "ROYAL EV® Golf Carts",
+      "description": "Luxurious and high-quality Royal EV® golf carts.",
+      "brand": "ROYAL EV®",
+      "url": "https://tigonusa.com/royal",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "ATLAS® Golf Carts",
+      "description": "Rugged and dependable Atlas® golf carts for all your outdoor needs.",
+      "brand": "ATLAS®",
+      "url": "https://tigonusa.com/atlas",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": COLEMAN® Golf Carts",
+      "description": "Electric COLEMAN® golf carts known for their advanced technology and efficiency.",
+      "brand": "COLEMAN®",
+      "url": "https://tigonusa.com/coleman",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "ICON® Golf Carts",
+      "description": "Stylish and reliable ICON® golf carts for a premium experience.",
+      "brand": "ICON®",
+      "url": "https://tigonusa.com/icon",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "EZGO® Golf Carts",
+      "description": "EZGO® golf carts that combine durability with comfort for an exceptional ride.",
+      "brand": "EZGO®",
+      "url": "https://tigonusa.com/ezgo",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "EVOLUTION® Golf Carts",
+      "description": "Evolution® golf carts with modern designs and cutting-edge performance.",
+      "brand": "EVOLUTION®",
+      "url": "https://tigonusa.com/evolution",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "EPIC® Golf Carts",
+      "description": "EPIC® golf carts designed for high performance and style.",
+      "brand": "EPIC®",
+      "url": "https://tigonusa.com/epic",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "DENAGO® Golf Carts",
+      "description": "Innovative DENAGO® electric vehicles with state-of-the-art technology.",
+      "brand": "DENAGO®",
+      "url": "https://tigonusa.com/denago",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "CLUB CAR® Golf Carts",
+      "description": "CLUB CAR® golf carts, known for their durability and innovative features.",
+      "brand": "CLUB CAR®",
+      "url": "https://tigonusa.com/club-car",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "BINTELLI® Golf Carts",
+      "description": "Affordable and reliable BINTELLI® golf carts for various applications.",
+      "brand": "BINTELLI®",
+      "url": "https://tigonusa.com/bintelli",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "TARA® Golf Carts",
+      "description": "Unique and customized golf carts designed to meet your specific needs.",
+      "brand": "TARA®",
+      "url": "https://tigonusa.com/tara-ev",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "TEKO® Golf Carts",
+      "description": "Unique and customized golf carts designed to meet your specific needs.",
+      "brand": "TEKO®",
+      "url": "https://tigonusa.com/teko-ev",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+ }
+    },
+    {
+      "@type": "Product",
+      "name": "COLUMBIA® Golf Carts",
+      "description": "Unique and customized COLUMBIA® golf carts designed to meet your specific needs.",
+      "brand": "COLUMBIA®",
+      "url": "https://tigonusa.com/columbia",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+ }
+    },
+    {
+      "@type": "Product",
+      "name": "CRICKET® Golf Carts",
+      "description": "Unique and customized CRICKET® golf carts designed to meet your specific needs.",
+      "brand": "CRICKET®",
+      "url": "https://tigonusa.com/cricket",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+ }
+    },
+    {
+      "@type": "Product",
+      "name": "CUSHMAN®Golf Carts",
+      "description": "Unique and customized CCUSHMAN® golf carts designed to meet your specific needs.",
+      "brand": "CUSHMAN®",
+      "url": "https://tigonusa.com/cushman",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "price": "Contact for Pricing"
+ }
+    },
+    {
+   </script>
