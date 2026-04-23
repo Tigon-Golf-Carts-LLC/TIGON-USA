@@ -6,7 +6,7 @@ import { useTheme } from "@/components/theme-provider";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import { useState, useRef, useEffect } from "react";
 
-const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
+const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
 
 const brandLinks = [
   { href: "/atlas", label: "ATLAS" },

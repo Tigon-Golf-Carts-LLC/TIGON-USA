@@ -7,7 +7,7 @@ import { denagoModels } from "@/data/denago-models";
 
 const BRAND_COLOR = "#1a2e6b";
 const ACCENT_COLOR = "#2563eb";
-const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
+const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
 
 export default function DenagoPage() {
   return (

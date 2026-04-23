@@ -6,7 +6,7 @@ import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { BrandConfig } from "@/data/brands-config";
 import type { VehicleModel } from "@/data/denago-models";
 
-const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
+const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
 
 const HIGHLIGHT_ICONS = [Zap, Shield, Users, Gauge];
 

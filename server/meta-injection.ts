@@ -14,7 +14,7 @@ export interface PageMeta {
 type CartLookup = (slug: string) => { make: string; model: string; year: string; condition: string; color?: string } | null;
 type InventoryLookup = () => InventorySSRItem[];
 
-const BASE_URL = "https://tigongolfcarts.com";
+const BASE_URL = "https://tigonusa.com";
 const PHONE = "+18448446638";
 const PHONE_DISPLAY = "1-844-844-6638";
 
@@ -544,7 +544,7 @@ export function generateMeta(pathname: string, lookupCart: CartLookup, getInvent
 // ── HTML injection ────────────────────────────────────────────────────────────
 
 export function injectMeta(html: string, meta: PageMeta, pathname: string): string {
-  const baseUrl = "https://tigongolfcarts.com";
+  const baseUrl = "https://tigonusa.com";
   const canonical = `${baseUrl}${pathname}`;
   const safeTitle = escapeHtml(meta.title);
   const safeDesc = escapeHtml(meta.description);

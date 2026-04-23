@@ -8,7 +8,7 @@ import { POLICY_GROUPS } from "@/data/policies";
 import { DEALERSHIPS } from "@/data/dealerships";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 
-const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
+const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
 
 const SOCIAL_LINKS = [
   { icon: SiFacebook, href: "https://www.facebook.com/TigonGolfCarts/", label: "Facebook" },
@@ -229,7 +229,7 @@ export function Footer() {
           <p className="text-xs text-white/60">
             Copyright &copy; {new Date().getFullYear()} &ndash;{" "}
             <a
-              href="https://tigongolfcarts.com"
+              href="https://tigonusa.com"
               target="_blank"
               rel="noopener noreferrer"
               className="text-white/80 hover:text-white underline underline-offset-2 transition-colors"

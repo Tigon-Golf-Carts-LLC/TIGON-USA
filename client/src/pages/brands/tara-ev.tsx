@@ -7,7 +7,7 @@ import { taraEvModels } from "@/data/tara-ev-models";
 
 const BRAND_COLOR = "#6d28d9";
 const ACCENT_COLOR = "#7c3aed";
-const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
+const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
 
 export default function TaraEvPage() {
   return (

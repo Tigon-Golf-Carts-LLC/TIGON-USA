@@ -38,7 +38,7 @@ app.use((_req, res, next) => {
       "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com https://unpkg.com",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com",
-      "img-src 'self' data: blob: https://s3.amazonaws.com https://tigongolfcarts.com https://www.googletagmanager.com",
+      "img-src 'self' data: blob: https://s3.amazonaws.com https://tigonusa.com https://www.googletagmanager.com",
       "connect-src 'self' https://api.tigondms.com https://www.google-analytics.com https://region1.google-analytics.com https://static.cloudflareinsights.com https://s3.amazonaws.com https://unpkg.com",
       "worker-src 'self' blob: https://unpkg.com",
       "frame-src https://www.google.com https://maps.google.com https://www.googletagmanager.com",

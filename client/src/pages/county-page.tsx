@@ -61,7 +61,7 @@ import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 import type { CartsResponse } from "@shared/schema";
 import NotFound from "@/pages/not-found";
 
-const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
+const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
 
 function getCountyType(c: CountyData): string {
   if (c.s === "LA") return "Parish";
@@ -222,7 +222,7 @@ const COPY_VARIANTS: CopyVariant[] = [
     h5: (n, s) => `Buy or Finance a Golf Cart in ${n} at 0% APR`,
     h5body: (n, s) => `Owning a golf cart in ${n}, ${s} is more affordable than ever. TIGON USA's 0% APR financing means no interest for up to 36 months on qualifying models. Whether you're buying one cart for personal use or several for a resort operation, our financing team will find the right plan.`,
     h6: (n, s) => `TIGON USA — Proud to Serve ${n}, ${s}`,
-    h6body: (n, s) => `TIGON USA is proud to serve the golf cart needs of ${n}, ${s} — from first-time buyers to seasoned enthusiasts. Our team is easy to reach, our prices are transparent, and our inventory is always fresh. Call ${PHONE_NUMBER} or apply for financing at tigongolfcarts.com/apply.`,
+    h6body: (n, s) => `TIGON USA is proud to serve the golf cart needs of ${n}, ${s} — from first-time buyers to seasoned enthusiasts. Our team is easy to reach, our prices are transparent, and our inventory is always fresh. Call ${PHONE_NUMBER} or apply for financing at tigonusa.com/apply.`,
     features: (n, s) => [`Resort & vacation property golf carts`, `Retirement community favorites in ${n}`, "Comfortable, quiet electric models", "0% financing on select models"],
   },
 ];

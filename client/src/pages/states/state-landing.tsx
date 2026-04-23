@@ -22,7 +22,7 @@ function getDealerSlug(store: Store): string | undefined {
   return DEALERSHIPS.find((d) => d.city.toLowerCase() === city)?.slug;
 }
 
-const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
+const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
 
 interface SlugMap {
   slugToId: Record<string, string>;
@@ -77,7 +77,7 @@ export default function StateLandingPage() {
       (canonical as HTMLLinkElement).rel = "canonical";
       document.head.appendChild(canonical);
     }
-    (canonical as HTMLLinkElement).href = `https://tigongolfcarts.com/${stateData.slug}`;
+    (canonical as HTMLLinkElement).href = `https://tigonusa.com/${stateData.slug}`;
   }, [stateData]);
 
   if (!stateData) return <NotFound />;

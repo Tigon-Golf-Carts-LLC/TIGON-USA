@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Phone, Zap, Shield, Award, Settings, Users, Gauge, ChevronRight, ExternalLink } from "lucide-react";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/constants";
 
-const APPLY_URL = "https://tigongolfcarts.com/apply-for-financing/";
+const APPLY_URL = "https://tigonusa.com/apply-for-financing/";
 
 interface VehicleModel {
   slug: string;
