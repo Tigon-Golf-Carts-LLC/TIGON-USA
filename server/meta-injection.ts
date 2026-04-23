@@ -646,13 +646,14 @@ export function injectMeta(html: string, meta: PageMeta, pathname: string): stri
   ].join("\n    ");
 
   return html
-    .replace(/<title>[^<]*<\/title>/, "")
-    .replace(/<meta name="description"[^>]*\/>/g, "")
-    .replace(/<meta property="og:title"[^>]*\/>/g, "")
-    .replace(/<meta property="og:description"[^>]*\/>/g, "")
-    .replace(/<meta property="og:url"[^>]*\/>/g, "")
-    .replace(/<meta property="og:type"[^>]*\/>/g, "")
-    .replace(/<link rel="canonical"[^>]*\/>/g, "")
+    .replace(/[ \t]*<title>[^<]*<\/title>\n?/g, "")
+    .replace(/[ \t]*<meta name="description"[^>]*\/>\n?/g, "")
+    .replace(/[ \t]*<meta property="og:title"[^>]*\/>\n?/g, "")
+    .replace(/[ \t]*<meta property="og:description"[^>]*\/>\n?/g, "")
+    .replace(/[ \t]*<meta property="og:url"[^>]*\/>\n?/g, "")
+    .replace(/[ \t]*<meta property="og:type"[^>]*\/>\n?/g, "")
+    .replace(/[ \t]*<link rel="canonical"[^>]*\/>\n?/g, "")
+    .replace(/(\n[ \t]*){3,}/g, "\n")
     .replace("</head>", `    ${headTags}\n  </head>`)
     .replace('<div id="root"></div>', `<div id="root">${meta.bodyHtml}</div>`);
 }
