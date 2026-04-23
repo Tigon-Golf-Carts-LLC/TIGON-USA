@@ -169,8 +169,19 @@ const STATE_MUNI_CODE: Record<string, string> = {
 interface MuniEntry { county: string; countySlug: string; name: string; slug: string; }
 
 // ─────────────────────────────────────────────
-// Link helpers
+// Helpers
 // ─────────────────────────────────────────────
+
+function toTagSlug(tag: string): string {
+  return tag
+    .toLowerCase()
+    .replace(/®/g, "")
+    .replace(/[^a-z0-9\s-]/g, "")
+    .trim()
+    .replace(/\s+/g, "-")
+    .replace(/-+/g, "-")
+    .replace(/^-|-$/g, "");
+}
 
 function SL({ to, children }: { to: string; children: React.ReactNode }) {
   return (
@@ -445,7 +456,9 @@ export default function SitemapPage() {
               </h2>
               <ul className="space-y-1 text-sm list-disc list-inside text-foreground/90">
                 {PRODUCT_TAGS.map(tag => (
-                  <li key={tag}>{tag}</li>
+                  <li key={tag}>
+                    <SL to={`/tag/${toTagSlug(tag)}`}>{tag}</SL>
+                  </li>
                 ))}
               </ul>
             </>
