@@ -64,10 +64,7 @@ export default function Home() {
               <span className="text-white">TIGON USA</span>
               <span className="text-red-400 block mt-1">Active Dealership<br/>Golf Cart Inventory Resource</span>
             </h1>
-            <p className="text-lg sm:text-xl text-white/80 max-w-2xl mb-8 leading-relaxed" data-testid="text-hero-description">
-              Browse our extensive inventory of new and used golf carts from top brands.
-              Street legal, electric, gas, and more — available at locations across the East Coast.
-            </p>
+            <p className="text-lg sm:text-xl text-white/80 max-w-2xl mb-8 leading-relaxed" data-testid="text-hero-description">Browse our extensive inventory of new and used golf carts from top brands. Street legal, electric, gas, and more — available at locations across the United States Of America</p>
             <div className="flex flex-wrap items-center gap-3">
               <Link href="/inventory">
                 <Button size="lg" data-testid="button-browse-inventory">
