@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { useLocation, useSearch } from "wouter";
+import { useLocation, useSearch, useParams } from "wouter";
 import { Search, ArrowUpDown, ChevronLeft, ChevronRight, SlidersHorizontal, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -21,8 +21,13 @@ interface SlugMap {
 
 const PAGE_SIZE = 20;
 
+function slugToTagName(slug: string): string {
+  return slug.replace(/-/g, " ").toUpperCase();
+}
+
 export default function Inventory() {
   const [location] = useLocation();
+  const { termSlug } = useParams<{ termSlug?: string }>();
   const searchString = useSearch();
   const params = new URLSearchParams(searchString);
 
@@ -127,7 +132,9 @@ export default function Inventory() {
     <div className="mx-auto max-w-7xl px-4 py-6">
       <div className="mb-6">
         <h1 className="text-2xl font-bold" data-testid="text-inventory-title">
-          {location === "/inventory/new"
+          {termSlug
+            ? slugToTagName(termSlug)
+            : location === "/inventory/new"
             ? "New Golf Cart Inventory"
             : location === "/inventory/used"
             ? "Used Golf Cart Inventory"
