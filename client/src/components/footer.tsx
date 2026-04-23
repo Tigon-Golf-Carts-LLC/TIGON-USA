@@ -32,7 +32,7 @@ const BOTTOM_LINKS = [
   { label: "INVENTORY", href: "/inventory" },
   { label: "SERVICE", href: "/financing" },
   { label: "LOCATIONS", href: "/location" },
-  { label: "SITEMAP", href: "/location" },
+  { label: "SITEMAP", href: "/sitemap" },
 ];
 
 export function Footer() {
