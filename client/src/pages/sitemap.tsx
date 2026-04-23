@@ -5,6 +5,7 @@ import { ChevronDown, ChevronRight } from "lucide-react";
 import { ALL_STATES } from "@/data/states";
 import { COUNTIES, type CountyData } from "@/data/counties";
 import { DEALERSHIPS } from "@/data/dealerships";
+import { PRODUCT_TAGS } from "@/lib/product-tags";
 
 // ─────────────────────────────────────────────
 // Static page data
@@ -349,7 +350,6 @@ export default function SitemapPage() {
 
   const inventory = data?.inventory ?? [];
   const categories = data?.categories ?? [];
-  const tags = data?.tags ?? [];
 
   const countiesByAbbr = useMemo<Record<string, CountyData[]>>(() => {
     const map: Record<string, CountyData[]> = {};
@@ -439,32 +439,16 @@ export default function SitemapPage() {
 
           {/* Column 4: Tags, Policies, XML */}
           <div>
-            {tags.length > 0 ? (
-              <>
-                <h2 className="text-xl font-bold text-primary mb-4 pb-2 border-b border-border">
-                  Product Tags
-                </h2>
-                <ul className="space-y-1 text-sm list-disc list-inside text-foreground/90">
-                  {tags.map(tag => (
-                    <li key={tag.slug}>
-                      <SL to={`/tag/${tag.slug}`}>{tag.name}</SL>
-                    </li>
-                  ))}
-                </ul>
-              </>
-            ) : (
-              <>
-                <h2 className="text-xl font-bold text-primary mb-4 pb-2 border-b border-border">
-                  Product Tags
-                </h2>
-                <ul className="space-y-1 text-sm list-disc list-inside text-muted-foreground">
-                  {["$7,950","0% Financing","2 Passenger","2+2 Seater","4 Passenger",
-                    "6 Passenger","Electric Vehicle","Gas Golf Cart","Street Legal",
-                    "LSV","NEV","Lifted Golf Cart","Utility Golf Cart","Custom Golf Cart"
-                  ].map(t => <li key={t}>{t}</li>)}
-                </ul>
-              </>
-            )}
+            <>
+              <h2 className="text-xl font-bold text-primary mb-4 pb-2 border-b border-border">
+                Product Tags
+              </h2>
+              <ul className="space-y-1 text-sm list-disc list-inside text-foreground/90">
+                {PRODUCT_TAGS.map(tag => (
+                  <li key={tag}>{tag}</li>
+                ))}
+              </ul>
+            </>
 
             <h2 className="text-xl font-bold text-primary mt-8 mb-4 pb-2 border-b border-border">
               Policy Pages
