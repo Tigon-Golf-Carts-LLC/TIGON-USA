@@ -2,7 +2,7 @@ import express, { type Express } from "express";
 import fs from "fs";
 import path from "path";
 import { generateMeta, injectMeta } from "./meta-injection";
-import { getCartMetaBySlug } from "./routes";
+import { getCartMetaBySlug, getInventoryForSSR } from "./routes";
 
 export function serveStatic(app: Express) {
   const distPath = path.resolve(__dirname, "public");
@@ -32,7 +32,7 @@ export function serveStatic(app: Express) {
   app.use("/{*path}", (req, res) => {
     const pathname = (req.originalUrl || "/").split("?")[0] || "/";
     try {
-      const meta = generateMeta(pathname, getCartMetaBySlug);
+      const meta = generateMeta(pathname, getCartMetaBySlug, getInventoryForSSR);
       const html = injectMeta(baseHtml, meta, pathname);
       res.setHeader("Content-Type", "text/html; charset=utf-8");
       res.setHeader("Cache-Control", "no-store");

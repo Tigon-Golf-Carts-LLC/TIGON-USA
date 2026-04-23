@@ -241,6 +241,50 @@ export function getCartMetaBySlug(slug: string): { make: string; model: string; 
   return { make, model, year, condition, color };
 }
 
+export interface InventorySSRItem {
+  id: string;
+  slug: string;
+  make: string;
+  model: string;
+  year: string;
+  condition: "New" | "Used";
+  price?: number;
+  salePrice?: number;
+  color?: string;
+  imageUrl?: string;
+  powerType?: string;
+}
+
+export function getInventoryForSSR(): InventorySSRItem[] {
+  const slugMap = getCached("slugMap") as { idToSlug: Record<string, string> } | null;
+  const currentYear = new Date().getFullYear();
+  const items: InventorySSRItem[] = [];
+
+  for (const [id, stored] of inventoryStore) {
+    const slug = slugMap?.idToSlug?.[id];
+    if (!slug) continue;
+    const d = stored.data;
+    const make: string = d?.cartType?.make || "";
+    const model: string = d?.cartType?.model || "";
+    const year: string = d?.cartType?.year ? String(d.cartType.year) : "";
+    const cartYear = d?.cartType?.year ? Number(d.cartType.year) : currentYear;
+    const condition: "New" | "Used" = (d?.isUsed || cartYear < currentYear) ? "Used" : "New";
+    const color: string | undefined = d?.cartAttributes?.cartColor || undefined;
+    const price: number | undefined = d?.msrp || undefined;
+    const salePrice: number | undefined = d?.salePrice || undefined;
+    const imageUrl: string | undefined = stored.imageUrls?.[0] ? `${S3_BASE}${stored.imageUrls[0]}` : undefined;
+    const powerType: string | undefined = d?.cartAttributes?.powerType || d?.cartType?.powerType || undefined;
+    items.push({ id, slug, make, model, year, condition, color, price, salePrice, imageUrl, powerType });
+  }
+
+  // Sort: images first, then new before used
+  return items.sort((a, b) => {
+    const aScore = (a.imageUrl ? 2 : 0) + (a.condition === "New" ? 1 : 0);
+    const bScore = (b.imageUrl ? 2 : 0) + (b.condition === "New" ? 1 : 0);
+    return bScore - aScore;
+  });
+}
+
 export async function registerRoutes(
   httpServer: Server,
   app: Express

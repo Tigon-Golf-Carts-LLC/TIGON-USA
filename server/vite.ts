@@ -6,7 +6,7 @@ import fs from "fs";
 import path from "path";
 import { nanoid } from "nanoid";
 import { generateMeta, injectMeta } from "./meta-injection";
-import { getCartMetaBySlug } from "./routes";
+import { getCartMetaBySlug, getInventoryForSSR } from "./routes";
 
 const viteLogger = createLogger();
 
@@ -51,7 +51,7 @@ export async function setupVite(server: Server, app: Express) {
         `src="/src/main.tsx?v=${nanoid()}"`,
       );
       const pathname = (req.originalUrl || "/").split("?")[0] || "/";
-      const meta = generateMeta(pathname, getCartMetaBySlug);
+      const meta = generateMeta(pathname, getCartMetaBySlug, getInventoryForSSR);
       template = injectMeta(template, meta, pathname);
       const page = await vite.transformIndexHtml(url, template);
       res.status(200).set({ "Content-Type": "text/html" }).end(page);
