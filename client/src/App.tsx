@@ -143,7 +143,7 @@ function Router() {
           <Route path="/category/:termSlug">
             {() => <TaxonomyArchive mode="category" />}
           </Route>
-          <Route path="/tag/:termSlug" component={Inventory} />
+          <Route path="/product-tag/:termSlug" component={Inventory} />
           <Route path="/hatfield" component={DealershipPage} />
           <Route path="/ocean-view" component={DealershipPage} />
           <Route path="/long-pond" component={DealershipPage} />

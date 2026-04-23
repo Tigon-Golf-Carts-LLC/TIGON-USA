@@ -457,7 +457,7 @@ export default function SitemapPage() {
               <ul className="space-y-1 text-sm list-disc list-inside text-foreground/90">
                 {PRODUCT_TAGS.map(tag => (
                   <li key={tag}>
-                    <SL to={`/tag/${toTagSlug(tag)}`}>{tag}</SL>
+                    <SL to={`/product-tag/${toTagSlug(tag)}`}>{tag}</SL>
                   </li>
                 ))}
               </ul>
