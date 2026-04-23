@@ -1095,6 +1095,71 @@ export async function registerRoutes(
     }
   });
 
+  // ── SITEMAP PAGE DATA ─────────────────────────────────────────────────────
+  app.get("/api/sitemap-page", async (req, res) => {
+    try {
+      const cached = getCached("sitemapPageData");
+      if (cached) return res.json(cached);
+
+      const [cartsData, storesData] = await Promise.all([
+        fetchDMS("/get-carts", { pageNumber: 0, pageSize: 500 }),
+        fetchDMS("/tigon-stores"),
+      ]);
+
+      const carts: any[] = cartsData?.carts || [];
+      const stores: any[] = storesData || [];
+      const storeMap = new Map<string, any>();
+      for (const store of stores) {
+        if (store.storeId) storeMap.set(store.storeId, store);
+      }
+
+      const slugMap = await getSlugMap();
+      const currentYear = new Date().getFullYear();
+
+      const inventory: { slug: string; name: string }[] = [];
+      for (const cart of carts) {
+        const id: string = cart._id;
+        const slug = slugMap.idToSlug[id];
+        if (!slug) continue;
+        const make: string = cart?.cartType?.make || "";
+        const model: string = cart?.cartType?.model || "";
+        const color: string = cart?.cartAttributes?.cartColor || "";
+        const year: string = cart?.cartType?.year ? String(cart.cartType.year) : "";
+        const storeId = cart?.cartLocation?.locationId || cart?.cartLocation?.latestStoreId || "";
+        const store = storeMap.get(storeId);
+        const city: string = store?.address?.city || "";
+        const state: string = store?.address?.state || "";
+        const nameParts = [year, make, model, color].filter(Boolean).join(" ");
+        const location = city && state ? ` in ${city}, ${state}` : city ? ` in ${city}` : "";
+        inventory.push({ slug, name: nameParts + location });
+      }
+
+      let categories: { name: string; slug: string; children?: { name: string; slug: string }[] }[] = [];
+      let tags: { name: string; slug: string }[] = [];
+      try {
+        const catTax = await catalogStorage.getTaxonomyBySlug("category");
+        if (catTax) {
+          const terms = await catalogStorage.getTermsWithCounts(catTax.id);
+          categories = terms.map((t: any) => ({ name: t.name, slug: t.slug }));
+        }
+      } catch { /* no categories yet */ }
+      try {
+        const tagTax = await catalogStorage.getTaxonomyBySlug("post_tag");
+        if (tagTax) {
+          const terms = await catalogStorage.getTermsWithCounts(tagTax.id);
+          tags = terms.map((t: any) => ({ name: t.name, slug: t.slug }));
+        }
+      } catch { /* no tags yet */ }
+
+      const result = { inventory, categories, tags };
+      setCache("sitemapPageData", result);
+      res.json(result);
+    } catch (error: any) {
+      console.error("Error generating sitemap page data:", error.message);
+      res.status(500).json({ inventory: [], categories: [], tags: [] });
+    }
+  });
+
   registerCatalogRoutes(app, inventoryStore);
 
   return httpServer;
